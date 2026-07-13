@@ -1,0 +1,149 @@
+/*
+  Cambium design tokens - mirrored from iOS Assets.xcassets / CambiumColor
+  (spec §2.1). Light theme only.
+*/
+
+:root {
+	color-scheme: light;
+
+	/* Soft light cream - airy, not muddy beige */
+	--bg-primary: #fefdfb;
+	--bg-secondary: #f7f5ef;
+	--bg-elevated: #ffffff;
+
+	/* Accent - leaf green sampled from logo (~rgb 59,104,72) */
+	--accent-primary: #3c6848;
+	--accent-soft: #e5ede6;
+	--accent-on-primary: #fefdfb;
+	/* Cambium-layer gold stripe in the mark */
+	--accent-gold: #cb9530;
+
+	/* Text */
+	--text-primary: #1f2317;
+	--text-secondary: #6b6f60;
+
+	/* Health bands - terracotta / amber / moss, not traffic-light */
+	--health-thriving: #4c8c5c;
+	--health-stable: #c9a227;
+	--health-struggling: #b5562e;
+
+	/* Borders */
+	--border-hairline: #ebe8e0;
+
+	/* Radii - continuous-corner feel from PrimaryButtonStyle (14) / cards (16) */
+	--radius-sm: 10px;
+	--radius-md: 14px;
+	--radius-lg: 16px;
+	--radius-xl: 24px;
+	--radius-pill: 999px;
+
+	/* Layout */
+	--max-width: 1120px;
+	--header-height: 64px;
+
+	/* Motion - calm, not flashy */
+	--ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+	--duration: 280ms;
+
+	/* Typography */
+	--font-sans: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui,
+		sans-serif;
+	--font-serif: 'New York', 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+html {
+	scroll-behavior: smooth;
+	-webkit-text-size-adjust: 100%;
+	color-scheme: light;
+}
+
+body {
+	margin: 0;
+	min-height: 100dvh;
+	font-family: var(--font-sans);
+	font-size: 1rem;
+	line-height: 1.55;
+	color: var(--text-primary);
+	background: var(--bg-primary);
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+img,
+svg {
+	display: block;
+	max-width: 100%;
+}
+
+a {
+	color: var(--accent-primary);
+	text-decoration-thickness: 1px;
+	text-underline-offset: 0.18em;
+}
+
+a:hover {
+	text-decoration-thickness: 2px;
+}
+
+button {
+	font-family: inherit;
+}
+
+h1,
+h2,
+h3,
+h4 {
+	line-height: 1.15;
+	letter-spacing: -0.02em;
+	font-weight: 700;
+	margin: 0;
+}
+
+p {
+	margin: 0;
+}
+
+/* Utility */
+.container {
+	width: min(100% - 2rem, var(--max-width));
+	margin-inline: auto;
+}
+
+.scientific {
+	font-family: var(--font-serif);
+	font-style: italic;
+	font-weight: 400;
+	letter-spacing: 0;
+}
+
+.sr-only {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	white-space: nowrap;
+	border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	html {
+		scroll-behavior: auto;
+	}
+
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+	}
+}
