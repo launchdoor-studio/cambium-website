@@ -129,23 +129,34 @@
 <!-- Loop -->
 <section id="how-it-works" class="section loop">
 	<div class="container">
-		<header class="section-head">
-			<p class="eyebrow">The core loop</p>
-			<h2>Diagnose → Treat → Re-check → Confirm</h2>
-			<p class="section-lede">
-				Every competitor treats a scan as a one-shot event. Cambium’s spine is the follow-up, so care becomes a conversation with your plants, not a dead-end screenshot.
-			</p>
-		</header>
+		<div class="loop-composition">
+			<header class="section-head loop-head">
+				<p class="eyebrow">The core loop</p>
+				<h2>Care that proves whether it worked.</h2>
+				<p class="section-lede">
+					Cambium turns a scan into a treatment cycle: diagnose the problem, follow a clear plan,
+					then re-check the same plant to confirm recovery.
+				</p>
+				<div class="loop-proof" aria-label="Recovery loop summary">
+					<span>Diagnose</span>
+					<span>Treat</span>
+					<span>Re-check</span>
+					<span>Confirm</span>
+				</div>
+			</header>
 
-		<ol class="loop-grid">
-			{#each loopSteps as step, i}
-				<li class="loop-card" style="--i: {i}">
-					<span class="step-n">{step.n}</span>
-					<h3>{step.title}</h3>
-					<p>{step.body}</p>
-				</li>
-			{/each}
-		</ol>
+			<ol class="loop-grid">
+				{#each loopSteps as step, i}
+					<li class="loop-card" style="--i: {i}">
+						<span class="step-n">{step.n}</span>
+						<div>
+							<h3>{step.title}</h3>
+							<p>{step.body}</p>
+						</div>
+					</li>
+				{/each}
+			</ol>
+		</div>
 	</div>
 </section>
 
@@ -280,7 +291,7 @@
 				<span class="ribbon">Most popular</span>
 				<h3>Annual</h3>
 				<p class="price">
-					<span class="amount">$19.99</span>
+					<span class="amount">$24.99</span>
 					<span class="per">/ year</span>
 				</p>
 				<p class="price-note">7-day free trial · cancel anytime</p>
@@ -363,30 +374,20 @@
 		<div class="download-actions">
 			<!-- Replace href with App Store URL when live -->
 			<a
-				class="store-badge"
+				class="store-link"
 				href="https://apps.apple.com/app/cambium"
 				aria-label="Download Cambium on the App Store"
 			>
-				<svg viewBox="0 0 120 40" width="148" height="49" aria-hidden="true">
-					<rect width="120" height="40" rx="8" fill="#1F2317" />
-					<path
-						fill="#FBF9F4"
-						d="M24.5 20.2c0-1.8 1.5-2.7 1.5-2.7s-1-1.5-2.6-1.5c-1.1 0-2.1.7-2.6.7s-1.4-.7-2.4-.7c-1.2 0-2.4.7-3 1.9-1.3 2.3-.3 5.7.9 7.6.6.9 1.3 1.9 2.2 1.9.9 0 1.2-.6 2.3-.6s1.4.6 2.3.6 1.5-.9 2.1-1.8c.7-1 1-2 1-2.1-.1 0-1.9-.7-1.9-2.8zm-1.7-5c.7-.8 1.1-1.9 1-3-.9.1-2 .6-2.7 1.4-.6.7-1.2 1.8-1 2.9 1 .1 2-.5 2.7-1.3z"
-					/>
-					<text x="36" y="15" fill="#9BA08D" font-size="6" font-family="system-ui,sans-serif">
-						Download on the
-					</text>
-					<text
-						x="36"
-						y="28"
-						fill="#FBF9F4"
-						font-size="12"
-						font-weight="600"
-						font-family="system-ui,sans-serif">App Store</text
-					>
-				</svg>
+				<span class="device-icon" aria-hidden="true"></span>
+				<span>
+					<span class="store-kicker">iPhone app</span>
+					<span class="store-label">Open App Store</span>
+				</span>
 			</a>
-			<p class="domain-hint">getcambiumapp.com</p>
+			<div class="download-meta" aria-label="Download notes">
+				<span>Free to try</span>
+				<span>No account required</span>
+			</div>
 		</div>
 	</div>
 </section>
@@ -450,28 +451,34 @@
 	.trust-pills {
 		display: flex;
 		flex-wrap: wrap;
-		gap: 0.5rem 1rem;
+		gap: 0.55rem;
 		list-style: none;
 		padding: 0;
-		margin: 1.5rem 0 0;
+		margin: 1.65rem 0 0;
 	}
 
 	.trust-pills li {
 		font-size: 0.8125rem;
-		font-weight: 500;
+		font-weight: 550;
 		color: var(--text-secondary);
 		display: inline-flex;
 		align-items: center;
-		gap: 0.4rem;
+		gap: 0.45rem;
+		padding: 0.4rem 0.75rem 0.4rem 0.55rem;
+		background: var(--bg-elevated);
+		border: 1px solid var(--border-soft);
+		border-radius: var(--radius-pill);
+		box-shadow: var(--shadow-xs);
 	}
 
 	.trust-pills li::before {
 		content: '';
-		width: 6px;
-		height: 6px;
+		width: 7px;
+		height: 7px;
 		border-radius: 50%;
 		background: var(--accent-primary);
-		opacity: 0.7;
+		box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-primary) 14%, transparent);
+		flex-shrink: 0;
 	}
 
 	.hero-visual {
@@ -522,90 +529,283 @@
 	}
 
 	.loop {
-		background: var(--bg-secondary);
+		background:
+			linear-gradient(180deg, color-mix(in srgb, white 44%, transparent), transparent 42%),
+			var(--bg-secondary);
 		border-block: 1px solid var(--border-hairline);
 	}
 
+	.loop-composition {
+		display: grid;
+		grid-template-columns: minmax(18rem, 0.86fr) minmax(0, 1.14fr);
+		gap: clamp(2rem, 5vw, 4.5rem);
+		align-items: start;
+	}
+
+	.loop-head {
+		position: sticky;
+		top: calc(var(--header-height) + 2rem);
+		margin-bottom: 0;
+	}
+
+	.loop-head h2 {
+		max-width: 10ch;
+	}
+
+	.loop-head .section-lede {
+		max-width: 34ch;
+	}
+
+	.loop-proof {
+		position: relative;
+		display: grid;
+		gap: 0;
+		margin-top: 2rem;
+		padding: 0.35rem;
+		border: 1px solid color-mix(in srgb, var(--accent-primary) 14%, var(--border-hairline));
+		border-radius: 10px;
+		background: color-mix(in srgb, white 58%, var(--bg-primary));
+		box-shadow:
+			var(--shadow-xs),
+			inset 0 1px 0 color-mix(in srgb, white 72%, transparent);
+	}
+
+	.loop-proof span {
+		position: relative;
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		min-height: 2.55rem;
+		padding: 0 0.8rem;
+		color: var(--text-primary);
+		font-size: 0.86rem;
+		font-weight: 700;
+		border-radius: 7px;
+	}
+
+	.loop-proof span + span {
+		border-top: 1px solid color-mix(in srgb, var(--accent-primary) 9%, var(--border-hairline));
+	}
+
+	.loop-proof span::after {
+		content: '';
+		width: 0.44rem;
+		height: 0.44rem;
+		border-top: 2px solid var(--accent-primary);
+		border-right: 2px solid var(--accent-primary);
+		transform: rotate(45deg);
+		opacity: 0.58;
+	}
+
+	.loop-proof span:last-child {
+		color: var(--accent-primary);
+		background: color-mix(in srgb, var(--accent-soft) 62%, white);
+	}
+
+	.loop-proof span:last-child::after {
+		width: 0.48rem;
+		height: 0.48rem;
+		border: 2px solid var(--accent-primary);
+		border-radius: 50%;
+		transform: none;
+		background: var(--accent-primary);
+		box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--accent-soft) 80%, white);
+		opacity: 1;
+	}
+
 	.loop-grid {
+		position: relative;
 		list-style: none;
-		padding: 0;
+		padding: 0.35rem 0 0.35rem 2rem;
 		margin: 0;
 		display: grid;
-		grid-template-columns: repeat(4, 1fr);
-		gap: 1rem;
+		grid-template-columns: 1fr;
+		gap: 0.95rem;
+	}
+
+	.loop-grid::before {
+		content: '';
+		position: absolute;
+		left: 0.64rem;
+		top: 1rem;
+		bottom: 1rem;
+		width: 1px;
+		background: linear-gradient(
+			180deg,
+			color-mix(in srgb, var(--accent-primary) 5%, transparent),
+			color-mix(in srgb, var(--accent-primary) 30%, transparent) 18%,
+			color-mix(in srgb, var(--accent-gold) 45%, transparent) 78%,
+			color-mix(in srgb, var(--accent-primary) 5%, transparent)
+		);
 	}
 
 	.loop-card {
-		background: var(--bg-primary);
-		border: 1px solid var(--border-hairline);
-		border-radius: var(--radius-lg);
-		padding: 1.35rem 1.25rem 1.5rem;
-		display: flex;
-		flex-direction: column;
-		gap: 0.5rem;
-		min-height: 100%;
+		position: relative;
+		display: grid;
+		grid-template-columns: auto minmax(0, 1fr);
+		gap: 1.1rem;
+		align-items: start;
+		min-height: 8.75rem;
+		padding: 1.2rem 1.25rem;
+		background:
+			linear-gradient(180deg, color-mix(in srgb, white 72%, transparent), transparent 60%),
+			color-mix(in srgb, var(--bg-elevated) 86%, var(--bg-secondary));
+		border: 1px solid color-mix(in srgb, var(--accent-primary) 12%, var(--border-hairline));
+		border-radius: 10px;
+		box-shadow:
+			0 1px 2px color-mix(in srgb, #3a3428 4%, transparent),
+			0 10px 24px color-mix(in srgb, #3a3428 5%, transparent);
+		overflow: hidden;
+		transition:
+			transform var(--duration) var(--ease-spring),
+			box-shadow var(--duration) var(--ease-out),
+			border-color var(--duration) var(--ease-out);
+	}
+
+	.loop-card::before {
+		content: '';
+		position: absolute;
+		inset: 0 auto 0 0;
+		width: 4px;
+		background: linear-gradient(180deg, var(--accent-primary), var(--accent-gold));
+		opacity: 0.72;
+	}
+
+	.loop-card::after {
+		content: '';
+		position: absolute;
+		left: -1.78rem;
+		top: 1.75rem;
+		width: 0.78rem;
+		height: 0.78rem;
+		border-radius: 50%;
+		background: var(--accent-primary);
+		box-shadow:
+			0 0 0 5px var(--bg-secondary),
+			0 0 0 6px color-mix(in srgb, var(--accent-primary) 20%, transparent);
+	}
+
+	.loop-card:hover {
+		transform: translateY(-2px);
+		border-color: color-mix(in srgb, var(--accent-primary) 23%, var(--border-hairline));
+		box-shadow:
+			0 2px 5px color-mix(in srgb, #3a3428 5%, transparent),
+			0 16px 34px color-mix(in srgb, #3a3428 8%, transparent);
 	}
 
 	.step-n {
-		font-size: 0.75rem;
-		font-weight: 700;
-		letter-spacing: 0.08em;
-		color: var(--accent-primary);
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		width: 3.15rem;
+		height: 3.15rem;
+		border-radius: 9px;
+		font-size: 0.78rem;
+		font-weight: 800;
+		letter-spacing: 0.03em;
+		color: color-mix(in srgb, var(--accent-primary) 82%, var(--text-primary));
 		font-variant-numeric: tabular-nums;
+		background:
+			linear-gradient(180deg, color-mix(in srgb, var(--accent-soft) 54%, white), white);
+		border: 1px solid color-mix(in srgb, var(--accent-primary) 14%, transparent);
+		box-shadow: inset 0 1px 0 color-mix(in srgb, white 80%, transparent);
 	}
 
 	.loop-card h3 {
-		font-size: 1.2rem;
+		font-size: 1.22rem;
 		color: var(--text-primary);
+		letter-spacing: -0.012em;
+		margin-bottom: 0.38rem;
 	}
 
 	.loop-card p {
-		font-size: 0.9375rem;
+		max-width: 44rem;
+		font-size: 0.96rem;
 		color: var(--text-secondary);
+		line-height: 1.6;
 	}
 
 	.feature-grid {
 		display: grid;
 		grid-template-columns: repeat(3, 1fr);
-		gap: 1rem;
+		gap: 1.15rem;
 	}
 
 	.feature-card {
-		padding: 1.5rem;
-		background: var(--bg-secondary);
-		border: 1px solid var(--border-hairline);
-		border-radius: var(--radius-lg);
+		position: relative;
+		padding: 1.5rem 1.45rem 1.55rem;
+		background:
+			linear-gradient(180deg, color-mix(in srgb, white 70%, transparent), transparent 38%),
+			var(--bg-elevated);
+		border: 1px solid color-mix(in srgb, var(--accent-primary) 13%, var(--border-hairline));
+		border-radius: 8px;
+		box-shadow: var(--shadow-xs);
+		overflow: hidden;
+		transition:
+			transform var(--duration) var(--ease-spring),
+			box-shadow var(--duration) var(--ease-out),
+			border-color var(--duration) var(--ease-out);
+	}
+
+	.feature-card::after {
+		content: '';
+		position: absolute;
+		inset: 0 0 auto;
+		height: 4px;
+		background: linear-gradient(90deg, var(--accent-primary), var(--accent-gold));
+		pointer-events: none;
+		opacity: 0.78;
+	}
+
+	.feature-card:hover {
+		transform: translateY(-3px);
+		box-shadow: var(--shadow-sm);
+		border-color: color-mix(in srgb, var(--accent-primary) 20%, var(--border-hairline));
 	}
 
 	.icon {
-		width: 2.5rem;
-		height: 2.5rem;
+		position: relative;
+		z-index: 1;
+		width: 2.8rem;
+		height: 2.8rem;
 		display: grid;
 		place-items: center;
-		border-radius: var(--radius-sm);
-		background: var(--accent-soft);
+		border-radius: 8px;
+		background: color-mix(in srgb, var(--accent-soft) 74%, white);
 		color: var(--accent-primary);
-		margin-bottom: 1rem;
+		margin-bottom: 1.15rem;
+		box-shadow:
+			var(--shadow-xs),
+			inset 0 1px 0 color-mix(in srgb, white 65%, transparent);
+		border: 1px solid color-mix(in srgb, var(--accent-primary) 10%, transparent);
 	}
 
 	.icon svg {
-		width: 1.25rem;
-		height: 1.25rem;
+		width: 1.3rem;
+		height: 1.3rem;
 	}
 
 	.feature-card h3 {
-		font-size: 1.05rem;
-		margin-bottom: 0.45rem;
+		position: relative;
+		z-index: 1;
+		font-size: 1.08rem;
+		margin-bottom: 0.5rem;
 		color: var(--text-primary);
+		letter-spacing: -0.015em;
 	}
 
 	.feature-card p {
+		position: relative;
+		z-index: 1;
 		font-size: 0.9375rem;
 		color: var(--text-secondary);
+		line-height: 1.55;
 	}
 
 	.health-story {
-		background: var(--bg-secondary);
+		background:
+			radial-gradient(ellipse 40% 50% at 90% 80%, color-mix(in srgb, var(--accent-soft) 45%, transparent), transparent),
+			var(--bg-secondary);
 		border-block: 1px solid var(--border-hairline);
 	}
 
@@ -621,19 +821,28 @@
 		padding: 0;
 		margin: 1.75rem 0 0;
 		display: grid;
-		gap: 0.75rem;
+		gap: 0.7rem;
 	}
 
 	.bands li {
 		display: grid;
 		grid-template-columns: auto 1fr auto;
 		align-items: center;
-		gap: 0.75rem;
-		padding: 0.75rem 1rem;
-		background: var(--bg-primary);
-		border: 1px solid var(--border-hairline);
+		gap: 0.85rem;
+		padding: 0.85rem 1.05rem;
+		background: var(--bg-elevated);
+		border: 1px solid var(--border-soft);
 		border-radius: var(--radius-md);
 		font-size: 0.9rem;
+		box-shadow: var(--shadow-xs);
+		transition:
+			transform var(--duration) var(--ease-out),
+			box-shadow var(--duration) var(--ease-out);
+	}
+
+	.bands li:hover {
+		transform: translateX(2px);
+		box-shadow: var(--shadow-sm);
 	}
 
 	.bands span:last-child {
@@ -642,19 +851,23 @@
 	}
 
 	.dot {
-		width: 10px;
-		height: 10px;
+		width: 12px;
+		height: 12px;
 		border-radius: 50%;
+		box-shadow: 0 0 0 3px color-mix(in srgb, currentColor 12%, transparent);
 	}
 
 	.dot.thriving {
 		background: var(--health-thriving);
+		color: var(--health-thriving);
 	}
 	.dot.stable {
 		background: var(--health-stable);
+		color: var(--health-stable);
 	}
 	.dot.struggling {
 		background: var(--health-struggling);
+		color: var(--health-struggling);
 	}
 
 	.rings {
@@ -668,12 +881,21 @@
 		display: flex;
 		flex-direction: column;
 		align-items: center;
-		gap: 0.65rem;
-		padding: 1.25rem 1rem;
-		background: var(--bg-primary);
-		border: 1px solid var(--border-hairline);
+		gap: 0.75rem;
+		padding: 1.4rem 1.15rem 1.25rem;
+		background: var(--bg-elevated);
+		border: 1px solid var(--border-soft);
 		border-radius: var(--radius-lg);
-		min-width: 8rem;
+		min-width: 8.5rem;
+		box-shadow: var(--shadow-sm);
+		transition:
+			transform var(--duration) var(--ease-spring),
+			box-shadow var(--duration) var(--ease-out);
+	}
+
+	.ring-card:hover {
+		transform: translateY(-3px);
+		box-shadow: var(--shadow-md);
 	}
 
 	.ring-card span {
@@ -693,21 +915,67 @@
 		position: relative;
 		display: flex;
 		flex-direction: column;
-		padding: 1.75rem 1.5rem;
-		background: var(--bg-secondary);
-		border: 1px solid var(--border-hairline);
-		border-radius: var(--radius-xl);
+		padding: 1.6rem 1.45rem 1.45rem;
+		background:
+			linear-gradient(90deg, color-mix(in srgb, var(--accent-primary) 7%, transparent), transparent 34%),
+			var(--bg-elevated);
+		border: 1px solid color-mix(in srgb, var(--accent-primary) 14%, var(--border-hairline));
+		border-radius: 8px;
+		box-shadow: var(--shadow-xs);
+		overflow: hidden;
+		transition:
+			transform var(--duration) var(--ease-spring),
+			box-shadow var(--duration) var(--ease-out);
+	}
+
+	.price-card:hover {
+		transform: translateY(-3px);
+		box-shadow: var(--shadow-sm);
+	}
+
+	.price-card::before {
+		content: '';
+		position: absolute;
+		left: 0;
+		top: 0;
+		bottom: 0;
+		width: 5px;
+		background: color-mix(in srgb, var(--accent-primary) 60%, var(--accent-gold));
 	}
 
 	.price-card.featured {
-		background: var(--bg-primary);
-		border-color: var(--accent-primary);
-		box-shadow: 0 12px 40px color-mix(in srgb, var(--accent-primary) 12%, transparent);
+		background:
+			linear-gradient(180deg, color-mix(in srgb, var(--accent-soft) 78%, white), transparent 42%),
+			var(--bg-elevated);
+		border-color: color-mix(in srgb, var(--accent-primary) 35%, var(--border-hairline));
+		box-shadow:
+			var(--shadow-sm),
+			0 0 0 1px color-mix(in srgb, var(--accent-primary) 8%, transparent),
+			0 14px 30px color-mix(in srgb, var(--accent-primary) 10%, transparent);
+		transform: translateY(-4px);
+	}
+
+	.price-card.featured::before {
+		background: linear-gradient(180deg, var(--accent-gold), var(--accent-primary));
+	}
+
+	.price-card.featured:hover {
+		transform: translateY(-6px);
+		box-shadow:
+			var(--shadow-lg),
+			0 0 0 1px color-mix(in srgb, var(--accent-primary) 12%, transparent),
+			0 20px 48px color-mix(in srgb, var(--accent-primary) 16%, transparent);
 	}
 
 	.price-card.founders {
-		background: var(--accent-soft);
-		border-color: transparent;
+		background:
+			linear-gradient(180deg, color-mix(in srgb, var(--accent-gold) 14%, white), transparent 48%),
+			var(--bg-elevated);
+		border-color: color-mix(in srgb, var(--accent-primary) 14%, transparent);
+	}
+
+	.price-card.founders::before {
+		background: var(--accent-gold);
 	}
 
 	.ribbon {
@@ -716,21 +984,25 @@
 		right: 1rem;
 		font-size: 0.65rem;
 		font-weight: 700;
-		letter-spacing: 0.04em;
+		letter-spacing: 0.05em;
 		text-transform: uppercase;
-		padding: 0.25rem 0.55rem;
-		border-radius: var(--radius-pill);
-		background: var(--accent-primary);
+		padding: 0.32rem 0.62rem;
+		border-radius: 6px;
+		background: linear-gradient(180deg, #487a56, var(--accent-primary));
 		color: var(--accent-on-primary);
+		box-shadow: 0 4px 12px color-mix(in srgb, var(--accent-primary) 25%, transparent);
 	}
 
 	.ribbon.soft {
-		background: var(--accent-primary);
+		background: linear-gradient(180deg, #d4a84a, var(--accent-gold));
+		color: #1f2317;
+		box-shadow: 0 4px 12px color-mix(in srgb, var(--accent-gold) 30%, transparent);
 	}
 
 	.price-card h3 {
 		font-size: 1.15rem;
 		margin-bottom: 0.5rem;
+		letter-spacing: -0.015em;
 	}
 
 	.price {
@@ -741,9 +1013,9 @@
 	}
 
 	.amount {
-		font-size: 2.25rem;
+		font-size: 2.35rem;
 		font-weight: 700;
-		letter-spacing: -0.03em;
+		letter-spacing: -0.035em;
 		font-variant-numeric: tabular-nums;
 	}
 
@@ -755,7 +1027,9 @@
 	.price-note {
 		color: var(--text-secondary);
 		font-size: 0.875rem;
-		margin-bottom: 1.25rem;
+		margin-bottom: 1.35rem;
+		padding-bottom: 1.15rem;
+		border-bottom: 1px solid var(--border-hairline);
 	}
 
 	.price-card ul {
@@ -763,27 +1037,31 @@
 		padding: 0;
 		margin: 0 0 1.5rem;
 		display: grid;
-		gap: 0.55rem;
+		gap: 0.65rem;
 		flex: 1;
 	}
 
 	.price-card li {
 		position: relative;
-		padding-left: 1.4rem;
+		padding-left: 1.55rem;
 		font-size: 0.9rem;
 		color: var(--text-primary);
+		line-height: 1.4;
 	}
 
 	.price-card li::before {
 		content: '';
 		position: absolute;
 		left: 0;
-		top: 0.45em;
-		width: 0.55rem;
-		height: 0.55rem;
+		top: 0.35em;
+		width: 0.95rem;
+		height: 0.95rem;
 		border-radius: 50%;
-		background: var(--accent-primary);
-		opacity: 0.85;
+		background:
+			var(--accent-soft)
+			url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none'%3E%3Cpath d='M2.5 6.2 5 8.7 9.5 3.5' stroke='%233c6848' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")
+			center / 0.7rem no-repeat;
+		border: 1px solid color-mix(in srgb, var(--accent-primary) 12%, transparent);
 	}
 
 	.price-card :global(.full) {
@@ -791,7 +1069,7 @@
 	}
 
 	.pricing-footnote {
-		margin-top: 1.75rem;
+		margin-top: 1.85rem;
 		text-align: center;
 		color: var(--text-secondary);
 		font-size: 0.9375rem;
@@ -817,75 +1095,200 @@
 	}
 
 	.trust-list li {
-		padding: 1.15rem 1.25rem;
-		background: var(--bg-secondary);
-		border: 1px solid var(--border-hairline);
-		border-radius: var(--radius-lg);
+		position: relative;
+		padding: 1.05rem 1.15rem 1.05rem 1.35rem;
+		background:
+			linear-gradient(90deg, color-mix(in srgb, var(--accent-soft) 46%, transparent), transparent 42%),
+			var(--bg-primary);
+		border: 1px solid color-mix(in srgb, var(--accent-primary) 12%, var(--border-hairline));
+		border-radius: 8px;
 		display: grid;
-		gap: 0.3rem;
+		gap: 0.35rem;
+		overflow: hidden;
+		transition:
+			transform var(--duration) var(--ease-out),
+			box-shadow var(--duration) var(--ease-out);
+	}
+
+	.trust-list li::before {
+		content: '';
+		position: absolute;
+		left: 0;
+		top: 0.85rem;
+		bottom: 0.85rem;
+		width: 3px;
+		border-radius: 0 3px 3px 0;
+		background: linear-gradient(180deg, var(--accent-gold), var(--accent-primary));
+	}
+
+	.trust-list li:hover {
+		transform: translateX(3px);
+		box-shadow: var(--shadow-xs);
 	}
 
 	.trust-list strong {
 		font-size: 1rem;
 		color: var(--text-primary);
+		letter-spacing: -0.01em;
 	}
 
 	.trust-list span {
 		font-size: 0.9rem;
 		color: var(--text-secondary);
+		line-height: 1.5;
 	}
 
 	.download {
-		padding-top: 2rem;
-		padding-bottom: 3rem;
+		padding-top: 1.5rem;
+		padding-bottom: 3.25rem;
 	}
 
 	.download-card {
-		display: flex;
-		flex-wrap: wrap;
-		align-items: center;
-		justify-content: space-between;
-		gap: 2rem;
-		padding: 2.5rem;
-		border-radius: var(--radius-xl);
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) auto;
+		align-items: end;
+		gap: 2.25rem;
+		padding: 2.1rem 2.2rem;
+		border-radius: 8px;
 		background:
-			radial-gradient(ellipse 60% 80% at 90% 20%, color-mix(in srgb, var(--accent-soft) 80%, transparent), transparent),
-			var(--accent-primary);
+			linear-gradient(90deg, color-mix(in srgb, var(--accent-gold) 10%, transparent), transparent 38%),
+			linear-gradient(180deg, #436f4e 0%, #31593c 100%);
 		color: var(--accent-on-primary);
+		box-shadow:
+			0 14px 34px color-mix(in srgb, #263722 18%, transparent),
+			inset 0 1px 0 color-mix(in srgb, white 16%, transparent);
+		border: 1px solid color-mix(in srgb, #1f3a28 38%, transparent);
 	}
 
 	.download-card h2 {
 		color: var(--accent-on-primary);
-		margin-bottom: 0.65rem;
+		margin-bottom: 0.7rem;
 	}
 
 	.download-card p {
-		max-width: 40ch;
-		opacity: 0.9;
-		font-size: 1.05rem;
+		max-width: 42ch;
+		color: color-mix(in srgb, var(--accent-on-primary) 82%, transparent);
+		font-size: 1rem;
+		line-height: 1.65;
 	}
 
 	.download-actions {
 		display: flex;
 		flex-direction: column;
-		align-items: flex-start;
-		gap: 0.75rem;
+		align-items: stretch;
+		gap: 0.85rem;
+		min-width: 15.5rem;
 	}
 
-	.store-badge {
-		display: block;
-		transition: transform var(--duration) var(--ease-out);
+	.store-link {
+		display: flex;
+		align-items: center;
+		gap: 0.85rem;
+		padding: 0.85rem 0.95rem;
+		border-radius: 8px;
+		color: #fbf9f4;
+		background: #171a13;
+		border: 1px solid color-mix(in srgb, white 11%, transparent);
+		box-shadow:
+			0 10px 22px color-mix(in srgb, #10120e 24%, transparent),
+			inset 0 1px 0 color-mix(in srgb, white 10%, transparent);
+		text-decoration: none;
+		transition:
+			transform var(--duration) var(--ease-out),
+			background var(--duration) var(--ease-out),
+			box-shadow var(--duration) var(--ease-out);
 	}
 
-	.store-badge:hover {
+	.store-link:hover {
 		transform: translateY(-2px);
+		background: #11140f;
+		box-shadow:
+			0 12px 26px color-mix(in srgb, #10120e 30%, transparent),
+			inset 0 1px 0 color-mix(in srgb, white 12%, transparent);
 		text-decoration: none;
 	}
 
-	.domain-hint {
-		font-size: 0.8rem !important;
-		opacity: 0.7 !important;
-		font-variant-numeric: tabular-nums;
+	.device-icon {
+		position: relative;
+		width: 1.55rem;
+		height: 2rem;
+		border: 2px solid currentColor;
+		border-radius: 0.42rem;
+		flex: 0 0 auto;
+		opacity: 0.9;
+	}
+
+	.device-icon::before {
+		content: '';
+		position: absolute;
+		top: 0.18rem;
+		left: 50%;
+		width: 0.45rem;
+		height: 0.12rem;
+		border-radius: 99px;
+		background: currentColor;
+		transform: translateX(-50%);
+		opacity: 0.7;
+	}
+
+	.device-icon::after {
+		content: '';
+		position: absolute;
+		left: 50%;
+		bottom: 0.16rem;
+		width: 0.18rem;
+		height: 0.18rem;
+		border-radius: 50%;
+		background: currentColor;
+		transform: translateX(-50%);
+		opacity: 0.7;
+	}
+
+	.store-kicker,
+	.store-label {
+		display: block;
+		line-height: 1.1;
+	}
+
+	.store-kicker {
+		margin-bottom: 0.18rem;
+		color: color-mix(in srgb, #fbf9f4 56%, transparent);
+		font-size: 0.72rem;
+		font-weight: 650;
+		letter-spacing: 0.02em;
+		text-transform: uppercase;
+	}
+
+	.store-label {
+		color: #fbf9f4;
+		font-size: 1.05rem;
+		font-weight: 760;
+		letter-spacing: 0;
+	}
+
+	.download-meta {
+		display: grid;
+		grid-template-columns: 1fr;
+		gap: 0.45rem;
+		color: color-mix(in srgb, var(--accent-on-primary) 72%, transparent);
+		font-size: 0.82rem;
+		font-weight: 620;
+	}
+
+	.download-meta span {
+		position: relative;
+		padding-left: 0.85rem;
+	}
+
+	.download-meta span::before {
+		content: '';
+		position: absolute;
+		left: 0;
+		top: 0.58em;
+		width: 0.35rem;
+		height: 0.35rem;
+		border-radius: 50%;
+		background: var(--accent-gold);
 	}
 
 	@media (max-width: 960px) {
@@ -895,8 +1298,34 @@
 			grid-template-columns: 1fr;
 		}
 
-		.loop-grid {
-			grid-template-columns: 1fr 1fr;
+		.loop-composition {
+			grid-template-columns: 1fr;
+			gap: 2rem;
+		}
+
+		.loop-head {
+			position: static;
+		}
+
+		.loop-head h2,
+		.loop-head .section-lede {
+			max-width: 42rem;
+		}
+
+		.loop-proof {
+			grid-template-columns: repeat(4, 1fr);
+			max-width: none;
+		}
+
+		.loop-proof span {
+			justify-content: center;
+			gap: 0.6rem;
+			text-align: center;
+		}
+
+		.loop-proof span + span {
+			border-top: 0;
+			border-left: 1px solid color-mix(in srgb, var(--accent-primary) 9%, var(--border-hairline));
 		}
 
 		.feature-grid,
@@ -914,12 +1343,50 @@
 	}
 
 	@media (max-width: 560px) {
-		.loop-grid {
+		.loop-proof {
 			grid-template-columns: 1fr;
+		}
+
+		.loop-proof span {
+			justify-content: space-between;
+			text-align: left;
+		}
+
+		.loop-proof span + span {
+			border-left: 0;
+			border-top: 1px solid color-mix(in srgb, var(--accent-primary) 9%, var(--border-hairline));
+		}
+
+		.loop-grid {
+			padding-left: 1.45rem;
+		}
+
+		.loop-card {
+			grid-template-columns: 1fr;
+			gap: 0.85rem;
+			min-height: auto;
+			padding: 1.15rem 1.1rem 1.2rem;
+		}
+
+		.loop-card::after {
+			left: -1.24rem;
+			top: 1.55rem;
+		}
+
+		.step-n {
+			width: 2.7rem;
+			height: 2.7rem;
 		}
 
 		.download-card {
 			padding: 1.75rem;
+			grid-template-columns: 1fr;
+			align-items: start;
+		}
+
+		.download-actions {
+			min-width: 0;
+			width: 100%;
 		}
 
 		.bands li {
