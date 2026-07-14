@@ -120,10 +120,21 @@ h4 {
 	letter-spacing: -0.02em;
 	font-weight: 700;
 	margin: 0;
+	text-wrap: balance;
+}
+
+/* Serif display: promoted from Latin names to the page's headline voice.
+   Sans stays the UI/structure face — the contrast is the point. */
+.display {
+	font-family: var(--font-serif);
+	font-weight: 600;
+	letter-spacing: -0.012em;
+	text-wrap: balance;
 }
 
 p {
 	margin: 0;
+	text-wrap: pretty;
 }
 
 /* Utility */

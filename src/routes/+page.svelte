@@ -417,28 +417,59 @@
 		align-items: center;
 	}
 
+	/* Signature: the "cambium rule" — a hairline led by a gold segment,
+	   the living gold layer the tree (and the brand) grows from. */
 	.eyebrow {
-		font-size: 0.8125rem;
-		font-weight: 600;
-		letter-spacing: 0.08em;
+		display: inline-flex;
+		align-items: center;
+		gap: 0.75rem;
+		font-size: 0.72rem;
+		font-weight: 650;
+		letter-spacing: 0.2em;
 		text-transform: uppercase;
 		color: var(--accent-primary);
-		margin-bottom: 0.85rem;
+		margin-bottom: 1.1rem;
+	}
+
+	.eyebrow::before {
+		content: '';
+		width: 2rem;
+		height: 1px;
+		flex: none;
+		background: linear-gradient(
+			90deg,
+			var(--accent-gold) 0%,
+			var(--accent-gold) 44%,
+			color-mix(in srgb, var(--accent-primary) 34%, transparent) 44%
+		);
 	}
 
 	.eyebrow.light {
-		color: color-mix(in srgb, var(--accent-on-primary) 75%, transparent);
+		color: color-mix(in srgb, var(--accent-on-primary) 78%, transparent);
+	}
+
+	.eyebrow.light::before {
+		background: linear-gradient(
+			90deg,
+			var(--accent-gold) 0%,
+			var(--accent-gold) 44%,
+			color-mix(in srgb, var(--accent-on-primary) 40%, transparent) 44%
+		);
 	}
 
 	.hero h1 {
-		font-size: clamp(2.4rem, 5vw, 3.5rem);
-		font-weight: 700;
-		letter-spacing: -0.035em;
+		font-family: var(--font-serif);
+		font-size: clamp(2.65rem, 5.4vw, 4rem);
+		font-weight: 600;
+		letter-spacing: -0.018em;
+		line-height: 1.04;
 		color: var(--text-primary);
 	}
 
 	.hero h1 .soft {
 		color: var(--accent-primary);
+		font-style: italic;
+		font-weight: 500;
 	}
 
 	.lede {
@@ -526,7 +557,11 @@
 	.health-story h2,
 	.trust h2,
 	.download h2 {
-		font-size: clamp(1.85rem, 3.5vw, 2.5rem);
+		font-family: var(--font-serif);
+		font-weight: 600;
+		letter-spacing: -0.01em;
+		line-height: 1.08;
+		font-size: clamp(1.95rem, 3.6vw, 2.7rem);
 		color: var(--text-primary);
 	}
 
@@ -658,28 +693,14 @@
 		gap: 1.1rem;
 		align-items: start;
 		min-height: 8.75rem;
-		padding: 1.2rem 1.25rem;
-		background:
-			linear-gradient(180deg, color-mix(in srgb, white 72%, transparent), transparent 60%),
-			color-mix(in srgb, var(--bg-elevated) 86%, var(--bg-secondary));
-		border: 1px solid color-mix(in srgb, var(--accent-primary) 12%, var(--border-hairline));
-		border-radius: 10px;
-		box-shadow:
-			0 1px 2px color-mix(in srgb, #3a3428 4%, transparent),
-			0 10px 24px color-mix(in srgb, #3a3428 5%, transparent);
-		overflow: hidden;
+		padding: 1.3rem 1.4rem;
+		background: var(--bg-elevated);
+		border: 1px solid var(--border-hairline);
+		border-radius: 12px;
+		box-shadow: var(--shadow-xs);
 		transition:
 			box-shadow var(--duration) var(--ease-out),
 			border-color var(--duration) var(--ease-out);
-	}
-
-	.loop-card::before {
-		content: '';
-		position: absolute;
-		inset: 0 auto 0 0;
-		width: 4px;
-		background: linear-gradient(180deg, var(--accent-primary), var(--accent-gold));
-		opacity: 0.72;
 	}
 
 	.loop-card::after {
@@ -707,22 +728,20 @@
 		display: inline-flex;
 		align-items: center;
 		justify-content: center;
-		width: 3.15rem;
-		height: 3.15rem;
-		border-radius: 9px;
-		font-size: 0.78rem;
+		width: 3rem;
+		height: 3rem;
+		border-radius: 50%;
+		font-size: 0.8rem;
 		font-weight: 800;
 		letter-spacing: 0.03em;
-		color: color-mix(in srgb, var(--accent-primary) 82%, var(--text-primary));
+		color: var(--accent-primary);
 		font-variant-numeric: tabular-nums;
-		background:
-			linear-gradient(180deg, color-mix(in srgb, var(--accent-soft) 54%, white), white);
-		border: 1px solid color-mix(in srgb, var(--accent-primary) 14%, transparent);
-		box-shadow: inset 0 1px 0 color-mix(in srgb, white 80%, transparent);
+		background: var(--accent-soft);
+		border: 1px solid color-mix(in srgb, var(--accent-primary) 12%, transparent);
 	}
 
 	.loop-card h3 {
-		font-size: 1.22rem;
+		font-size: 1.2rem;
 		color: var(--text-primary);
 		letter-spacing: -0.012em;
 		margin-bottom: 0.38rem;
@@ -743,27 +762,14 @@
 
 	.feature-card {
 		position: relative;
-		padding: 1.5rem 1.45rem 1.55rem;
-		background:
-			linear-gradient(180deg, color-mix(in srgb, white 70%, transparent), transparent 38%),
-			var(--bg-elevated);
-		border: 1px solid color-mix(in srgb, var(--accent-primary) 13%, var(--border-hairline));
-		border-radius: 8px;
+		padding: 1.65rem 1.55rem 1.7rem;
+		background: var(--bg-elevated);
+		border: 1px solid var(--border-hairline);
+		border-radius: 12px;
 		box-shadow: var(--shadow-xs);
-		overflow: hidden;
 		transition:
 			box-shadow var(--duration) var(--ease-out),
 			border-color var(--duration) var(--ease-out);
-	}
-
-	.feature-card::after {
-		content: '';
-		position: absolute;
-		inset: 0 0 auto;
-		height: 4px;
-		background: linear-gradient(90deg, var(--accent-primary), var(--accent-gold));
-		pointer-events: none;
-		opacity: 0.78;
 	}
 
 	.feature-card:hover {
@@ -774,17 +780,14 @@
 	.icon {
 		position: relative;
 		z-index: 1;
-		width: 2.8rem;
-		height: 2.8rem;
+		width: 2.6rem;
+		height: 2.6rem;
 		display: grid;
 		place-items: center;
-		border-radius: 8px;
-		background: color-mix(in srgb, var(--accent-soft) 74%, white);
+		border-radius: 9px;
+		background: var(--accent-soft);
 		color: var(--accent-primary);
 		margin-bottom: 1.15rem;
-		box-shadow:
-			var(--shadow-xs),
-			inset 0 1px 0 color-mix(in srgb, white 65%, transparent);
 		border: 1px solid color-mix(in srgb, var(--accent-primary) 10%, transparent);
 	}
 
@@ -920,14 +923,11 @@
 		position: relative;
 		display: flex;
 		flex-direction: column;
-		padding: 1.6rem 1.45rem 1.45rem;
-		background:
-			linear-gradient(90deg, color-mix(in srgb, var(--accent-primary) 7%, transparent), transparent 34%),
-			var(--bg-elevated);
-		border: 1px solid color-mix(in srgb, var(--accent-primary) 14%, var(--border-hairline));
-		border-radius: 8px;
+		padding: 1.75rem 1.6rem 1.55rem;
+		background: var(--bg-elevated);
+		border: 1px solid var(--border-hairline);
+		border-radius: 12px;
 		box-shadow: var(--shadow-xs);
-		overflow: hidden;
 		transition:
 			box-shadow var(--duration) var(--ease-out),
 			border-color var(--duration) var(--ease-out);
@@ -938,47 +938,27 @@
 		border-color: color-mix(in srgb, var(--accent-primary) 22%, var(--border-hairline));
 	}
 
-	.price-card::before {
-		content: '';
-		position: absolute;
-		left: 0;
-		top: 0;
-		bottom: 0;
-		width: 5px;
-		background: color-mix(in srgb, var(--accent-primary) 60%, var(--accent-gold));
-	}
-
+	/* Featured stands out by presence, not another colored bar:
+	   a moss ring and lifted paper. */
 	.price-card.featured {
-		background:
-			linear-gradient(180deg, color-mix(in srgb, var(--accent-soft) 78%, white), transparent 42%),
-			var(--bg-elevated);
-		border-color: color-mix(in srgb, var(--accent-primary) 35%, var(--border-hairline));
+		background: var(--bg-elevated);
+		border-color: color-mix(in srgb, var(--accent-primary) 30%, var(--border-hairline));
 		box-shadow:
 			var(--shadow-sm),
-			0 0 0 1px color-mix(in srgb, var(--accent-primary) 8%, transparent),
-			0 14px 30px color-mix(in srgb, var(--accent-primary) 10%, transparent);
-	}
-
-	.price-card.featured::before {
-		background: linear-gradient(180deg, var(--accent-gold), var(--accent-primary));
+			0 0 0 1px color-mix(in srgb, var(--accent-primary) 14%, transparent),
+			0 14px 30px color-mix(in srgb, var(--accent-primary) 9%, transparent);
 	}
 
 	.price-card.featured:hover {
 		box-shadow:
 			var(--shadow-lg),
-			0 0 0 1px color-mix(in srgb, var(--accent-primary) 12%, transparent),
-			0 20px 48px color-mix(in srgb, var(--accent-primary) 16%, transparent);
+			0 0 0 1px color-mix(in srgb, var(--accent-primary) 18%, transparent),
+			0 20px 48px color-mix(in srgb, var(--accent-primary) 14%, transparent);
 	}
 
 	.price-card.founders {
-		background:
-			linear-gradient(180deg, color-mix(in srgb, var(--accent-gold) 14%, white), transparent 48%),
-			var(--bg-elevated);
-		border-color: color-mix(in srgb, var(--accent-primary) 14%, transparent);
-	}
-
-	.price-card.founders::before {
-		background: var(--accent-gold);
+		background: var(--bg-elevated);
+		border-color: color-mix(in srgb, var(--accent-gold) 30%, var(--border-hairline));
 	}
 
 	.ribbon {
@@ -1016,9 +996,10 @@
 	}
 
 	.amount {
-		font-size: 2.35rem;
-		font-weight: 700;
-		letter-spacing: -0.035em;
+		font-family: var(--font-serif);
+		font-size: 2.6rem;
+		font-weight: 600;
+		letter-spacing: -0.025em;
 		font-variant-numeric: tabular-nums;
 	}
 
