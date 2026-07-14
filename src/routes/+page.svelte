@@ -322,7 +322,7 @@
 		</div>
 
 		<p class="pricing-footnote">
-			<strong>No weekly billing, ever.</strong> We think it’s a trap — easy to forget, hard to cancel — so we simply don’t offer it.
+			<strong>No weekly billing, ever.</strong> We think it’s a trap: easy to forget, hard to cancel. So we simply don’t offer it.
 		</p>
 	</div>
 </section>
@@ -417,7 +417,7 @@
 		align-items: center;
 	}
 
-	/* Signature: the "cambium rule" — a hairline led by a gold segment,
+	/* Signature "cambium rule": a hairline led by a gold segment,
 	   the living gold layer the tree (and the brand) grows from. */
 	.eyebrow {
 		display: inline-flex;

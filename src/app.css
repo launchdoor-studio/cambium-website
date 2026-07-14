@@ -124,7 +124,7 @@ h4 {
 }
 
 /* Serif display: promoted from Latin names to the page's headline voice.
-   Sans stays the UI/structure face — the contrast is the point. */
+   Sans stays the UI/structure face; the contrast is the point. */
 .display {
 	font-family: var(--font-serif);
 	font-weight: 600;
