@@ -322,7 +322,7 @@
 		</div>
 
 		<p class="pricing-footnote">
-			<strong>No weekly billing, ever.</strong> That was the loudest complaint in the category. We simply refuse to do it.
+			<strong>No weekly billing, ever.</strong> We think it’s a trap — easy to forget, hard to cancel — so we simply don’t offer it.
 		</p>
 	</div>
 </section>
@@ -334,9 +334,9 @@
 			<p class="eyebrow">Trust</p>
 			<h2>No dark patterns. No fine print games.</h2>
 			<p class="section-lede left">
-				Competitive research was loud: surprise charges, buried cancel buttons, identification
-				locked behind a wall. Cambium’s free tier is real, cancellation is one place in the app,
-				and we don’t train on your plant photos.
+				Plant apps have earned people’s skepticism: surprise charges, buried cancel buttons,
+				identification locked behind a wall. Cambium’s free tier is real, cancellation lives in
+				one place, and we don’t train on your plant photos.
 			</p>
 		</div>
 		<ul class="trust-list">
