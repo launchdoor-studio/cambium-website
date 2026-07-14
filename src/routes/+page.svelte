@@ -307,7 +307,7 @@
 				<span class="ribbon soft">Limited time</span>
 				<h3>Founder’s Lifetime</h3>
 				<p class="price">
-					<span class="amount">$39.99</span>
+					<span class="amount">$49.99</span>
 					<span class="per"> once</span>
 				</p>
 				<p class="price-note">Every future feature, forever, no renewal</p>
@@ -329,10 +329,10 @@
 
 <!-- Trust -->
 <section id="trust" class="section trust">
-	<div class="container trust-grid">
-		<div>
+	<div class="container trust-panel">
+		<div class="trust-copy">
 			<p class="eyebrow">Trust</p>
-			<h2>Built against the worst of the category</h2>
+			<h2>No dark patterns. No fine print games.</h2>
 			<p class="section-lede left">
 				Competitive research was loud: surprise charges, buried cancel buttons, identification
 				locked behind a wall. Cambium’s free tier is real, cancellation is one place in the app,
@@ -341,20 +341,32 @@
 		</div>
 		<ul class="trust-list">
 			<li>
-				<strong>No unprompted paywalls</strong>
-				<span>Paywalls appear only when you hit a limit or open a locked feature, never on first launch.</span>
+				<span class="trust-code">01</span>
+				<div>
+					<strong>No unprompted paywalls</strong>
+					<span>Paywalls appear only when you hit a limit or open a locked feature, never on first launch.</span>
+				</div>
 			</li>
 			<li>
-				<strong>Cancel in two taps</strong>
-				<span>Profile → Subscription → Manage. Direct deep link to system subscriptions.</span>
+				<span class="trust-code">02</span>
+				<div>
+					<strong>Cancel in two taps</strong>
+					<span>Profile → Subscription → Manage. Direct deep link to system subscriptions.</span>
+				</div>
 			</li>
 			<li>
-				<strong>Photos stay yours</strong>
-				<span>On-device path keeps common IDs local. Cloud scans go only to our relay, not for model training.</span>
+				<span class="trust-code">03</span>
+				<div>
+					<strong>Photos stay yours</strong>
+					<span>On-device path keeps common IDs local. Cloud scans go only to our relay, not for model training.</span>
+				</div>
 			</li>
 			<li>
-				<strong>No ads, free or paid</strong>
-				<span>Caps drive upgrades, not interstitial banners between you and your plants.</span>
+				<span class="trust-code">04</span>
+				<div>
+					<strong>No ads, free or paid</strong>
+					<span>Caps drive upgrades, not interstitial banners between you and your plants.</span>
+				</div>
 			</li>
 		</ul>
 	</div>
@@ -657,7 +669,6 @@
 			0 10px 24px color-mix(in srgb, #3a3428 5%, transparent);
 		overflow: hidden;
 		transition:
-			transform var(--duration) var(--ease-spring),
 			box-shadow var(--duration) var(--ease-out),
 			border-color var(--duration) var(--ease-out);
 	}
@@ -686,7 +697,6 @@
 	}
 
 	.loop-card:hover {
-		transform: translateY(-2px);
 		border-color: color-mix(in srgb, var(--accent-primary) 23%, var(--border-hairline));
 		box-shadow:
 			0 2px 5px color-mix(in srgb, #3a3428 5%, transparent),
@@ -742,7 +752,6 @@
 		box-shadow: var(--shadow-xs);
 		overflow: hidden;
 		transition:
-			transform var(--duration) var(--ease-spring),
 			box-shadow var(--duration) var(--ease-out),
 			border-color var(--duration) var(--ease-out);
 	}
@@ -758,7 +767,6 @@
 	}
 
 	.feature-card:hover {
-		transform: translateY(-3px);
 		box-shadow: var(--shadow-sm);
 		border-color: color-mix(in srgb, var(--accent-primary) 20%, var(--border-hairline));
 	}
@@ -836,12 +844,12 @@
 		font-size: 0.9rem;
 		box-shadow: var(--shadow-xs);
 		transition:
-			transform var(--duration) var(--ease-out),
+			background var(--duration) var(--ease-out),
 			box-shadow var(--duration) var(--ease-out);
 	}
 
 	.bands li:hover {
-		transform: translateX(2px);
+		background: color-mix(in srgb, var(--accent-soft) 28%, var(--bg-elevated));
 		box-shadow: var(--shadow-sm);
 	}
 
@@ -888,13 +896,10 @@
 		border-radius: var(--radius-lg);
 		min-width: 8.5rem;
 		box-shadow: var(--shadow-sm);
-		transition:
-			transform var(--duration) var(--ease-spring),
-			box-shadow var(--duration) var(--ease-out);
+		transition: box-shadow var(--duration) var(--ease-out);
 	}
 
 	.ring-card:hover {
-		transform: translateY(-3px);
 		box-shadow: var(--shadow-md);
 	}
 
@@ -924,13 +929,13 @@
 		box-shadow: var(--shadow-xs);
 		overflow: hidden;
 		transition:
-			transform var(--duration) var(--ease-spring),
-			box-shadow var(--duration) var(--ease-out);
+			box-shadow var(--duration) var(--ease-out),
+			border-color var(--duration) var(--ease-out);
 	}
 
 	.price-card:hover {
-		transform: translateY(-3px);
 		box-shadow: var(--shadow-sm);
+		border-color: color-mix(in srgb, var(--accent-primary) 22%, var(--border-hairline));
 	}
 
 	.price-card::before {
@@ -952,7 +957,6 @@
 			var(--shadow-sm),
 			0 0 0 1px color-mix(in srgb, var(--accent-primary) 8%, transparent),
 			0 14px 30px color-mix(in srgb, var(--accent-primary) 10%, transparent);
-		transform: translateY(-4px);
 	}
 
 	.price-card.featured::before {
@@ -960,7 +964,6 @@
 	}
 
 	.price-card.featured:hover {
-		transform: translateY(-6px);
 		box-shadow:
 			var(--shadow-lg),
 			0 0 0 1px color-mix(in srgb, var(--accent-primary) 12%, transparent),
@@ -1079,11 +1082,35 @@
 		color: var(--text-primary);
 	}
 
-	.trust-grid {
+	.trust {
+		padding-block: 5rem;
+	}
+
+	.trust-panel {
+		position: relative;
 		display: grid;
-		grid-template-columns: 0.9fr 1.1fr;
-		gap: 3rem;
+		grid-template-columns: minmax(19rem, 0.86fr) minmax(0, 1.14fr);
+		gap: clamp(2.5rem, 6vw, 5rem);
 		align-items: start;
+	}
+
+	.trust-copy {
+		position: sticky;
+		top: calc(var(--header-height) + 2rem);
+	}
+
+	.trust .eyebrow {
+		color: var(--accent-primary);
+	}
+
+	.trust h2 {
+		max-width: 11.5ch;
+		color: var(--text-primary);
+	}
+
+	.trust .section-lede {
+		max-width: 38ch;
+		color: var(--text-secondary);
 	}
 
 	.trust-list {
@@ -1091,51 +1118,60 @@
 		padding: 0;
 		margin: 0;
 		display: grid;
-		gap: 0.85rem;
+		grid-template-columns: 1fr;
+		gap: 0;
+		border-top: 1px solid color-mix(in srgb, var(--accent-primary) 14%, var(--border-hairline));
 	}
 
 	.trust-list li {
 		position: relative;
-		padding: 1.05rem 1.15rem 1.05rem 1.35rem;
-		background:
-			linear-gradient(90deg, color-mix(in srgb, var(--accent-soft) 46%, transparent), transparent 42%),
-			var(--bg-primary);
-		border: 1px solid color-mix(in srgb, var(--accent-primary) 12%, var(--border-hairline));
-		border-radius: 8px;
 		display: grid;
-		gap: 0.35rem;
-		overflow: hidden;
+		grid-template-columns: 3.25rem minmax(0, 1fr);
+		gap: 1.25rem;
+		align-items: start;
+		padding: 1.2rem 0;
+		border-bottom: 1px solid color-mix(in srgb, var(--accent-primary) 14%, var(--border-hairline));
 		transition:
-			transform var(--duration) var(--ease-out),
-			box-shadow var(--duration) var(--ease-out);
-	}
-
-	.trust-list li::before {
-		content: '';
-		position: absolute;
-		left: 0;
-		top: 0.85rem;
-		bottom: 0.85rem;
-		width: 3px;
-		border-radius: 0 3px 3px 0;
-		background: linear-gradient(180deg, var(--accent-gold), var(--accent-primary));
+			background var(--duration) var(--ease-out),
+			border-color var(--duration) var(--ease-out);
 	}
 
 	.trust-list li:hover {
-		transform: translateX(3px);
-		box-shadow: var(--shadow-xs);
+		background: color-mix(in srgb, var(--accent-soft) 34%, transparent);
+		border-color: color-mix(in srgb, var(--accent-primary) 22%, var(--border-hairline));
+	}
+
+	.trust-code {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		width: 2.25rem;
+		height: 2.25rem;
+		border-radius: 50%;
+		color: var(--accent-primary);
+		background: var(--accent-soft);
+		border: 1px solid color-mix(in srgb, var(--accent-primary) 12%, transparent);
+		font-size: 0.72rem;
+		font-weight: 820;
+		font-variant-numeric: tabular-nums;
 	}
 
 	.trust-list strong {
-		font-size: 1rem;
+		display: block;
+		margin-bottom: 0.2rem;
+		font-size: 1.04rem;
 		color: var(--text-primary);
 		letter-spacing: -0.01em;
 	}
 
 	.trust-list span {
-		font-size: 0.9rem;
+		font-size: 0.93rem;
 		color: var(--text-secondary);
-		line-height: 1.5;
+		line-height: 1.52;
+	}
+
+	.trust-list li > div span {
+		display: block;
 	}
 
 	.download {
@@ -1194,13 +1230,11 @@
 			inset 0 1px 0 color-mix(in srgb, white 10%, transparent);
 		text-decoration: none;
 		transition:
-			transform var(--duration) var(--ease-out),
 			background var(--duration) var(--ease-out),
 			box-shadow var(--duration) var(--ease-out);
 	}
 
 	.store-link:hover {
-		transform: translateY(-2px);
 		background: #11140f;
 		box-shadow:
 			0 12px 26px color-mix(in srgb, #10120e 30%, transparent),
@@ -1293,8 +1327,11 @@
 
 	@media (max-width: 960px) {
 		.hero-grid,
-		.health-grid,
-		.trust-grid {
+		.health-grid {
+			grid-template-columns: 1fr;
+		}
+
+		.trust-panel {
 			grid-template-columns: 1fr;
 		}
 
@@ -1304,6 +1341,10 @@
 		}
 
 		.loop-head {
+			position: static;
+		}
+
+		.trust-copy {
 			position: static;
 		}
 
@@ -1355,6 +1396,11 @@
 		.loop-proof span + span {
 			border-left: 0;
 			border-top: 1px solid color-mix(in srgb, var(--accent-primary) 9%, var(--border-hairline));
+		}
+
+		.trust-list li {
+			grid-template-columns: 1fr;
+			gap: 0.65rem;
 		}
 
 		.loop-grid {

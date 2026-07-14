@@ -65,7 +65,7 @@
 
 	.progress {
 		stroke: var(--band);
-		transition: stroke-dashoffset 0.8s var(--ease-out);
+		transition: stroke-dashoffset var(--duration-slow) var(--ease-out);
 	}
 
 	.center {

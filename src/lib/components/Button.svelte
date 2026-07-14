@@ -31,9 +31,6 @@
 		{#if variant !== 'ghost'}
 			<span class="arrow" aria-hidden="true"></span>
 		{/if}
-		{#if variant === 'primary'}
-			<span class="shine" aria-hidden="true"></span>
-		{/if}
 	</a>
 {:else}
 	<button class="btn btn-{variant} {className}" {type} {...rest}>
@@ -43,9 +40,6 @@
 		<span class="label">{@render children()}</span>
 		{#if variant !== 'ghost'}
 			<span class="arrow" aria-hidden="true"></span>
-		{/if}
-		{#if variant === 'primary'}
-			<span class="shine" aria-hidden="true"></span>
 		{/if}
 	</button>
 {/if}
@@ -70,7 +64,6 @@
 		overflow: hidden;
 		isolation: isolate;
 		transition:
-			transform var(--duration) var(--ease-spring),
 			box-shadow var(--duration) var(--ease-out),
 			background var(--duration) var(--ease-out),
 			border-color var(--duration) var(--ease-out),
@@ -123,7 +116,7 @@
 	}
 
 	.btn:active {
-		transform: scale(0.975);
+		box-shadow: none;
 	}
 
 	/* Primary: moss pill with soft depth + gold edge hint */
@@ -147,37 +140,12 @@
 		background: color-mix(in srgb, white 13%, transparent);
 	}
 
-	.btn-primary .shine {
-		position: absolute;
-		inset: 0;
-		background: linear-gradient(
-			115deg,
-			transparent 30%,
-			color-mix(in srgb, white 22%, transparent) 48%,
-			transparent 62%
-		);
-		transform: translateX(-120%);
-		transition: transform 0.65s var(--ease-out);
-		pointer-events: none;
-		z-index: 0;
-	}
-
 	.btn-primary:hover {
 		text-decoration: none;
-		transform: translateY(-1px);
 		box-shadow:
 			var(--shadow-inset),
 			0 14px 32px color-mix(in srgb, var(--accent-primary) 28%, transparent),
 			0 0 0 1px color-mix(in srgb, var(--accent-gold) 35%, transparent);
-	}
-
-	.btn-primary:hover .arrow,
-	.btn-secondary:hover .arrow {
-		transform: translateX(2px);
-	}
-
-	.btn-primary:hover .shine {
-		transform: translateX(120%);
 	}
 
 	/* Secondary: paper chip with moss ink */
@@ -203,7 +171,6 @@
 
 	.btn-secondary:hover {
 		text-decoration: none;
-		transform: translateY(-1px);
 		background: #fff;
 		border-color: color-mix(in srgb, var(--accent-primary) 28%, var(--border-hairline));
 		box-shadow: var(--shadow-sm);
@@ -234,12 +201,11 @@
 		bottom: 0.15rem;
 		height: 2px;
 		background: currentColor;
-		transform: scaleX(0);
-		transform-origin: left;
-		transition: transform var(--duration) var(--ease-out);
+		opacity: 0;
+		transition: opacity var(--duration) var(--ease-out);
 	}
 
 	.btn-ghost:hover::after {
-		transform: scaleX(1);
+		opacity: 1;
 	}
 </style>
