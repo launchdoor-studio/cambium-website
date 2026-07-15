@@ -22,7 +22,7 @@
 				<li>
 					<strong>Identification photos:</strong> when identification can run on-device, your photo
 					never leaves your device. When cloud identification or a full diagnosis is needed, the
-					photo is sent to the Cambium relay, never directly to Anthropic, and never for model
+					photo is sent to the Cambium relay, never directly to OpenAI, and never for model
 					training.
 				</li>
 				<li>

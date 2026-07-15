@@ -2,7 +2,9 @@
 
 Marketing site for [getcambiumapp.com](https://getcambiumapp.com) - SvelteKit + static adapter.
 
-Design tokens and UI language match the iOS app (`Cambium/DesignSystem` and `cambium-spec.md` §2): warm off-white / near-black backgrounds, deep moss accent, terracotta/amber/moss health bands, calm premium plant-shop vibe.
+Design tokens and UI language match the Flutter app (`cambium_app/lib/core/design_system`
+and `cambium-spec.md` §2): warm off-white / near-black backgrounds, deep moss accent,
+terracotta/amber/moss health bands, and a calm premium plant-shop tone.
 
 ## Develop
 
