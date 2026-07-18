@@ -7,23 +7,23 @@
 	const loopSteps = [
 		{
 			n: '01',
-			title: 'Diagnose',
-			body: 'Point your camera at a plant. Get a species ID, a 0-100 health score, and plain-language cause if something’s off.'
+			title: 'Scan',
+			body: 'Take or choose a clear plant photo. Cambium identifies the species and checks visible health.'
 		},
 		{
 			n: '02',
-			title: 'Treat',
-			body: 'A specific, dated treatment plan: what to do, how often, and when to expect improvement. Not a wall of text.'
+			title: 'Understand',
+			body: 'See the likely diagnosis, confidence, severity, supporting evidence, and a cautious recovery outlook.'
 		},
 		{
 			n: '03',
-			title: 'Re-check',
-			body: 'A scheduled follow-up nudges you to rescan the same plant so you can see if care is working.'
+			title: 'Care',
+			body: 'Follow clear, numbered care steps with region-safe guidance and a recommended follow-up date.'
 		},
 		{
 			n: '04',
-			title: 'Confirm',
-			body: 'Health trends, before/after photos, and a closed loop. Did the treatment actually work? Now you’ll know.'
+			title: 'Save',
+			body: 'Keep the plant and its detailed scan history in your Garden, locally or with optional private sync.'
 		}
 	];
 
@@ -40,8 +40,8 @@
 		},
 		{
 			icon: 'loop',
-			title: 'Recovery Loop',
-			body: 'The feature that doesn’t exist in PictureThis clones: track an issue over time and confirm the outcome.'
+			title: 'Detailed scan history',
+			body: 'Open saved scans from your Garden to revisit diagnoses, evidence, treatment steps, and follow-up guidance.'
 		},
 		{
 			icon: 'garden',
@@ -71,22 +71,20 @@
 	const paidPerks = [
 		'Unlimited scans & diagnoses',
 		'Unlimited saved plants',
-		'Full Recovery Loop tracking',
-		'Fertilizing, repotting & seasonal care',
-		'7-day free trial, cancel anytime'
+		'Unlimited saved scan and diagnosis history'
 	];
 </script>
 
 <svelte:head>
-	<title>Cambium: Plant health that closes the loop</title>
+	<title>Cambium: Plant identification and care</title>
 	<meta
 		name="description"
-		content="Identify plants, score their health, get a real treatment plan, and follow up to confirm it worked. No weekly billing. Free to try."
+		content="Identify plants, understand visible health concerns, get a clear care plan, and save detailed results in your Garden."
 	/>
-	<meta property="og:title" content="Cambium: Plant health that closes the loop" />
+	<meta property="og:title" content="Cambium: Plant identification and care" />
 	<meta
 		property="og:description"
-		content="Diagnose → Treat → Re-check → Confirm. The plant app that tells you if treatment worked."
+		content="Scan, understand, care, and save. Clear plant guidance without a required account."
 	/>
 	<meta property="og:type" content="website" />
 	<meta property="og:url" content="https://getcambiumapp.com" />
@@ -99,12 +97,12 @@
 		<div class="hero-copy">
 			<p class="eyebrow">Plant identification &amp; health</p>
 			<h1>
-				Know what’s wrong.<br />
-				<span class="soft">Know if it got better.</span>
+				Know what it is.<br />
+				<span class="soft">Know what it needs.</span>
 			</h1>
 			<p class="lede">
-				Cambium is the plant app that doesn’t stop at a diagnosis. Point, scan, treat, then
-				<span class="em">re-check</span> so you can see whether care actually worked.
+				Cambium identifies plants, explains visible health concerns, and turns each scan into
+				<span class="em">clear care guidance</span> you can save in your Garden.
 			</p>
 			<div class="hero-cta">
 				<Button href="/#download" variant="primary">Download on the App Store</Button>
@@ -112,8 +110,8 @@
 			</div>
 			<ul class="trust-pills" aria-label="Product promises">
 				<li>Free to try, no account required</li>
-				<li>No weekly billing, ever</li>
-				<li>Cancel in two taps</li>
+				<li>Clear annual or one-time pricing</li>
+				<li>Optional private sync</li>
 			</ul>
 		</div>
 
@@ -132,16 +130,16 @@
 		<div class="loop-composition">
 			<header class="section-head loop-head">
 				<p class="eyebrow">The core loop</p>
-				<h2>Care that proves whether it worked.</h2>
+				<h2>From one photo to a useful care plan.</h2>
 				<p class="section-lede">
-					Cambium turns a scan into a treatment cycle: diagnose the problem, follow a clear plan,
-					then re-check the same plant to confirm recovery.
+					Cambium turns a photo into an identification, visible-health assessment, practical care
+					steps, and a detailed result you can revisit later.
 				</p>
-				<div class="loop-proof" aria-label="Recovery loop summary">
-					<span>Diagnose</span>
-					<span>Treat</span>
-					<span>Re-check</span>
-					<span>Confirm</span>
+				<div class="loop-proof" aria-label="Scan flow summary">
+					<span>Scan</span>
+					<span>Understand</span>
+					<span>Care</span>
+					<span>Save</span>
 				</div>
 			</header>
 
@@ -270,7 +268,7 @@
 			<p class="eyebrow">Honest pricing</p>
 			<h2>A free tier that’s actually usable</h2>
 			<p class="section-lede">
-				No ads. No weekly plan that quietly becomes $300/year. Cancellation lives in Profile: two taps, not a scavenger hunt.
+				No ads and no surprise pricing. Choose the free tier, an annual subscription, or the limited one-time founder offer.
 			</p>
 		</header>
 
@@ -294,13 +292,13 @@
 					<span class="amount">$24.99</span>
 					<span class="per">/ year</span>
 				</p>
-				<p class="price-note">7-day free trial · cancel anytime</p>
+				<p class="price-note">Renews yearly until cancelled</p>
 				<ul>
 					{#each paidPerks as perk}
 						<li>{perk}</li>
 					{/each}
 				</ul>
-				<Button href="/#download" variant="primary" class="full">Start free trial</Button>
+				<Button href="/#download" variant="primary" class="full">Choose annual</Button>
 			</article>
 
 			<article class="price-card founders">
@@ -310,7 +308,7 @@
 					<span class="amount">$49.99</span>
 					<span class="per"> once</span>
 				</p>
-				<p class="price-note">Every future feature, forever, no renewal</p>
+				<p class="price-note">One-time Cambium Plus access, no renewal</p>
 				<ul>
 					<li>Everything in Annual</li>
 					<li>Pay once, keep forever</li>
@@ -321,9 +319,7 @@
 			</article>
 		</div>
 
-		<p class="pricing-footnote">
-			<strong>No weekly billing, ever.</strong> We think it’s a trap: easy to forget, hard to cancel. So we simply don’t offer it.
-		</p>
+		<p class="pricing-footnote">Prices shown are U.S. examples. Your store displays the current local price before purchase.</p>
 	</div>
 </section>
 
@@ -1057,10 +1053,6 @@
 		text-align: center;
 		color: var(--text-secondary);
 		font-size: 0.9375rem;
-	}
-
-	.pricing-footnote strong {
-		color: var(--text-primary);
 	}
 
 	.trust {

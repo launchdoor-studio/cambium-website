@@ -10,7 +10,7 @@
 				<span class="name">Cambium</span>
 			</a>
 			<p class="tagline">
-				Diagnose → Treat → Re-check → Confirm. The plant app that closes the loop.
+				Scan → Understand → Care → Save. Clear plant guidance in your pocket.
 			</p>
 		</div>
 
@@ -24,6 +24,8 @@
 			<div>
 				<h2>Company</h2>
 				<a href="/privacy">Privacy</a>
+				<a href="/terms">Terms</a>
+				<a href="/delete-account">Delete account</a>
 				<a href="mailto:hello@getcambiumapp.com">Contact</a>
 			</div>
 			<div>
