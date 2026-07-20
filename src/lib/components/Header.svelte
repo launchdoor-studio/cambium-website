@@ -21,6 +21,7 @@
 			<a href="/#features">Features</a>
 			<a href="/#pricing">Pricing</a>
 			<a href="/#trust">Trust</a>
+			<a href="/support">Support</a>
 		</nav>
 
 		<div class="actions desktop">
@@ -45,6 +46,7 @@
 			<a href="/#features" onclick={close}>Features</a>
 			<a href="/#pricing" onclick={close}>Pricing</a>
 			<a href="/#trust" onclick={close}>Trust</a>
+			<a href="/support" onclick={close}>Support</a>
 			<Button href="/#download" variant="primary" onclick={close}>Get the app</Button>
 		</nav>
 	{/if}

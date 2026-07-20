@@ -1,11 +1,13 @@
 <script lang="ts">
-	const updated = 'July 17, 2026';
+	import Seo from '$lib/components/Seo.svelte';
+	const updated = 'July 20, 2026';
 </script>
 
-<svelte:head>
-	<title>Terms of Use | Cambium</title>
-	<meta name="description" content="Terms governing use of the Cambium plant-care application." />
-</svelte:head>
+<Seo
+	title="Terms of Use | Cambium"
+	description="Terms governing use of the Cambium plant-care application."
+	path="/terms"
+/>
 
 <article class="legal">
 	<div class="container prose">
@@ -39,9 +41,9 @@
 			<h2>Accounts and saved data</h2>
 			<p>
 				An account is optional. You are responsible for activity under your account and for
-				maintaining access to the Apple or Google account used to sign in. You may export local
-				data or delete your Cambium account from Profile. See the
-				<a href="/delete-account">account deletion page</a> for another deletion path.
+				maintaining access to the Apple or Google account used to sign in. You can export your
+				local data from Profile → Export my data, and request deletion of your account from our
+				<a href="/delete-account">account deletion page</a>.
 			</p>
 		</section>
 
@@ -82,7 +84,7 @@
 				When downloaded through Apple, Apple's
 				<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Standard EULA</a>
 				also applies. Questions about these terms can be sent to
-				<a href="mailto:hello@getcambiumapp.com">hello@getcambiumapp.com</a>.
+				<a href="mailto:aftaab@aftaab.dev">aftaab@aftaab.dev</a>.
 			</p>
 		</section>
 

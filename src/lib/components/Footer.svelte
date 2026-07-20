@@ -23,10 +23,11 @@
 			</div>
 			<div>
 				<h2>Company</h2>
+				<a href="/support">Support</a>
 				<a href="/privacy">Privacy</a>
 				<a href="/terms">Terms</a>
 				<a href="/delete-account">Delete account</a>
-				<a href="mailto:hello@getcambiumapp.com">Contact</a>
+				<a href="mailto:aftaab@aftaab.dev">Contact</a>
 			</div>
 			<div>
 				<h2>Download</h2>

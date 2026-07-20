@@ -3,6 +3,33 @@
 	import HealthRing from '$lib/components/HealthRing.svelte';
 	import PhoneFrame from '$lib/components/PhoneFrame.svelte';
 	import ScanResultPreview from '$lib/components/ScanResultPreview.svelte';
+	import Seo from '$lib/components/Seo.svelte';
+
+	const jsonLd = [
+		{
+			'@context': 'https://schema.org',
+			'@type': 'Organization',
+			name: 'Cambium',
+			url: 'https://getcambiumapp.com',
+			logo: 'https://getcambiumapp.com/cambium-logo.png',
+			email: 'aftaab@aftaab.dev'
+		},
+		{
+			'@context': 'https://schema.org',
+			'@type': 'MobileApplication',
+			name: 'Cambium',
+			operatingSystem: 'iOS',
+			applicationCategory: 'LifestyleApplication',
+			url: 'https://getcambiumapp.com',
+			description:
+				'Identify plants, understand visible health concerns, get a clear care plan, and save detailed results in your Garden.',
+			offers: [
+				{ '@type': 'Offer', name: 'Free', price: '0', priceCurrency: 'USD' },
+				{ '@type': 'Offer', name: 'Annual', price: '24.99', priceCurrency: 'USD' },
+				{ '@type': 'Offer', name: "Founder's Lifetime", price: '49.99', priceCurrency: 'USD' }
+			]
+		}
+	];
 
 	const loopSteps = [
 		{
@@ -56,7 +83,7 @@
 		{
 			icon: 'privacy',
 			title: 'Privacy as a feature',
-			body: 'We don’t harvest your plant photos to train models you don’t benefit from. Photos leave the device only when needed for a result.'
+			body: 'We don’t harvest your plant photos to train models you don’t benefit from, and we don’t use advertising or tracking SDKs. Scan photos go only to our private relay to produce your result.'
 		}
 	];
 
@@ -75,21 +102,12 @@
 	];
 </script>
 
-<svelte:head>
-	<title>Cambium: Plant identification and care</title>
-	<meta
-		name="description"
-		content="Identify plants, understand visible health concerns, get a clear care plan, and save detailed results in your Garden."
-	/>
-	<meta property="og:title" content="Cambium: Plant identification and care" />
-	<meta
-		property="og:description"
-		content="Scan, understand, care, and save. Clear plant guidance without a required account."
-	/>
-	<meta property="og:type" content="website" />
-	<meta property="og:url" content="https://getcambiumapp.com" />
-	<meta name="twitter:card" content="summary_large_image" />
-</svelte:head>
+<Seo
+	title="Cambium: Plant Identification, Health & Care"
+	description="Identify plants, understand visible health concerns, get a clear care plan, and save detailed results in your Garden. Free to try, no account required."
+	path="/"
+	{jsonLd}
+/>
 
 <!-- Hero -->
 <section class="hero">
@@ -354,7 +372,7 @@
 				<span class="trust-code">03</span>
 				<div>
 					<strong>Photos stay yours</strong>
-					<span>On-device path keeps common IDs local. Cloud scans go only to our relay, not for model training.</span>
+					<span>Every scan photo goes only to our private relay to produce your result. Never sold, never used for ads, never used to train a model.</span>
 				</div>
 			</li>
 			<li>
