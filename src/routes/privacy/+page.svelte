@@ -56,7 +56,11 @@
 					<strong>Usage information:</strong> a randomly generated installation identifier and
 					monthly scan and diagnosis counts are sent to CambiumRelay to enforce free-plan limits and
 					prevent abuse. If you have an active subscription, your RevenueCat app user ID is sent so
-					the relay can verify entitlement and bypass those limits.
+					the relay can verify entitlement and bypass those limits. Cambium can also send optional,
+					aggregate product events such as onboarding completion, scan success, or a broad error
+					category. These events do not include photos, plant names, results, diagnoses, notes,
+					account identifiers, advertising identifiers, or the installation identifier, and can be
+					disabled in Profile.
 				</li>
 				<li>
 					<strong>Purchase information:</strong> Apple or Google processes payment details directly.
@@ -75,9 +79,9 @@
 			<h2>What Cambium does not do</h2>
 			<p>
 				Cambium does not sell personal information. Cambium does not include advertising SDKs,
-				third-party analytics SDKs, or crash-reporting SDKs of any kind — we don't know how many
-				sessions you have, what you tap, or how long you use the app, because we don't instrument
-				for it. We do not use your photos to train a Cambium model. Watering and care reminders are
+				third-party analytics SDKs, or crash-reporting SDKs of any kind. Optional first-party
+				aggregate product metrics do not create a behavioral profile and are retained for no more
+				than 30 days. We do not use your photos to train a Cambium model. Watering and care reminders are
 				scheduled entirely on your device; no notification content or push token is sent to a
 				server.
 			</p>

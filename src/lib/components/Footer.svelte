@@ -10,7 +10,7 @@
 				<span class="name">Cambium</span>
 			</a>
 			<p class="tagline">
-				Scan → Understand → Care → Save. Clear plant guidance in your pocket.
+				Scan → Understand → Care → Re-check. Clear plant guidance in your pocket.
 			</p>
 		</div>
 

@@ -63,7 +63,6 @@
 	h2 { font-size: 1.2rem; margin-bottom: 0.75rem; color: var(--text-primary); }
 	p, li { color: var(--text-secondary); font-size: 1.02rem; line-height: 1.65; }
 	ul { padding-left: 1.3rem; display: grid; gap: 0.55rem; }
-	li strong { color: var(--text-primary); }
 	a { color: var(--accent-primary); }
 	.request { display: inline-flex; margin-top: 0.75rem; padding: 0.85rem 1.1rem; border-radius: 999px; color: white; background: var(--accent-primary); font-weight: 700; text-decoration: none; }
 	.note { margin-top: 0.75rem; font-size: 0.875rem; }

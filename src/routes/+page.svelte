@@ -26,7 +26,7 @@
 			offers: [
 				{ '@type': 'Offer', name: 'Free', price: '0', priceCurrency: 'USD' },
 				{ '@type': 'Offer', name: 'Annual', price: '24.99', priceCurrency: 'USD' },
-				{ '@type': 'Offer', name: "Founder's Lifetime", price: '49.99', priceCurrency: 'USD' }
+				{ '@type': 'Offer', name: "Founder's Lifetime", price: '99', priceCurrency: 'USD', availabilityEnds: '2026-12-31' }
 			]
 		}
 	];
@@ -35,7 +35,7 @@
 		{
 			n: '01',
 			title: 'Scan',
-			body: 'Take or choose a clear plant photo. Cambium identifies the species and checks visible health.'
+			body: 'Take or choose a clear plant photo. Identification, basic care, and safety arrive first.'
 		},
 		{
 			n: '02',
@@ -49,16 +49,16 @@
 		},
 		{
 			n: '04',
-			title: 'Save',
-			body: 'Keep the plant and its detailed scan history in your Garden, locally or with optional private sync.'
+			title: 'Re-check',
+			body: 'Save the plant, follow its care plan, and compare later scans in a private recovery timeline.'
 		}
 	];
 
 	const features = [
 		{
 			icon: 'camera',
-			title: 'Species + health in one scan',
-			body: 'Not just a name. Every scan returns a health score and care summary, so you know how the plant is really doing.'
+			title: 'Identity first, health when you ask',
+			body: 'See the plant name, basic care, and safety first. A separate health check explains visible evidence and returns a score only when the image supports one.'
 		},
 		{
 			icon: 'plan',
@@ -67,8 +67,8 @@
 		},
 		{
 			icon: 'loop',
-			title: 'Detailed scan history',
-			body: 'Open saved scans from your Garden to revisit diagnoses, evidence, treatment steps, and follow-up guidance.'
+			title: 'A real recovery loop',
+			body: 'Schedule a re-check, compare photos and supported scores, add notes, and follow progress without pretending an image is certainty.'
 		},
 		{
 			icon: 'garden',
@@ -90,6 +90,8 @@
 	const freePerks = [
 		'3 scans per month',
 		'1 diagnosis per month',
+		'1 recovery re-check per month',
+		'1 active recovery plan',
 		'Up to 3 plants in Garden',
 		'Toxicity warnings (always)',
 		'Watering reminders'
@@ -98,7 +100,8 @@
 	const paidPerks = [
 		'Unlimited scans & diagnoses',
 		'Unlimited saved plants',
-		'Unlimited saved scan and diagnosis history'
+		'Unlimited saved scan and diagnosis history',
+		'Unlimited recovery plans, re-checks, notes, and progress'
 	];
 </script>
 
@@ -157,7 +160,7 @@
 					<span>Scan</span>
 					<span>Understand</span>
 					<span>Care</span>
-					<span>Save</span>
+					<span>Re-check</span>
 				</div>
 			</header>
 
@@ -239,25 +242,25 @@
 	<div class="container health-grid">
 		<div>
 			<p class="eyebrow">Health, not hype</p>
-			<h2>A score you can read at a glance</h2>
+			<h2>A score only when the image supports it</h2>
 			<p class="section-lede left">
-				Health is 0-100, banded in a plant person’s palette: moss for thriving, warm amber for
-				stable, terracotta when something needs care. Deliberately not traffic-light red/green.
+				When visible evidence supports a score, Cambium shows it on a 0–100 scale alongside
+				the observations behind it. If the photo is inconclusive, Cambium says so instead of inventing precision.
 			</p>
 			<ul class="bands">
 				<li>
 					<span class="dot thriving"></span>
-					<strong>80-100 Thriving</strong>
+					<strong>85-100 Healthy</strong>
 					<span>Deep moss green</span>
 				</li>
 				<li>
 					<span class="dot stable"></span>
-					<strong>50-79 Stable</strong>
+					<strong>65-84 Mild concern</strong>
 					<span>Warm amber</span>
 				</li>
 				<li>
 					<span class="dot struggling"></span>
-					<strong>0-49 Needs care</strong>
+					<strong>0-64 Needs attention</strong>
 					<span>Terracotta</span>
 				</li>
 			</ul>
@@ -310,7 +313,7 @@
 					<span class="amount">$24.99</span>
 					<span class="per">/ year</span>
 				</p>
-				<p class="price-note">Renews yearly until cancelled</p>
+				<p class="price-note">7 days free for eligible new subscribers, then renews yearly until cancelled</p>
 				<ul>
 					{#each paidPerks as perk}
 						<li>{perk}</li>
@@ -323,10 +326,10 @@
 				<span class="ribbon soft">Limited time</span>
 				<h3>Founder’s Lifetime</h3>
 				<p class="price">
-					<span class="amount">$49.99</span>
+					<span class="amount">$99</span>
 					<span class="per"> once</span>
 				</p>
-				<p class="price-note">One-time Cambium Plus access, no renewal</p>
+				<p class="price-note">One-time Cambium Plus access, no renewal · available through Dec 31, 2026</p>
 				<ul>
 					<li>Everything in Annual</li>
 					<li>Pay once, keep forever</li>
@@ -393,8 +396,8 @@
 			<p class="eyebrow light">Available on iOS</p>
 			<h2>Scan your first plant today</h2>
 			<p>
-				No account required to try. Identify a plant, see its health score, and keep the ones you
-				care about in your garden.
+				No account required to try. Identify a plant, request a visible-health check, and follow
+				its care and recovery in your Garden.
 			</p>
 		</div>
 		<div class="download-actions">

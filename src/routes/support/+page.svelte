@@ -8,11 +8,11 @@
 		},
 		{
 			q: "What's included in the free plan?",
-			a: '3 scans and 1 full diagnosis per month, up to 3 saved plants in your Garden, toxicity warnings (always free, never paywalled), and watering reminders.'
+			a: '3 identifications, 1 full diagnosis, and 1 recovery re-check per month; 1 active recovery plan; up to 3 saved plants; toxicity warnings; and watering reminders.'
 		},
 		{
 			q: 'What does Cambium Plus unlock?',
-			a: "Unlimited scans and diagnoses, unlimited saved plants, and unlimited saved scan and diagnosis history. Available as an annual subscription ($24.99/year) or a one-time Founder's Lifetime purchase ($49.99, while available)."
+			a: "Unlimited identification, diagnoses, saved plants, history, recovery plans, and guided re-checks. Annual is $24.99/year with a 7-day trial for eligible new subscribers. Founder's Lifetime is $99 once and is available through December 31, 2026. Your App Store shows the local price and eligibility before purchase."
 		},
 		{
 			q: 'How does plant identification actually work?',

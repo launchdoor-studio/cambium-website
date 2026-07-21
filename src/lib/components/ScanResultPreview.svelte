@@ -9,7 +9,7 @@
 	</div>
 
 	<div class="header-row">
-		<span class="chip">Scan result</span>
+		<span class="chip">Example result</span>
 	</div>
 
 	<div class="photo">
@@ -37,7 +37,7 @@
 		</div>
 		<div class="care-item">
 			<span class="k">Water</span>
-			<span class="v">Every 7-10 days</span>
+			<span class="v">Water when the top soil feels dry</span>
 		</div>
 		<div class="care-item toxicity">
 			<span class="k">Pets</span>
@@ -45,7 +45,7 @@
 		</div>
 	</div>
 
-	<div class="cta">Start recovery tracking</div>
+	<div class="cta">Start recovery plan</div>
 </div>
 
 <style>
