@@ -36,5 +36,4 @@ src/
 
 ## Notes
 
-- App Store badge links to a placeholder URL until the listing is live - update in `+page.svelte` (`#download`).
 - Contact email defaults to `aftaab@aftaab.dev`.

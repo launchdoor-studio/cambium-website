@@ -1,5 +1,7 @@
 <script lang="ts">
 	import logo from '$lib/assets/cambium-logo.png';
+
+	const appStoreUrl = 'https://apps.apple.com/us/app/cambium-plant-identifier/id6790491406';
 </script>
 
 <footer class="footer">
@@ -31,7 +33,7 @@
 			</div>
 			<div>
 				<h2>Download</h2>
-				<a href="/#download">App Store</a>
+				<a href={appStoreUrl}>App Store</a>
 			</div>
 		</nav>
 	</div>

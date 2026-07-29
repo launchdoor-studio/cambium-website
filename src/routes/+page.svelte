@@ -5,6 +5,8 @@
 	import ScanResultPreview from '$lib/components/ScanResultPreview.svelte';
 	import Seo from '$lib/components/Seo.svelte';
 
+	const appStoreUrl = 'https://apps.apple.com/us/app/cambium-plant-identifier/id6790491406';
+
 	const jsonLd = [
 		{
 			'@context': 'https://schema.org',
@@ -21,6 +23,7 @@
 			operatingSystem: 'iOS',
 			applicationCategory: 'LifestyleApplication',
 			url: 'https://getcambiumapp.com',
+			installUrl: appStoreUrl,
 			description:
 				'Identify plants, understand visible health concerns, get a clear care plan, and save detailed results in your Garden.',
 			offers: [
@@ -116,7 +119,7 @@
 <section class="hero">
 	<div class="container hero-grid">
 		<div class="hero-copy">
-			<p class="eyebrow">Plant identification &amp; health</p>
+			<p class="eyebrow">Now available on the App Store</p>
 			<h1>
 				Know what it is.<br />
 				<span class="soft">Know what it needs.</span>
@@ -126,7 +129,7 @@
 				<span class="em">clear care guidance</span> you can save in your Garden.
 			</p>
 			<div class="hero-cta">
-				<Button href="/#download" variant="primary">Download on the App Store</Button>
+				<Button href={appStoreUrl} variant="primary">Download on the App Store</Button>
 				<Button href="#how-it-works" variant="secondary">See how it works</Button>
 			</div>
 			<ul class="trust-pills" aria-label="Product promises">
@@ -303,7 +306,7 @@
 						<li>{perk}</li>
 					{/each}
 				</ul>
-				<Button href="/#download" variant="secondary" class="full">Start free</Button>
+				<Button href={appStoreUrl} variant="secondary" class="full">Start free</Button>
 			</article>
 
 			<article class="price-card featured">
@@ -319,7 +322,7 @@
 						<li>{perk}</li>
 					{/each}
 				</ul>
-				<Button href="/#download" variant="primary" class="full">Choose annual</Button>
+				<Button href={appStoreUrl} variant="primary" class="full">Choose annual</Button>
 			</article>
 
 			<article class="price-card founders">
@@ -336,7 +339,7 @@
 					<li>Early supporter pricing</li>
 					<li>Real scarcity window, not fake urgency</li>
 				</ul>
-				<Button href="/#download" variant="secondary" class="full">Claim founder’s deal</Button>
+				<Button href={appStoreUrl} variant="secondary" class="full">Claim founder’s deal</Button>
 			</article>
 		</div>
 
@@ -393,7 +396,7 @@
 <section id="download" class="section download">
 	<div class="container download-card">
 		<div>
-			<p class="eyebrow light">Available on iOS</p>
+			<p class="eyebrow light">Now available on iOS</p>
 			<h2>Scan your first plant today</h2>
 			<p>
 				No account required to try. Identify a plant, request a visible-health check, and follow
@@ -401,10 +404,9 @@
 			</p>
 		</div>
 		<div class="download-actions">
-			<!-- Replace href with App Store URL when live -->
 			<a
 				class="store-link"
-				href="https://apps.apple.com/app/cambium"
+				href={appStoreUrl}
 				aria-label="Download Cambium on the App Store"
 			>
 				<span class="device-icon" aria-hidden="true"></span>
