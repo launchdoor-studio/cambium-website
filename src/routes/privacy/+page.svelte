@@ -55,17 +55,18 @@
 				<li>
 					<strong>Usage information:</strong> a randomly generated installation identifier and
 					monthly scan and diagnosis counts are sent to CambiumRelay to enforce free-plan limits and
-					prevent abuse. If you have an active subscription, your RevenueCat app user ID is sent so
-					the relay can verify entitlement and bypass those limits. Cambium can also send optional,
-					aggregate product events such as onboarding completion, scan success, or a broad error
-					category. These events do not include photos, plant names, results, diagnoses, notes,
-					account identifiers, advertising identifiers, or the installation identifier, and can be
-					disabled in Profile.
+					prevent abuse. If you have an active purchase, the App Store receipt for that purchase,
+					signed by Apple, is sent so the relay can confirm it and bypass those limits. It records
+					which Cambium product you bought and when it expires, and nothing about your identity or
+					payment details. Cambium can also send optional, aggregate product events such as
+					onboarding completion, scan success, or a broad error category. These events do not
+					include photos, plant names, results, diagnoses, notes, account identifiers, advertising
+					identifiers, or the installation identifier, and can be disabled in Profile.
 				</li>
 				<li>
-					<strong>Purchase information:</strong> Apple or Google processes payment details directly.
-					Cambium uses RevenueCat to receive product and entitlement information needed to unlock
-					paid features; neither Cambium nor RevenueCat receives your full card or bank details.
+					<strong>Purchase information:</strong> Apple processes payment details directly and is the
+					only payment processor. Cambium receives only the product and expiry information needed
+					to unlock paid features, and never your card or bank details.
 				</li>
 				<li>
 					<strong>Support messages:</strong> if you contact support, we receive the information you
@@ -101,9 +102,9 @@
 			<p>
 				Cambium relies on Supabase for authentication, database, and private photo storage;
 				Cloudflare for CambiumRelay and usage counters; OpenAI for image-based plant analysis;
-				RevenueCat for purchase entitlement management; and Apple or Google for sign-in,
-				distribution, and payment processing. These providers process information only as needed to
-				provide their services and under their own applicable terms and privacy policies.
+				Apple for distribution, payment processing, and sign-in; and Google for sign-in. These
+				providers process information only as needed to provide their services and under their own
+				applicable terms and privacy policies.
 			</p>
 		</section>
 
@@ -135,7 +136,7 @@
 				<li>Request deletion of your account and cloud-synced data at any time (see above).</li>
 				<li
 					>Manage or cancel a subscription through Profile → Manage store subscription, or directly
-					in your App Store or Google Play account.</li
+					in your App Store account.</li
 				>
 			</ul>
 		</section>
