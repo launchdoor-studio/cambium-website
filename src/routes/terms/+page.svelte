@@ -50,8 +50,7 @@
 		<section>
 			<h2>Purchases</h2>
 			<p>
-				Purchases are processed by Apple or Google and are subject to the terms of the applicable
-				store. An annual subscription renews automatically unless canceled through your store
+				Purchases are processed by Apple and are subject to the terms of the App Store. An annual subscription renews automatically unless canceled through your store
 				account before renewal. A Founder's Lifetime purchase is a one-time, non-consumable
 				purchase that unlocks the Cambium Plus functionality offered with that product; it does
 				not promise every future product or service. Prices and any trial terms are shown by the

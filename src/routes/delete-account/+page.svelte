@@ -44,8 +44,8 @@
 			<ul>
 				<li>Deletion cannot be undone.</li>
 				<li>Records stored only on a device are not touched by this request. Remove those by deleting the relevant plants in the app or uninstalling Cambium.</li>
-				<li>Deleting your account does not cancel an Apple or Google subscription. Cancel it separately in your store account (Profile → Manage store subscription in the app, or directly in the App Store / Google Play).</li>
-				<li>Purchase records retained by Apple or Google are governed by their own policies.</li>
+				<li>Deleting your account does not cancel an App Store subscription. Cancel it separately in your Apple account (Profile → Manage store subscription in the app, or directly in the App Store).</li>
+				<li>Purchase records retained by Apple are governed by Apple's own policies.</li>
 			</ul>
 		</section>
 
