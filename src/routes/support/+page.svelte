@@ -28,7 +28,7 @@
 		},
 		{
 			q: 'How do I cancel my subscription?',
-			a: 'Open Cambium → Profile → Manage store subscription, which opens your Apple or Google subscription settings directly. You can also cancel anytime from the App Store or Google Play app itself.'
+			a: 'Open Cambium → Profile → Manage store subscription, which opens your Apple subscription settings directly. You can also cancel anytime from the App Store app itself.'
 		},
 		{
 			q: 'How do I restore a purchase on a new device?',
