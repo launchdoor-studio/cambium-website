@@ -92,8 +92,8 @@
 
 	const freePerks = [
 		'3 scans per month',
-		'1 diagnosis per month',
-		'1 recovery re-check per month',
+		'2 diagnoses per month',
+		'3 recovery re-checks per month',
 		'1 active recovery plan',
 		'Up to 3 plants in Garden',
 		'Toxicity warnings (always)',

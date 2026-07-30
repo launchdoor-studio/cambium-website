@@ -8,7 +8,7 @@
 		},
 		{
 			q: "What's included in the free plan?",
-			a: '3 identifications, 1 full diagnosis, and 1 recovery re-check per month; 1 active recovery plan; up to 3 saved plants; toxicity warnings; and watering reminders.'
+			a: '3 identifications, 2 full diagnoses, and 3 recovery re-checks per month; 1 active recovery plan; up to 3 saved plants; toxicity warnings; and watering reminders. Enough to follow one plant through a full recovery before deciding whether to upgrade.'
 		},
 		{
 			q: 'What does Cambium Plus unlock?',
