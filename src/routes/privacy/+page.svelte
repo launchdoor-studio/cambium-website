@@ -56,17 +56,20 @@
 					<strong>Usage information:</strong> a randomly generated installation identifier and
 					monthly scan and diagnosis counts are sent to CambiumRelay to enforce free-plan limits and
 					prevent abuse. If you have an active purchase, the App Store receipt for that purchase,
-					signed by Apple, is sent so the relay can confirm it and bypass those limits. It records
-					which Cambium product you bought and when it expires, and nothing about your identity or
-					payment details. Cambium can also send optional, aggregate product events such as
-					onboarding completion, scan success, or a broad error category. These events do not
-					include photos, plant names, results, diagnoses, notes, account identifiers, advertising
-					identifiers, or the installation identifier, and can be disabled in Profile.
+					signed by Apple, is sent so the relay can confirm it and bypass those limits. It identifies
+					which Cambium product you bought and when it expires, and — if you are signed in — the
+					Cambium account it belongs to. It never includes card or bank details, and the relay
+					verifies it and discards it rather than storing it. Cambium can also send optional,
+					aggregate product events such as onboarding completion, scan success, or a broad error
+					category. These events do not include photos, plant names, results, diagnoses, notes,
+					account identifiers, advertising identifiers, or the installation identifier, and can be
+					disabled in Profile.
 				</li>
 				<li>
 					<strong>Purchase information:</strong> Apple processes payment details directly and is the
-					only payment processor. Cambium receives only the product and expiry information needed
-					to unlock paid features, and never your card or bank details.
+					only payment processor. Cambium receives only what unlocking paid features requires —
+					the product, its expiry, and the Cambium account it belongs to when you are signed in —
+					and never your card or bank details.
 				</li>
 				<li>
 					<strong>Support messages:</strong> if you contact support, we receive the information you
