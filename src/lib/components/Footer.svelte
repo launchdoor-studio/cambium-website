@@ -1,7 +1,8 @@
 <script lang="ts">
 	import logo from '$lib/assets/cambium-logo.png';
+	import { env } from '$env/dynamic/public';
 
-	const appStoreUrl = 'https://apps.apple.com/us/app/cambium-plant-identifier/id6790491406';
+	const appStoreUrl = env.PUBLIC_APP_STORE_URL || 'https://apps.apple.com/';
 </script>
 
 <footer class="footer">
@@ -28,8 +29,8 @@
 				<a href="/support">Support</a>
 				<a href="/privacy">Privacy</a>
 				<a href="/terms">Terms</a>
-				<a href="/delete-account">Delete account</a>
-				<a href="mailto:aftaab@aftaab.dev">Contact</a>
+				<a href="/delete-account">Data deletion</a>
+				<a href="mailto:support@getcambiumapp.com">Contact</a>
 			</div>
 			<div>
 				<h2>Download</h2>

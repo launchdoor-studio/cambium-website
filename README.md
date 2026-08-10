@@ -2,8 +2,8 @@
 
 Marketing site for [getcambiumapp.com](https://getcambiumapp.com) - SvelteKit + static adapter.
 
-Design tokens and UI language match the Flutter app (`cambium_app/lib/core/design_system`
-and `cambium-spec.md` §2): warm off-white / near-black backgrounds, deep moss accent,
+Design tokens and UI language match the native app (`Cambium/DesignSystem/` and
+`cambium-spec.md`): warm off-white / near-black backgrounds, deep moss accent,
 terracotta/amber/moss health bands, and a calm premium plant-shop tone.
 
 ## Develop
@@ -36,4 +36,4 @@ src/
 
 ## Notes
 
-- Contact email defaults to `aftaab@aftaab.dev`.
+- Support and privacy contact: `support@getcambiumapp.com`.

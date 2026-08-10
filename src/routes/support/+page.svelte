@@ -4,7 +4,7 @@
 	const faqs = [
 		{
 			q: 'Do I need an account to use Cambium?',
-			a: 'No. You can scan plants and keep a local Garden without signing in. Signing in with Apple or Google is optional and enables private sync across devices.'
+			a: 'No. Cambium has no sign-in or account system. Your Garden, photos, notes, and recovery history stay on your iPhone unless you explicitly export them.'
 		},
 		{
 			q: "What's included in the free plan?",
@@ -28,19 +28,19 @@
 		},
 		{
 			q: 'How do I cancel my subscription?',
-			a: 'Open Cambium → Profile → Manage store subscription, which opens your Apple subscription settings directly. You can also cancel anytime from the App Store app itself.'
+			a: 'Open Cambium → Settings → Manage subscription, which opens your Apple subscription settings directly. You can also cancel anytime from the App Store app itself.'
 		},
 		{
 			q: 'How do I restore a purchase on a new device?',
-			a: 'Open Cambium → Profile → Restore purchases.'
+			a: 'Open Cambium → Settings → Restore purchases.'
 		},
 		{
 			q: 'How do I export my data?',
-			a: 'Open Cambium → Profile → Export my data to share a JSON file containing your plants, care profiles, scans, diagnoses, treatment steps, and recovery history.'
+			a: 'Open Cambium → Settings → Export my data to share a JSON file containing your plants, photos, care profiles, scans, diagnoses, treatment steps, and recovery history.'
 		},
 		{
-			q: 'How do I delete my account and data?',
-			a: "Account deletion is currently handled as a request rather than an in-app button. Visit our account deletion page for how to request it and exactly what gets removed."
+			q: 'How do I delete my data?',
+			a: 'Cambium has no account or cloud Garden. Open Cambium → Settings → Delete all local data. You can choose whether to reset the anonymous monthly-usage identity too.'
 		},
 		{
 			q: "The camera won't open, or the photo picker isn't working.",
@@ -56,7 +56,7 @@
 		},
 		{
 			q: "I hit a monthly limit but I'm subscribed to Cambium Plus.",
-			a: 'Force-quit and reopen Cambium so it can re-check your subscription status, then try Profile → Restore purchases. If the limit still shows, contact support.'
+			a: 'Force-quit and reopen Cambium so it can re-check your subscription status, then try Settings → Restore purchases. If the limit still shows, contact support.'
 		}
 	];
 
@@ -73,7 +73,7 @@
 
 <Seo
 	title="Support | Cambium"
-	description="Get help with Cambium: account, subscriptions, scans, diagnoses, notifications, and data questions answered."
+	description="Get help with Cambium subscriptions, scans, diagnoses, notifications, and local data."
 	path="/support"
 	{jsonLd}
 />
@@ -84,12 +84,12 @@
 		<h1>Support</h1>
 		<p class="lede">
 			Answers to common questions below. Can't find what you need? Email us directly, or use
-			Profile → Contact support in the app, which automatically includes your app version and
+			Settings → Contact support in the app, which includes your app version and
 			platform so we can help faster.
 		</p>
 
-		<a class="contact" href="mailto:aftaab@aftaab.dev?subject=Cambium%20Support">
-			Email aftaab@aftaab.dev
+		<a class="contact" href="mailto:support@getcambiumapp.com?subject=Cambium%20Support">
+			Email support@getcambiumapp.com
 		</a>
 
 		<section class="faqs">
@@ -106,7 +106,7 @@
 			<ul>
 				<li><a href="/privacy">Privacy Policy</a></li>
 				<li><a href="/terms">Terms of Use</a></li>
-				<li><a href="/delete-account">Delete your account</a></li>
+				<li><a href="/delete-account">Delete your data</a></li>
 			</ul>
 		</section>
 

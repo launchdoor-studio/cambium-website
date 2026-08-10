@@ -1,6 +1,6 @@
 <script lang="ts">
 	import Seo from '$lib/components/Seo.svelte';
-	const updated = 'July 20, 2026';
+	const updated = 'August 9, 2026';
 </script>
 
 <Seo
@@ -38,12 +38,12 @@
 		</section>
 
 		<section>
-			<h2>Accounts and saved data</h2>
+			<h2>Saved data</h2>
 			<p>
-				An account is optional. You are responsible for activity under your account and for
-				maintaining access to the Apple or Google account used to sign in. You can export your
-				local data from Profile → Export my data, and request deletion of your account from our
-				<a href="/delete-account">account deletion page</a>.
+				Cambium does not create user accounts or synchronize a Garden to our servers. Saved
+				plants, photos, scans, diagnoses, notes, and recovery history remain on your iPhone.
+				You can export or delete this local data from Settings. Removing the app can also remove
+				local data, subject to your device backup settings.
 			</p>
 		</section>
 
@@ -61,8 +61,8 @@
 		<section>
 			<h2>Availability and changes</h2>
 			<p>
-				We may improve, replace, suspend, or discontinue parts of Cambium. Online analysis and
-				synchronization require compatible devices, network access, and third-party services. We
+				We may improve, replace, suspend, or discontinue parts of Cambium. Online analysis
+				requires a compatible iPhone, network access, and third-party services. We
 				do not guarantee uninterrupted availability or that every plant can be identified.
 			</p>
 		</section>
@@ -83,7 +83,7 @@
 				When downloaded through Apple, Apple's
 				<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Standard EULA</a>
 				also applies. Questions about these terms can be sent to
-				<a href="mailto:aftaab@aftaab.dev">aftaab@aftaab.dev</a>.
+				<a href="mailto:support@getcambiumapp.com">support@getcambiumapp.com</a>.
 			</p>
 		</section>
 

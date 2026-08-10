@@ -4,8 +4,11 @@
 	import PhoneFrame from '$lib/components/PhoneFrame.svelte';
 	import ScanResultPreview from '$lib/components/ScanResultPreview.svelte';
 	import Seo from '$lib/components/Seo.svelte';
+	import { env } from '$env/dynamic/public';
 
-	const appStoreUrl = 'https://apps.apple.com/us/app/cambium-plant-identifier/id6790491406';
+	const appStoreListingReady = Boolean(env.PUBLIC_APP_STORE_URL);
+	const appStoreUrl = env.PUBLIC_APP_STORE_URL || 'https://apps.apple.com/';
+	const storeCTA = appStoreListingReady ? 'Open App Store' : 'Coming soon on the App Store';
 
 	const jsonLd = [
 		{
@@ -23,7 +26,7 @@
 			operatingSystem: 'iOS',
 			applicationCategory: 'LifestyleApplication',
 			url: 'https://getcambiumapp.com',
-			installUrl: appStoreUrl,
+			...(appStoreListingReady ? { installUrl: appStoreUrl } : {}),
 			description:
 				'Identify plants, understand visible health concerns, get a clear care plan, and save detailed results in your Garden.',
 			offers: [
@@ -119,7 +122,7 @@
 <section class="hero">
 	<div class="container hero-grid">
 		<div class="hero-copy">
-			<p class="eyebrow">Now available on the App Store</p>
+			<p class="eyebrow">{appStoreListingReady ? 'Now available on the App Store' : 'Native iPhone app coming soon'}</p>
 			<h1>
 				Know what it is.<br />
 				<span class="soft">Know what it needs.</span>
@@ -129,13 +132,13 @@
 				<span class="em">clear care guidance</span> you can save in your Garden.
 			</p>
 			<div class="hero-cta">
-				<Button href={appStoreUrl} variant="primary">Download on the App Store</Button>
+				<Button href={appStoreUrl} variant="primary">{storeCTA}</Button>
 				<Button href="#how-it-works" variant="secondary">See how it works</Button>
 			</div>
 			<ul class="trust-pills" aria-label="Product promises">
 				<li>Free to try, no account required</li>
 				<li>Clear annual or one-time pricing</li>
-				<li>Optional private sync</li>
+				<li>Garden stays on your iPhone</li>
 			</ul>
 		</div>
 
@@ -306,7 +309,7 @@
 						<li>{perk}</li>
 					{/each}
 				</ul>
-				<Button href={appStoreUrl} variant="secondary" class="full">Start free</Button>
+				<Button href={appStoreUrl} variant="secondary" class="full">{storeCTA}</Button>
 			</article>
 
 			<article class="price-card featured">
@@ -322,7 +325,7 @@
 						<li>{perk}</li>
 					{/each}
 				</ul>
-				<Button href={appStoreUrl} variant="primary" class="full">Choose annual</Button>
+				<Button href={appStoreUrl} variant="primary" class="full">{storeCTA}</Button>
 			</article>
 
 			<article class="price-card founders">
@@ -339,7 +342,7 @@
 					<li>Early supporter pricing</li>
 					<li>Real scarcity window, not fake urgency</li>
 				</ul>
-				<Button href={appStoreUrl} variant="secondary" class="full">Claim founder’s deal</Button>
+				<Button href={appStoreUrl} variant="secondary" class="full">{storeCTA}</Button>
 			</article>
 		</div>
 
@@ -371,7 +374,7 @@
 				<span class="trust-code">02</span>
 				<div>
 					<strong>Cancel in two taps</strong>
-					<span>Profile → Subscription → Manage. Direct deep link to system subscriptions.</span>
+					<span>Settings → Manage subscription. Direct link to Apple’s subscription controls.</span>
 				</div>
 			</li>
 			<li>
@@ -396,7 +399,7 @@
 <section id="download" class="section download">
 	<div class="container download-card">
 		<div>
-			<p class="eyebrow light">Now available on iOS</p>
+			<p class="eyebrow light">{appStoreListingReady ? 'Now available on iOS' : 'Coming soon to iPhone'}</p>
 			<h2>Scan your first plant today</h2>
 			<p>
 				No account required to try. Identify a plant, request a visible-health check, and follow
@@ -412,7 +415,7 @@
 				<span class="device-icon" aria-hidden="true"></span>
 				<span>
 					<span class="store-kicker">iPhone app</span>
-					<span class="store-label">Open App Store</span>
+					<span class="store-label">{storeCTA}</span>
 				</span>
 			</a>
 			<div class="download-meta" aria-label="Download notes">
