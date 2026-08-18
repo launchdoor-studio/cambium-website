@@ -1,8 +1,6 @@
 <script lang="ts">
 	import logo from '$lib/assets/cambium-logo.png';
-	import { env } from '$env/dynamic/public';
-
-	const appStoreUrl = env.PUBLIC_APP_STORE_URL || 'https://apps.apple.com/';
+	import { APP_STORE_URL } from '$lib/appStore';
 </script>
 
 <footer class="footer">
@@ -34,7 +32,7 @@
 			</div>
 			<div>
 				<h2>Download</h2>
-				<a href={appStoreUrl}>App Store</a>
+				<a href={APP_STORE_URL}>App Store</a>
 			</div>
 		</nav>
 	</div>

@@ -4,11 +4,9 @@
 	import PhoneFrame from '$lib/components/PhoneFrame.svelte';
 	import ScanResultPreview from '$lib/components/ScanResultPreview.svelte';
 	import Seo from '$lib/components/Seo.svelte';
-	import { env } from '$env/dynamic/public';
+	import { APP_STORE_URL } from '$lib/appStore';
 
-	const appStoreListingReady = Boolean(env.PUBLIC_APP_STORE_URL);
-	const appStoreUrl = env.PUBLIC_APP_STORE_URL || 'https://apps.apple.com/';
-	const storeCTA = appStoreListingReady ? 'Open App Store' : 'Coming soon on the App Store';
+	const storeCTA = 'Download on the App Store';
 
 	const jsonLd = [
 		{
@@ -26,7 +24,7 @@
 			operatingSystem: 'iOS',
 			applicationCategory: 'LifestyleApplication',
 			url: 'https://getcambiumapp.com',
-			...(appStoreListingReady ? { installUrl: appStoreUrl } : {}),
+			installUrl: APP_STORE_URL,
 			description:
 				'Identify plants, understand visible health concerns, get a clear care plan, and save detailed results in your Garden.',
 			offers: [
@@ -122,7 +120,7 @@
 <section class="hero">
 	<div class="container hero-grid">
 		<div class="hero-copy">
-			<p class="eyebrow">{appStoreListingReady ? 'Now available on the App Store' : 'Native iPhone app coming soon'}</p>
+			<p class="eyebrow">Now available on the App Store</p>
 			<h1>
 				Know what it is.<br />
 				<span class="soft">Know what it needs.</span>
@@ -132,7 +130,7 @@
 				<span class="em">clear care guidance</span> you can save in your Garden.
 			</p>
 			<div class="hero-cta">
-				<Button href={appStoreUrl} variant="primary">{storeCTA}</Button>
+				<Button href={APP_STORE_URL} variant="primary">{storeCTA}</Button>
 				<Button href="#how-it-works" variant="secondary">See how it works</Button>
 			</div>
 			<ul class="trust-pills" aria-label="Product promises">
@@ -309,7 +307,7 @@
 						<li>{perk}</li>
 					{/each}
 				</ul>
-				<Button href={appStoreUrl} variant="secondary" class="full">{storeCTA}</Button>
+				<Button href={APP_STORE_URL} variant="secondary" class="full">{storeCTA}</Button>
 			</article>
 
 			<article class="price-card featured">
@@ -325,7 +323,7 @@
 						<li>{perk}</li>
 					{/each}
 				</ul>
-				<Button href={appStoreUrl} variant="primary" class="full">{storeCTA}</Button>
+				<Button href={APP_STORE_URL} variant="primary" class="full">{storeCTA}</Button>
 			</article>
 
 			<article class="price-card founders">
@@ -342,7 +340,7 @@
 					<li>Early supporter pricing</li>
 					<li>Real scarcity window, not fake urgency</li>
 				</ul>
-				<Button href={appStoreUrl} variant="secondary" class="full">{storeCTA}</Button>
+				<Button href={APP_STORE_URL} variant="secondary" class="full">{storeCTA}</Button>
 			</article>
 		</div>
 
@@ -399,7 +397,7 @@
 <section id="download" class="section download">
 	<div class="container download-card">
 		<div>
-			<p class="eyebrow light">{appStoreListingReady ? 'Now available on iOS' : 'Coming soon to iPhone'}</p>
+			<p class="eyebrow light">Now available on iOS</p>
 			<h2>Scan your first plant today</h2>
 			<p>
 				No account required to try. Identify a plant, request a visible-health check, and follow
@@ -409,7 +407,7 @@
 		<div class="download-actions">
 			<a
 				class="store-link"
-				href={appStoreUrl}
+				href={APP_STORE_URL}
 				aria-label="Download Cambium on the App Store"
 			>
 				<span class="device-icon" aria-hidden="true"></span>
