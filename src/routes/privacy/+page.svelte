@@ -1,6 +1,6 @@
 <script lang="ts">
 	import Seo from '$lib/components/Seo.svelte';
-	const updated = 'August 9, 2026';
+	const updated = 'September 3, 2026';
 </script>
 
 <Seo
@@ -18,8 +18,10 @@
 		<section>
 			<h2>Overview</h2>
 			<p>
-				Cambium is a plant-identification and care application provided by MaskedSyntax. It does
-				not require or offer an account. Your Garden is stored locally on your iPhone. Plant
+				Cambium is a plant-identification and care application provided by MaskedSyntax. A
+				Cambium account is optional for free use and existing App Store purchases, and required
+				before a new purchase so paid access can be used across supported platforms. Your Garden
+				is stored locally on your iPhone. Plant
 				photos are sent for analysis only when you choose to identify a plant or check its visible
 				health. This policy describes what Cambium does today.
 			</p>
@@ -28,6 +30,13 @@
 		<section>
 			<h2>Information we process</h2>
 			<ul>
+				<li>
+					<strong>Account information:</strong> if you choose to sign in, Firebase Authentication
+					processes your email address, provider account identifier, Firebase user identifier, and
+					any name you choose to share through Apple or Google. Cambium uses the Firebase identifier
+					to connect purchase access across platforms. Your account does not upload or synchronize
+					your Garden.
+				</li>
 				<li>
 					<strong>Plant photos and scan results:</strong> every photo submitted for identification
 					or diagnosis is sent from the app to CambiumRelay (our server), which forwards it to
@@ -59,9 +68,10 @@
 					disabled in Settings.
 				</li>
 				<li>
-					<strong>Purchase information:</strong> Apple processes payment details directly and is the
-					only payment processor. Cambium receives only what unlocking paid features requires —
-					the product and its expiry — and never your card or bank details.
+					<strong>Purchase information:</strong> Apple processes iOS payment details directly.
+					Cambium and RevenueCat receive the product, purchase status, trial status, store, and expiry
+					needed to unlock paid features and synchronize access. They never receive your card or bank
+					details. Existing purchases can still be verified directly from Apple without an account.
 				</li>
 				<li>
 					<strong>Support messages:</strong> if you contact support, we receive the information you
@@ -75,7 +85,8 @@
 			<h2>What Cambium does not do</h2>
 			<p>
 				Cambium does not sell personal information. Cambium does not include advertising SDKs,
-				third-party analytics SDKs, or crash-reporting SDKs of any kind. Optional first-party
+				third-party analytics SDKs, or crash-reporting SDKs. Firebase Authentication and RevenueCat
+				are used for account and purchase functionality, not advertising or cross-app tracking. Optional first-party
 				aggregate product metrics do not create a behavioral profile and are retained for no more
 				than 30 days. We do not use your photos to train a Cambium model. Watering and care reminders are
 				scheduled entirely on your device; no notification content or push token is sent to a
@@ -95,9 +106,10 @@
 		<section>
 			<h2>Service providers</h2>
 			<p>
-				Cambium relies on Cloudflare for CambiumRelay and anonymous usage counters; OpenAI for
-				image-based plant analysis; and Apple for local app storage, distribution, and payment
-				processing. Cambium sends OpenAI a hashed safety identifier rather than its installation
+				Cambium relies on Cloudflare for CambiumRelay and usage counters; OpenAI for image-based
+				plant analysis; Apple for local app storage, distribution, and iOS payment processing;
+				Google Firebase for optional authentication; and RevenueCat for purchase entitlement
+				management across supported platforms. Cambium sends OpenAI a hashed safety identifier rather than its installation
 				UUID and requests that API responses are not stored. These
 				providers process information only as needed to provide their services and under their own
 				applicable terms and privacy policies.
@@ -112,10 +124,11 @@
 				with a random installation identifier only as long as needed to enforce the free tier.
 			</p>
 			<p>
-				There is no Cambium account or cloud Garden to request that we delete. See our <a
-					href="/delete-account">data deletion instructions</a> for local deletion and monthly-usage
-				identity reset. Support messages remain in our support mailbox as needed to respond and
-				maintain ordinary business records.
+				You can delete a Cambium account in Settings after confirming your identity. This removes
+				the Firebase authentication account and Cambium's RevenueCat customer record and clears its
+				cached entitlement status. Account deletion does not cancel or erase a purchase record held
+				by Apple. See our <a href="/delete-account">data deletion instructions</a>. Support messages
+				remain in our support mailbox as needed to respond and maintain ordinary business records.
 			</p>
 		</section>
 
@@ -123,6 +136,8 @@
 			<h2>Your choices</h2>
 			<ul>
 				<li>Use scanning and local Garden storage without an account.</li>
+				<li>Sign in with Apple, Google, or a passwordless email link and link providers with your consent.</li>
+				<li>Delete your Cambium account from Settings.</li>
 				<li>Export your local data as JSON from Settings → Export my data.</li>
 				<li>Delete all Garden data and optionally reset the usage identity from Settings.</li>
 				<li>Disable notification permission in your device settings.</li>

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import Seo from '$lib/components/Seo.svelte';
-	const updated = 'August 9, 2026';
+	const updated = 'September 3, 2026';
 </script>
 
 <Seo
@@ -40,10 +40,12 @@
 		<section>
 			<h2>Saved data</h2>
 			<p>
-				Cambium does not create user accounts or synchronize a Garden to our servers. Saved
-				plants, photos, scans, diagnoses, notes, and recovery history remain on your iPhone.
-				You can export or delete this local data from Settings. Removing the app can also remove
-				local data, subject to your device backup settings.
+				A Cambium account is optional for free use and existing App Store purchases. It is
+				required before a new purchase so entitlement ownership can be used across supported
+				platforms. Accounts do not synchronize a Garden to our servers. Saved plants, photos,
+				scans, diagnoses, notes, and recovery history remain on your iPhone. You can export or
+				delete this local data from Settings. Removing the app can also remove local data,
+				subject to your device backup settings.
 			</p>
 		</section>
 
@@ -55,6 +57,8 @@
 				purchase that unlocks the Cambium Plus functionality offered with that product; it does
 				not promise every future product or service. Prices and any trial terms are shown by the
 				store before confirmation. Refunds are handled under the applicable store policy.
+				Deleting a Cambium account does not cancel, refund, or erase an Apple purchase. Store
+				billing must be managed separately through the applicable store account.
 			</p>
 		</section>
 

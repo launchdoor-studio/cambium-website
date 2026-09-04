@@ -4,7 +4,7 @@
 
 <Seo
 	title="Delete your Cambium data"
-	description="Delete Cambium’s local Garden data and reset its anonymous usage identity."
+	description="Delete your Cambium account, local Garden data, and monthly usage identity."
 	path="/delete-account"
 />
 
@@ -13,9 +13,22 @@
 		<p class="eyebrow">Data controls</p>
 		<h1>Delete your Cambium data</h1>
 		<p class="lede">
-			Cambium has no user account and does not keep a cloud copy of your Garden. Your plants,
-			photos, scans, diagnoses, notes, and recovery history are stored on your iPhone.
+			Cambium accounts carry purchase access across platforms. Your Garden is still stored only
+			on your device and is not part of your account.
 		</p>
+
+		<section>
+			<h2>Delete your Cambium account</h2>
+			<p>
+				Open Cambium → Settings → Account → Delete Cambium account. Confirm your identity with a
+				linked sign-in method, review the subscription warning, and confirm deletion. Cambium removes
+				the Firebase authentication account, its RevenueCat customer record, and cached entitlement
+				status. If the in-app control is unavailable, contact support below.
+			</p>
+			<a class="request" href="mailto:support@getcambiumapp.com?subject=Cambium%20account%20deletion%20help">
+				Get account deletion help
+			</a>
+		</section>
 
 		<section>
 			<h2>Delete everything in the app</h2>
@@ -32,6 +45,7 @@
 		<section>
 			<h2>What gets deleted</h2>
 			<ul>
+				<li>Your Firebase account and RevenueCat customer record, when you delete your account.</li>
 				<li>Saved plants, cover photos, scans, diagnoses, and care profiles.</li>
 				<li>Recovery episodes, comparison photos, notes, treatment progress, and reminders.</li>
 				<li>The random monthly-usage identity, only if you choose the reset option.</li>
@@ -42,6 +56,7 @@
 			<h2>Important details</h2>
 			<ul>
 				<li>Deletion cannot be undone.</li>
+				<li>Deleting an account does not delete the local Garden. Use Delete all local data separately.</li>
 				<li>Deleting local data does not cancel an App Store subscription. Cancel it separately through Cambium Settings or your Apple account.</li>
 				<li>Purchase records retained by Apple are governed by Apple's own policies.</li>
 				<li>Uninstalling Cambium also removes local app data, subject to your device backup settings.</li>

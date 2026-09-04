@@ -4,7 +4,7 @@
 	const faqs = [
 		{
 			q: 'Do I need an account to use Cambium?',
-			a: 'No. Cambium has no sign-in or account system. Your Garden, photos, notes, and recovery history stay on your iPhone unless you explicitly export them.'
+			a: 'Not for free use or an existing App Store purchase. Sign-in is required before a new purchase so Plus can work across supported platforms. Your Garden, photos, notes, and recovery history stay on your iPhone unless you explicitly export them.'
 		},
 		{
 			q: "What's included in the free plan?",
@@ -40,7 +40,7 @@
 		},
 		{
 			q: 'How do I delete my data?',
-			a: 'Cambium has no account or cloud Garden. Open Cambium → Settings → Delete all local data. You can choose whether to reset the anonymous monthly-usage identity too.'
+			a: 'To delete an account, open Cambium → Settings → Account → Delete Cambium account and confirm your identity. To delete your local Garden, use Settings → Delete all local data. These are separate because account deletion does not erase local Garden data or cancel an Apple subscription.'
 		},
 		{
 			q: "The camera won't open, or the photo picker isn't working.",
