@@ -1,6 +1,6 @@
 <script lang="ts">
 	import Seo from '$lib/components/Seo.svelte';
-	const updated = 'September 3, 2026';
+	const updated = 'September 11, 2026';
 </script>
 
 <Seo
@@ -42,9 +42,10 @@
 			<p>
 				A Cambium account is optional for free use and existing App Store purchases. It is
 				required before a new purchase so entitlement ownership can be used across supported
-				platforms. Accounts do not synchronize a Garden to our servers. Saved plants, photos,
-				scans, diagnoses, notes, and recovery history remain on your iPhone. You can export or
-				delete this local data from Settings. Removing the app can also remove local data,
+				platforms. Garden data remains on your device unless you explicitly enable Garden sync,
+				which stores a synchronized copy under your Firebase account for use on supported iOS and
+				Android devices. You can export, remove from one device, or delete this data everywhere
+				from Settings. Removing the app can also remove local data,
 				subject to your device backup settings.
 			</p>
 		</section>
@@ -52,12 +53,12 @@
 		<section>
 			<h2>Purchases</h2>
 			<p>
-				Purchases are processed by Apple and are subject to the terms of the App Store. An annual subscription renews automatically unless canceled through your store
+				Purchases are processed by Apple or Google and are subject to the applicable store terms. An annual subscription renews automatically unless canceled through your store
 				account before renewal. A Founder's Lifetime purchase is a one-time, non-consumable
 				purchase that unlocks the Cambium Plus functionality offered with that product; it does
 				not promise every future product or service. Prices and any trial terms are shown by the
 				store before confirmation. Refunds are handled under the applicable store policy.
-				Deleting a Cambium account does not cancel, refund, or erase an Apple purchase. Store
+				Deleting a Cambium account does not cancel, refund, or erase an Apple or Google purchase. Store
 				billing must be managed separately through the applicable store account.
 			</p>
 		</section>
@@ -66,7 +67,7 @@
 			<h2>Availability and changes</h2>
 			<p>
 				We may improve, replace, suspend, or discontinue parts of Cambium. Online analysis
-				requires a compatible iPhone, network access, and third-party services. We
+				requires a compatible supported device, network access, and third-party services. We
 				do not guarantee uninterrupted availability or that every plant can be identified.
 			</p>
 		</section>

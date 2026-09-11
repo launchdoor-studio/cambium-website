@@ -4,7 +4,7 @@
 	const faqs = [
 		{
 			q: 'Do I need an account to use Cambium?',
-			a: 'Not for free use or an existing App Store purchase. Sign-in is required before a new purchase so Plus can work across supported platforms. Your Garden, photos, notes, and recovery history stay on your iPhone unless you explicitly export them.'
+			a: 'Not for free use or an existing store purchase. Sign-in is required before a new purchase so Plus can work across supported platforms. Your Garden stays on your device unless you explicitly enable Garden sync; you can also export it at any time.'
 		},
 		{
 			q: "What's included in the free plan?",
@@ -39,8 +39,12 @@
 			a: 'Open Cambium → Settings → Export my data to share a JSON file containing your plants, photos, care profiles, scans, diagnoses, treatment steps, and recovery history.'
 		},
 		{
+			q: 'How does Garden sync work?',
+			a: 'Sign in on a supported iOS or Android device, open Settings, and choose Enable Garden sync. The first time, Cambium lets you merge the guest Garden, enable without merging, or cancel. Sync is optional and local editing continues when you are offline.'
+		},
+		{
 			q: 'How do I delete my data?',
-			a: 'To delete an account, open Cambium → Settings → Account → Delete Cambium account and confirm your identity. To delete your local Garden, use Settings → Delete all local data. These are separate because account deletion does not erase local Garden data or cancel an Apple subscription.'
+			a: 'To delete an account and synchronized data, open Cambium → Settings → Account → Delete Cambium account and confirm your identity. Garden controls also let you remove an account Garden from one device or delete it everywhere without deleting the account. Deletion does not cancel a store subscription.'
 		},
 		{
 			q: "The camera won't open, or the photo picker isn't working.",

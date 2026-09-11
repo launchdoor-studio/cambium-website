@@ -13,8 +13,8 @@
 		<p class="eyebrow">Data controls</p>
 		<h1>Delete your Cambium data</h1>
 		<p class="lede">
-			Cambium accounts carry purchase access across platforms. Your Garden is still stored only
-			on your device and is not part of your account.
+			Cambium accounts carry purchase access across platforms. Your Garden stays local unless
+			you explicitly enable Garden sync.
 		</p>
 
 		<section>
@@ -22,8 +22,9 @@
 			<p>
 				Open Cambium → Settings → Account → Delete Cambium account. Confirm your identity with a
 				linked sign-in method, review the subscription warning, and confirm deletion. Cambium removes
-				the Firebase authentication account, its RevenueCat customer record, and cached entitlement
-				status. If the in-app control is unavailable, contact support below.
+				the Firebase authentication account, its RevenueCat customer record, synchronized Garden
+				records and photos, and cached entitlement status. If the in-app control is unavailable,
+				contact support below.
 			</p>
 			<a class="request" href="mailto:support@getcambiumapp.com?subject=Cambium%20account%20deletion%20help">
 				Get account deletion help
@@ -31,11 +32,13 @@
 		</section>
 
 		<section>
-			<h2>Delete everything in the app</h2>
+			<h2>Remove or delete a Garden</h2>
 			<p>
-				Open Cambium → Settings → Delete all local data. Choose “Delete local data” to remove the
-				Garden while keeping the random installation identity used for monthly limits, or choose
-				“Delete data and reset usage identity” to remove both. This action cannot be undone.
+				When sync is enabled, “Remove from this device” disables sync and clears that account’s
+				local cache without deleting its cloud Garden. “Delete Garden everywhere” deletes the
+				synchronized Garden and its local copy while keeping the account. Local-only users can
+				delete local Garden data and separately reset the random identity used for monthly limits.
+				Deletion cannot be undone.
 			</p>
 			<a class="request" href="mailto:support@getcambiumapp.com?subject=Cambium%20data%20deletion%20help">
 				Get deletion help
@@ -45,7 +48,7 @@
 		<section>
 			<h2>What gets deleted</h2>
 			<ul>
-				<li>Your Firebase account and RevenueCat customer record, when you delete your account.</li>
+				<li>Your Firebase account, RevenueCat customer record, and synchronized Garden, when you delete your account.</li>
 				<li>Saved plants, cover photos, scans, diagnoses, and care profiles.</li>
 				<li>Recovery episodes, comparison photos, notes, treatment progress, and reminders.</li>
 				<li>The random monthly-usage identity, only if you choose the reset option.</li>
@@ -56,9 +59,9 @@
 			<h2>Important details</h2>
 			<ul>
 				<li>Deletion cannot be undone.</li>
-				<li>Deleting an account does not delete the local Garden. Use Delete all local data separately.</li>
-				<li>Deleting local data does not cancel an App Store subscription. Cancel it separately through Cambium Settings or your Apple account.</li>
-				<li>Purchase records retained by Apple are governed by Apple's own policies.</li>
+				<li>Removing a Garden from one device does not delete its synchronized cloud copy.</li>
+				<li>Deleting local or cloud Garden data does not cancel a store subscription. Cancel it separately through Cambium Settings or your store account.</li>
+				<li>Purchase records retained by Apple or Google are governed by the applicable store policies.</li>
 				<li>Uninstalling Cambium also removes local app data, subject to your device backup settings.</li>
 			</ul>
 		</section>
