@@ -42,9 +42,10 @@
 			<p>
 				A Cambium account is optional for free use and existing App Store purchases. It is
 				required before a new purchase so entitlement ownership can be used across supported
-				platforms. Garden data remains on your device unless you explicitly enable Garden sync,
-				which stores a synchronized copy under your Firebase account for use on supported iOS and
-				Android devices. You can export, remove from one device, or delete this data everywhere
+				platforms. Signing in turns on sync for the account Garden and stores a synchronized copy
+				under your Firebase account for use on supported iOS and Android devices. Guest Garden data
+				remains on the device until you choose to add it. You can turn sync off, export, remove the
+				account Garden from one device, or delete it everywhere
 				from Settings. Removing the app can also remove local data,
 				subject to your device backup settings.
 			</p>

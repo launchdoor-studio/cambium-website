@@ -1,6 +1,6 @@
 <script lang="ts">
 	import Seo from '$lib/components/Seo.svelte';
-	const updated = 'September 11, 2026';
+	const updated = 'September 12, 2026';
 </script>
 
 <Seo
@@ -20,9 +20,9 @@
 			<p>
 				Cambium is a plant-identification and care application provided by MaskedSyntax. A
 				Cambium account is optional for free use and existing App Store purchases, and required
-				before a new purchase so paid access can be used across supported platforms. Your Garden
-				is stored locally by default. If you sign in, you may explicitly enable Garden sync to
-				make it available across supported iOS and Android devices. Plant
+				before a new purchase so paid access can be used across supported platforms. Your guest
+				Garden is stored locally. When you sign in, sync turns on for your account Garden so it is
+				available across supported iOS and Android devices. You can turn sync off in Settings. Plant
 				photos are sent for analysis only when you choose to identify a plant or check its visible
 				health. This policy describes what Cambium does today.
 			</p>
@@ -35,7 +35,7 @@
 					<strong>Account information:</strong> if you choose to sign in, Firebase Authentication
 					processes your email address, provider account identifier, Firebase user identifier, and
 					any name you choose to share through Apple or Google. Cambium uses the Firebase identifier
-					to connect purchase access across platforms and, only if you enable Garden sync, to keep
+					to connect purchase access across platforms and, when you sign in, to keep
 					each Garden separated under the correct account.
 				</li>
 				<li>
@@ -53,10 +53,11 @@
 				<li>
 					<strong>Garden data:</strong> plant names, care information, photos, diagnoses, notes,
 					treatment progress, and scan history are stored in private app storage on your device.
-					If you explicitly enable Garden sync, those records and normalized Garden photos are also
+					When you sign in, account Garden records and normalized Garden photos are also
 					stored in Google Cloud Firestore and Firebase Storage under your Firebase account so they
-					can synchronize across supported devices. You can enable sync without merging an existing
-					guest Garden, and Cambium never replaces either Garden silently. An export leaves the app
+					can synchronize across supported devices. Your guest Garden stays local until you choose
+					to add it to the account, and Cambium never replaces either Garden silently. You can turn
+					sync off in Settings. An export leaves the app
 					only when you explicitly share the generated file.
 				</li>
 				<li>
@@ -112,7 +113,7 @@
 			<p>
 				Cambium relies on Cloudflare for CambiumRelay and usage counters; OpenAI for image-based
 				plant analysis; Apple for local app storage, distribution, and iOS payment processing;
-				Google Firebase for optional authentication and opt-in Firestore/Storage Garden sync; and RevenueCat for purchase entitlement
+				Google Firebase for optional authentication and account-based Firestore/Storage Garden sync; and RevenueCat for purchase entitlement
 				management across supported platforms. Cambium sends OpenAI a hashed safety identifier rather than its installation
 				UUID and requests that API responses are not stored. These
 				providers process information only as needed to provide their services and under their own
@@ -143,7 +144,7 @@
 			<ul>
 				<li>Use scanning and local Garden storage without an account.</li>
 				<li>Sign in with Apple, Google, or a passwordless email link and link providers with your consent.</li>
-				<li>Enable Garden sync with or without merging an existing guest Garden.</li>
+				<li>Turn account Garden sync off or back on, and choose whether to add an existing guest Garden.</li>
 				<li>Remove an account Garden from one device or delete its synchronized copy everywhere.</li>
 				<li>Delete your Cambium account from Settings.</li>
 				<li>Export your local data as JSON from Settings → Export my data.</li>

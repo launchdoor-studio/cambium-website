@@ -13,8 +13,8 @@
 		<p class="eyebrow">Data controls</p>
 		<h1>Delete your Cambium data</h1>
 		<p class="lede">
-			Cambium accounts carry purchase access across platforms. Your Garden stays local unless
-			you explicitly enable Garden sync.
+			Cambium accounts carry purchase access across platforms. Signing in turns on sync for the
+			account Garden; guest plants stay local until you add them.
 		</p>
 
 		<section>

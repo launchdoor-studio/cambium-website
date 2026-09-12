@@ -4,7 +4,7 @@
 	const faqs = [
 		{
 			q: 'Do I need an account to use Cambium?',
-			a: 'Not for free use or an existing store purchase. Sign-in is required before a new purchase so Plus can work across supported platforms. Your Garden stays on your device unless you explicitly enable Garden sync; you can also export it at any time.'
+			a: 'Not for free use or an existing store purchase. Sign-in is required before a new purchase so Plus can work across supported platforms. Signing in also turns on sync for your account Garden; guest plants stay on the device until you add them. You can turn sync off or export your Garden at any time.'
 		},
 		{
 			q: "What's included in the free plan?",
@@ -40,7 +40,7 @@
 		},
 		{
 			q: 'How does Garden sync work?',
-			a: 'Sign in on a supported iOS or Android device, open Settings, and choose Enable Garden sync. The first time, Cambium lets you merge the guest Garden, enable without merging, or cancel. Sync is optional and local editing continues when you are offline.'
+			a: 'Sign in on each supported iOS or Android device and your account Garden starts syncing automatically. A guest Garden remains separate until you choose Add guest Garden to account. You can turn sync off in Settings, and local editing continues when you are offline.'
 		},
 		{
 			q: 'How do I delete my data?',
