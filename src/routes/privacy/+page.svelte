@@ -1,11 +1,11 @@
 <script lang="ts">
 	import Seo from '$lib/components/Seo.svelte';
-	const updated = 'September 12, 2026';
+	const updated = 'September 13, 2026';
 </script>
 
 <Seo
 	title="Privacy Policy | Cambium"
-	description="How Cambium handles plant photos, purchases, usage limits, and optional Garden sync."
+	description="How Cambium handles plant photos, purchases, usage limits, and account Garden sync."
 	path="/privacy"
 />
 
@@ -19,7 +19,7 @@
 			<h2>Overview</h2>
 			<p>
 				Cambium is a plant-identification and care application provided by MaskedSyntax. A
-				Cambium account is optional for free use and existing App Store purchases, and required
+				Cambium account is optional for free use and existing store purchases, and required
 				before a new purchase so paid access can be used across supported platforms. Your guest
 				Garden is stored locally. When you sign in, sync turns on for your account Garden so it is
 				available across supported iOS and Android devices. You can turn sync off in Settings. Plant
@@ -63,8 +63,8 @@
 				<li>
 					<strong>Usage information:</strong> a randomly generated installation identifier and
 					monthly scan and diagnosis counts are sent to CambiumRelay to enforce free-plan limits and
-					prevent abuse. If you have an active purchase, the App Store receipt for that purchase,
-					signed by Apple, is sent so the relay can confirm it and bypass those limits. It identifies
+					prevent abuse. On iOS, if you have an active Apple purchase, its App Store receipt can be
+					sent so the relay can confirm it and bypass those limits. It identifies
 					which Cambium product you bought and when it expires. It never includes card or bank details, and the relay
 					verifies it and discards it rather than storing it. Cambium can also send optional,
 					aggregate product events such as onboarding completion, scan success, or a broad error
@@ -73,7 +73,7 @@
 					disabled in Settings.
 				</li>
 				<li>
-					<strong>Purchase information:</strong> Apple processes iOS payment details directly.
+					<strong>Purchase information:</strong> Apple and Google process payment details directly.
 					Cambium and RevenueCat receive the product, purchase status, trial status, store, and expiry
 					needed to unlock paid features and synchronize access. They never receive your card or bank
 					details. Existing purchases can still be verified directly from Apple without an account.
@@ -103,7 +103,7 @@
 			<h2>How information is used</h2>
 			<p>
 				We use this information to identify plants, provide visible-health and care guidance,
-				operate purchases, synchronize a Garden when requested, enforce usage limits, respond to support requests, and
+				operate purchases, synchronize the account Garden for signed-in users unless they disable it, enforce usage limits, respond to support requests, and
 				protect the service.
 			</p>
 		</section>
@@ -112,8 +112,9 @@
 			<h2>Service providers</h2>
 			<p>
 				Cambium relies on Cloudflare for CambiumRelay and usage counters; OpenAI for image-based
-				plant analysis; Apple for local app storage, distribution, and iOS payment processing;
-				Google Firebase for optional authentication and account-based Firestore/Storage Garden sync; and RevenueCat for purchase entitlement
+				plant analysis; Apple for iOS distribution and payment processing; Google for Android
+				distribution and payment processing; Google Firebase for optional accounts and account-based
+				Firestore/Storage Garden sync; and RevenueCat for purchase entitlement
 				management across supported platforms. Cambium sends OpenAI a hashed safety identifier rather than its installation
 				UUID and requests that API responses are not stored. These
 				providers process information only as needed to provide their services and under their own
@@ -134,7 +135,7 @@
 				the Firebase authentication account and Cambium's RevenueCat customer record and clears its
 				cached entitlement status, synchronized Garden records, and synchronized Garden photos.
 				Account deletion does not cancel or erase a purchase record held
-				by Apple. See our <a href="/delete-account">data deletion instructions</a>. Support messages
+				by Apple or Google. See our <a href="/delete-account">data deletion instructions</a>. Support messages
 				remain in our support mailbox as needed to respond and maintain ordinary business records.
 			</p>
 		</section>
@@ -152,7 +153,7 @@
 				<li>Disable notification permission in your device settings.</li>
 				<li
 					>Manage or cancel a subscription through Settings → Manage subscription, or directly
-					in your App Store account.</li
+					in the applicable App Store or Google Play account.</li
 				>
 			</ul>
 		</section>

@@ -1,7 +1,6 @@
 <script lang="ts">
 	import Button from './Button.svelte';
 	import logo from '$lib/assets/cambium-logo.png';
-	import { APP_STORE_URL } from '$lib/appStore';
 
 	let open = $state(false);
 
@@ -26,7 +25,7 @@
 		</nav>
 
 		<div class="actions desktop">
-			<Button href={APP_STORE_URL} variant="primary">Get the app</Button>
+			<Button href="/#download" variant="primary">Get the app</Button>
 		</div>
 
 		<button
@@ -48,7 +47,7 @@
 			<a href="/#pricing" onclick={close}>Pricing</a>
 			<a href="/#trust" onclick={close}>Trust</a>
 			<a href="/support" onclick={close}>Support</a>
-			<Button href={APP_STORE_URL} variant="primary" onclick={close}>Get the app</Button>
+			<Button href="/#download" variant="primary" onclick={close}>Get the app</Button>
 		</nav>
 	{/if}
 </header>

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import logo from '$lib/assets/cambium-logo.png';
-	import { APP_STORE_URL } from '$lib/appStore';
+	import { APP_STORE_URL, PLAY_STORE_URL } from '$lib/appStore';
 </script>
 
 <footer class="footer">
@@ -33,6 +33,7 @@
 			<div>
 				<h2>Download</h2>
 				<a href={APP_STORE_URL}>App Store</a>
+				<a href={PLAY_STORE_URL}>Google Play</a>
 			</div>
 		</nav>
 	</div>

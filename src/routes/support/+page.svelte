@@ -12,7 +12,7 @@
 		},
 		{
 			q: 'What does Cambium Plus unlock?',
-			a: "Unlimited identification, diagnoses, saved plants, history, recovery plans, and guided re-checks. Annual is $24.99/year with a 7-day trial for eligible new subscribers. Founder's Lifetime is $99 once and is available through December 31, 2026. Your App Store shows the local price and eligibility before purchase."
+			a: "Unlimited identification, diagnoses, saved plants, history, recovery plans, and guided re-checks. Annual is $24.99/year in the U.S. with a 7-day trial for eligible new subscribers. Founder's Lifetime is $99 once in the U.S. and is available through December 31, 2026. Your App Store or Google Play listing shows the current local price and eligibility before purchase."
 		},
 		{
 			q: 'How does plant identification actually work?',
@@ -28,7 +28,7 @@
 		},
 		{
 			q: 'How do I cancel my subscription?',
-			a: 'Open Cambium → Settings → Manage subscription, which opens your Apple subscription settings directly. You can also cancel anytime from the App Store app itself.'
+			a: 'Open Cambium → Settings → Manage purchase. Cambium opens the subscription controls for the store that owns the purchase. You can also manage it directly in the App Store or Google Play.'
 		},
 		{
 			q: 'How do I restore a purchase on a new device?',
@@ -77,7 +77,7 @@
 
 <Seo
 	title="Support | Cambium"
-	description="Get help with Cambium subscriptions, scans, diagnoses, notifications, and local data."
+	description="Get help with Cambium subscriptions, scans, diagnoses, notifications, and Garden sync."
 	path="/support"
 	{jsonLd}
 />

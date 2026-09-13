@@ -1,6 +1,6 @@
 <script lang="ts">
 	import Seo from '$lib/components/Seo.svelte';
-	const updated = 'September 11, 2026';
+	const updated = 'September 13, 2026';
 </script>
 
 <Seo
@@ -40,7 +40,7 @@
 		<section>
 			<h2>Saved data</h2>
 			<p>
-				A Cambium account is optional for free use and existing App Store purchases. It is
+				A Cambium account is optional for free use and existing store purchases. It is
 				required before a new purchase so entitlement ownership can be used across supported
 				platforms. Signing in turns on sync for the account Garden and stores a synchronized copy
 				under your Firebase account for use on supported iOS and Android devices. Guest Garden data

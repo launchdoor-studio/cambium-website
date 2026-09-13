@@ -4,9 +4,10 @@
 	import PhoneFrame from '$lib/components/PhoneFrame.svelte';
 	import ScanResultPreview from '$lib/components/ScanResultPreview.svelte';
 	import Seo from '$lib/components/Seo.svelte';
-	import { APP_STORE_URL } from '$lib/appStore';
+	import { APP_STORE_URL, PLAY_STORE_URL } from '$lib/appStore';
 
 	const storeCTA = 'Download on the App Store';
+	const playStoreCTA = 'Get it on Google Play';
 
 	const jsonLd = [
 		{
@@ -21,10 +22,10 @@
 			'@context': 'https://schema.org',
 			'@type': 'MobileApplication',
 			name: 'Cambium',
-			operatingSystem: 'iOS',
+			operatingSystem: 'iOS, Android',
 			applicationCategory: 'LifestyleApplication',
 			url: 'https://getcambiumapp.com',
-			installUrl: APP_STORE_URL,
+			installUrl: [APP_STORE_URL, PLAY_STORE_URL],
 			description:
 				'Identify plants, understand visible health concerns, get a clear care plan, and save detailed results in your Garden.',
 			offers: [
@@ -87,7 +88,7 @@
 		{
 			icon: 'privacy',
 			title: 'Privacy as a feature',
-			body: 'We don’t harvest your plant photos to train models you don’t benefit from, and we don’t use advertising or tracking SDKs. Scan photos go only to our private relay to produce your result.'
+			body: 'We don’t use your plant photos to train models, and we don’t use advertising or tracking SDKs. Scan photos pass securely through CambiumRelay for analysis; photos saved to a signed-in Garden are stored securely for sync.'
 		}
 	];
 
@@ -120,7 +121,7 @@
 <section class="hero">
 	<div class="container hero-grid">
 		<div class="hero-copy">
-			<p class="eyebrow">Now available on the App Store</p>
+			<p class="eyebrow">Now available on iOS and Android</p>
 			<h1>
 				Know what it is.<br />
 				<span class="soft">Know what it needs.</span>
@@ -131,12 +132,12 @@
 			</p>
 			<div class="hero-cta">
 				<Button href={APP_STORE_URL} variant="primary">{storeCTA}</Button>
-				<Button href="#how-it-works" variant="secondary">See how it works</Button>
+				<Button href={PLAY_STORE_URL} variant="secondary">{playStoreCTA}</Button>
 			</div>
 			<ul class="trust-pills" aria-label="Product promises">
 				<li>Free to try, no account required</li>
 				<li>Clear annual or one-time pricing</li>
-				<li>Garden stays on your iPhone</li>
+				<li>Guest Garden stays local; account Garden syncs</li>
 			</ul>
 		</div>
 
@@ -371,15 +372,15 @@
 			<li>
 				<span class="trust-code">02</span>
 				<div>
-					<strong>Cancel in two taps</strong>
-					<span>Settings → Manage subscription. Direct link to Apple’s subscription controls.</span>
+					<strong>Easy subscription controls</strong>
+					<span>Settings → Manage purchase opens the subscription controls for the store that owns it.</span>
 				</div>
 			</li>
 			<li>
 				<span class="trust-code">03</span>
 				<div>
 					<strong>Photos stay yours</strong>
-					<span>Every scan photo goes only to our private relay to produce your result. Never sold, never used for ads, never used to train a model.</span>
+					<span>Scan photos pass securely through CambiumRelay for analysis. Signed-in Garden photos are stored in Firebase only for account sync—never sold, used for ads, or used to train a model.</span>
 				</div>
 			</li>
 			<li>
@@ -397,7 +398,7 @@
 <section id="download" class="section download">
 	<div class="container download-card">
 		<div>
-			<p class="eyebrow light">Now available on iOS</p>
+			<p class="eyebrow light">Available on iOS and Android</p>
 			<h2>Scan your first plant today</h2>
 			<p>
 				No account required to try. Identify a plant, request a visible-health check, and follow
@@ -414,6 +415,17 @@
 				<span>
 					<span class="store-kicker">iPhone app</span>
 					<span class="store-label">{storeCTA}</span>
+				</span>
+			</a>
+			<a
+				class="store-link"
+				href={PLAY_STORE_URL}
+				aria-label="Download Cambium on Google Play"
+			>
+				<span class="device-icon" aria-hidden="true"></span>
+				<span>
+					<span class="store-kicker">Android app</span>
+					<span class="store-label">{playStoreCTA}</span>
 				</span>
 			</a>
 			<div class="download-meta" aria-label="Download notes">
