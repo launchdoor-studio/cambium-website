@@ -322,7 +322,11 @@
 						<li>{perk}</li>
 					{/each}
 				</ul>
-				<Button href={APP_STORE_URL} variant="secondary" storeIcon="apple" class="full">{storeCTA}</Button>
+				<p class="free-platform-note">The features above describe the iPhone free tier. Android currently includes 3 plant identifications per month, care essentials, toxicity information, and a local Garden.</p>
+				<div class="price-actions">
+					<Button href={APP_STORE_URL} variant="secondary" storeIcon="apple" class="full">{storeCTA}</Button>
+					<Button href={PLAY_STORE_URL} variant="secondary" storeIcon="google-play" class="full">{playStoreCTA}</Button>
+				</div>
 			</article>
 
 			<article class="price-card featured">
@@ -1125,6 +1129,18 @@
 
 	.price-card :global(.full) {
 		width: 100%;
+	}
+
+	.free-platform-note {
+		margin: 0 0 1rem;
+		color: var(--text-secondary);
+		font-size: 0.8125rem;
+		line-height: 1.45;
+	}
+
+	.price-actions {
+		display: grid;
+		gap: 0.65rem;
 	}
 
 	.pricing-footnote {
