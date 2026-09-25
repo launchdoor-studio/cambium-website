@@ -1,9 +1,35 @@
 <script lang="ts">
+	import { onMount } from 'svelte';
+	import { dev } from '$app/environment';
+	import { injectAnalytics } from '@vercel/analytics/sveltekit';
 	import '../app.css';
 	import Header from '$lib/components/Header.svelte';
 	import Footer from '$lib/components/Footer.svelte';
 
 	let { children } = $props();
+	const clickEndpoint = 'https://cambium-website-clicks.maskedsyntax.workers.dev/event';
+	if (!dev) injectAnalytics({ mode: 'production' });
+	const recordClick = (store: string) => {
+		if (dev || !navigator.sendBeacon) return;
+		navigator.sendBeacon(clickEndpoint, new Blob([JSON.stringify({ kind: 'click', store, page: window.location.pathname })], { type: 'text/plain' }));
+	};
+
+	onMount(() => {
+		const onStoreClick = (event: MouseEvent) => {
+			if (dev) return;
+			const target = event.target;
+			if (!(target instanceof Element)) return;
+			const link = target.closest('a[href]');
+			if (!link) return;
+			const url = new URL(link.getAttribute('href') ?? '', window.location.href);
+			const store = url.hostname === 'apps.apple.com' ? 'App Store' : url.hostname === 'play.google.com' ? 'Google Play' : null;
+			if (store) {
+				recordClick(store);
+			}
+		};
+		document.addEventListener('click', onStoreClick);
+		return () => document.removeEventListener('click', onStoreClick);
+	});
 </script>
 
 <svelte:head>

@@ -11,7 +11,7 @@
 				<span class="name">Cambium</span>
 			</a>
 			<p class="tagline">
-				Scan → Understand → Care → Re-check. Clear plant guidance in your pocket.
+				Identify plants and find clear care guidance in your pocket.
 			</p>
 		</div>
 
@@ -21,6 +21,7 @@
 				<a href="/#how-it-works">How it works</a>
 				<a href="/#features">Features</a>
 				<a href="/#pricing">Pricing</a>
+				<a href="/plant-health">Plant health guides</a>
 			</div>
 			<div>
 				<h2>Company</h2>

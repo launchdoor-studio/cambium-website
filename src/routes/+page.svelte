@@ -5,6 +5,8 @@
 	import ScanResultPreview from '$lib/components/ScanResultPreview.svelte';
 	import Seo from '$lib/components/Seo.svelte';
 	import { APP_STORE_URL, PLAY_STORE_URL } from '$lib/appStore';
+	import appleIcon from '$lib/assets/apple.svg';
+	import googlePlayIcon from '$lib/assets/google-play.svg';
 
 	const storeCTA = 'Download on the App Store';
 	const playStoreCTA = 'Get it on Google Play';
@@ -14,25 +16,36 @@
 			'@context': 'https://schema.org',
 			'@type': 'Organization',
 			name: 'Cambium',
-			url: 'https://getcambiumapp.com',
-			logo: 'https://getcambiumapp.com/cambium-logo.png',
+			url: 'https://www.getcambiumapp.com',
+			logo: 'https://www.getcambiumapp.com/cambium-logo.png',
 			email: 'aftaab@aftaab.dev'
 		},
 		{
 			'@context': 'https://schema.org',
 			'@type': 'MobileApplication',
 			name: 'Cambium',
-			operatingSystem: 'iOS, Android',
+			operatingSystem: 'iOS',
 			applicationCategory: 'LifestyleApplication',
-			url: 'https://getcambiumapp.com',
-			installUrl: [APP_STORE_URL, PLAY_STORE_URL],
+			url: 'https://www.getcambiumapp.com',
+			installUrl: APP_STORE_URL,
 			description:
 				'Identify plants, understand visible health concerns, get a clear care plan, and save detailed results in your Garden.',
 			offers: [
 				{ '@type': 'Offer', name: 'Free', price: '0', priceCurrency: 'USD' },
 				{ '@type': 'Offer', name: 'Annual', price: '24.99', priceCurrency: 'USD' },
-				{ '@type': 'Offer', name: "Founder's Lifetime", price: '99', priceCurrency: 'USD', availabilityEnds: '2026-12-31' }
+				{ '@type': 'Offer', name: "Founder's Lifetime", price: '49.99', priceCurrency: 'USD', availabilityEnds: '2026-12-31' }
 			]
+		},
+		{
+			'@context': 'https://schema.org',
+			'@type': 'MobileApplication',
+			name: 'Cambium',
+			operatingSystem: 'Android',
+			applicationCategory: 'LifestyleApplication',
+			url: 'https://www.getcambiumapp.com',
+			installUrl: PLAY_STORE_URL,
+			description: 'Identify plants, see basic care and toxicity information, and save them to a local Garden.',
+			offers: [{ '@type': 'Offer', name: 'Free', price: '0', priceCurrency: 'USD' }]
 		}
 	];
 
@@ -103,16 +116,17 @@
 	];
 
 	const paidPerks = [
-		'Unlimited scans & diagnoses',
+		'Unlimited identifications and health checks',
+		'Unlimited recovery re-checks',
 		'Unlimited saved plants',
 		'Unlimited saved scan and diagnosis history',
-		'Unlimited recovery plans, re-checks, notes, and progress'
+		'Unlimited recovery plans, notes, and progress'
 	];
 </script>
 
 <Seo
 	title="Cambium: Plant Identification, Health & Care"
-	description="Identify plants, understand visible health concerns, get a clear care plan, and save detailed results in your Garden. Free to try, no account required."
+	description="Identify plants on iPhone and Android. On iPhone, check visible health, follow care plans, and track recovery. Free to try."
 	path="/"
 	{jsonLd}
 />
@@ -127,17 +141,17 @@
 				<span class="soft">Know what it needs.</span>
 			</h1>
 			<p class="lede">
-				Cambium identifies plants, explains visible health concerns, and turns each scan into
-				<span class="em">clear care guidance</span> you can save in your Garden.
+				Identify plants and see essential care on iPhone or Android. On iPhone, check visible
+				health and turn the result into <span class="em">clear care guidance</span> you can track in your Garden.
 			</p>
 			<div class="hero-cta">
-				<Button href={APP_STORE_URL} variant="primary">{storeCTA}</Button>
-				<Button href={PLAY_STORE_URL} variant="secondary">{playStoreCTA}</Button>
+				<Button href={APP_STORE_URL} variant="primary" storeIcon="apple">{storeCTA}</Button>
+				<Button href={PLAY_STORE_URL} variant="secondary" storeIcon="google-play">{playStoreCTA}</Button>
 			</div>
 			<ul class="trust-pills" aria-label="Product promises">
 				<li>Free to try, no account required</li>
 				<li>Clear annual or one-time pricing</li>
-				<li>Guest Garden stays local; account Garden syncs</li>
+				<li>Guest Garden stays local; iPhone account Garden syncs</li>
 			</ul>
 		</div>
 
@@ -158,7 +172,7 @@
 				<p class="eyebrow">The core loop</p>
 				<h2>From one photo to a useful care plan.</h2>
 				<p class="section-lede">
-					Cambium turns a photo into an identification, visible-health assessment, practical care
+					On iPhone, Cambium turns a photo into an identification, visible-health assessment, practical care
 					steps, and a detailed result you can revisit later.
 				</p>
 				<div class="loop-proof" aria-label="Scan flow summary">
@@ -191,8 +205,8 @@
 			<p class="eyebrow">Built for plant people</p>
 			<h2>Calm, useful, and honest</h2>
 			<p class="section-lede">
-				Earthy palette. Clear answers. No neon-green SaaS energy, no surprise charges, no
-				clinical vibes. More like a well-designed plant shop in your pocket.
+				On iPhone, Cambium includes health checks, Recovery Loops, reminders, and account Garden sync.
+				The current Android app includes identification, basic care, toxicity information, and a local Garden.
 			</p>
 		</header>
 
@@ -249,23 +263,23 @@
 			<p class="eyebrow">Health, not hype</p>
 			<h2>A score only when the image supports it</h2>
 			<p class="section-lede left">
-				When visible evidence supports a score, Cambium shows it on a 0–100 scale alongside
+				On iPhone, when visible evidence supports a score, Cambium shows it on a 0–100 scale alongside
 				the observations behind it. If the photo is inconclusive, Cambium says so instead of inventing precision.
 			</p>
 			<ul class="bands">
 				<li>
 					<span class="dot thriving"></span>
-					<strong>85-100 Healthy</strong>
+					<strong>80–100 Thriving</strong>
 					<span>Deep moss green</span>
 				</li>
 				<li>
 					<span class="dot stable"></span>
-					<strong>65-84 Mild concern</strong>
+					<strong>50–79 Stable</strong>
 					<span>Warm amber</span>
 				</li>
 				<li>
 					<span class="dot struggling"></span>
-					<strong>0-64 Needs attention</strong>
+					<strong>0–49 Needs care</strong>
 					<span>Terracotta</span>
 				</li>
 			</ul>
@@ -294,7 +308,7 @@
 			<p class="eyebrow">Honest pricing</p>
 			<h2>A free tier that’s actually usable</h2>
 			<p class="section-lede">
-				No ads and no surprise pricing. Choose the free tier, an annual subscription, or the limited one-time founder offer.
+				On iPhone, choose the free tier, an annual subscription, or the limited one-time founder offer. Android currently offers free plant identification; Plus purchases are not yet available there.
 			</p>
 		</header>
 
@@ -302,17 +316,17 @@
 			<article class="price-card">
 				<h3>Free</h3>
 				<p class="price"><span class="amount">$0</span></p>
-				<p class="price-note">Real free tier. Try a scan in under 30 seconds</p>
+				<p class="price-note">Real free tier. Start identifying plants without a purchase</p>
 				<ul>
 					{#each freePerks as perk}
 						<li>{perk}</li>
 					{/each}
 				</ul>
-				<Button href={APP_STORE_URL} variant="secondary" class="full">{storeCTA}</Button>
+				<Button href={APP_STORE_URL} variant="secondary" storeIcon="apple" class="full">{storeCTA}</Button>
 			</article>
 
 			<article class="price-card featured">
-				<span class="ribbon">Most popular</span>
+				<span class="ribbon">Cambium Plus</span>
 				<h3>Annual</h3>
 				<p class="price">
 					<span class="amount">$24.99</span>
@@ -324,28 +338,26 @@
 						<li>{perk}</li>
 					{/each}
 				</ul>
-				<Button href={APP_STORE_URL} variant="primary" class="full">{storeCTA}</Button>
+				<Button href={APP_STORE_URL} variant="primary" storeIcon="apple" class="full">{storeCTA}</Button>
 			</article>
 
 			<article class="price-card founders">
 				<span class="ribbon soft">Limited time</span>
 				<h3>Founder’s Lifetime</h3>
 				<p class="price">
-					<span class="amount">$99</span>
+					<span class="amount">$49.99</span>
 					<span class="per"> once</span>
 				</p>
 				<p class="price-note">One-time Cambium Plus access, no renewal · available through Dec 31, 2026</p>
 				<ul>
 					<li>Everything in Annual</li>
-					<li>Pay once, keep forever</li>
-					<li>Early supporter pricing</li>
-					<li>Real scarcity window, not fake urgency</li>
+					<li>One payment for the included Plus features</li>
 				</ul>
-				<Button href={APP_STORE_URL} variant="secondary" class="full">{storeCTA}</Button>
+				<Button href={APP_STORE_URL} variant="secondary" storeIcon="apple" class="full">{storeCTA}</Button>
 			</article>
 		</div>
 
-		<p class="pricing-footnote">Prices shown are U.S. examples. Your store displays the current local price before purchase.</p>
+		<p class="pricing-footnote">Prices shown are U.S. App Store prices. Locally adjusted iPhone pricing is available in India, Brazil, Indonesia, and Mexico. The App Store shows your final local price and trial eligibility before purchase.</p>
 	</div>
 </section>
 
@@ -373,7 +385,7 @@
 				<span class="trust-code">02</span>
 				<div>
 					<strong>Easy subscription controls</strong>
-					<span>Settings → Manage purchase opens the subscription controls for the store that owns it.</span>
+					<span>Manage your subscription from Cambium Settings or directly in the store that owns it.</span>
 				</div>
 			</li>
 			<li>
@@ -394,6 +406,25 @@
 	</div>
 </section>
 
+<!-- Plant health library -->
+<section class="section guide-teaser" aria-labelledby="guide-teaser-title">
+	<div class="container">
+		<div class="guide-teaser-head">
+			<div>
+				<p class="eyebrow">Plant health library</p>
+				<h2 id="guide-teaser-title">Start with what you can see.</h2>
+				<p class="section-lede">A symptom is a clue, not a verdict. Check what changed before you change your plant’s care.</p>
+			</div>
+			<a href="/plant-health">Explore all six guides <span aria-hidden="true">→</span></a>
+		</div>
+		<div class="guide-teaser-grid">
+			<a href="/plant-health/yellow-leaves"><span>01</span><strong>Why are my leaves turning yellow?</strong><span aria-hidden="true">→</span></a>
+			<a href="/plant-health/drooping-leaves"><span>02</span><strong>Too dry, or too wet?</strong><span aria-hidden="true">→</span></a>
+			<a href="/plant-health/root-rot"><span>03</span><strong>How to check for root rot</strong><span aria-hidden="true">→</span></a>
+		</div>
+	</div>
+</section>
+
 <!-- Download CTA -->
 <section id="download" class="section download">
 	<div class="container download-card">
@@ -401,8 +432,8 @@
 			<p class="eyebrow light">Available on iOS and Android</p>
 			<h2>Scan your first plant today</h2>
 			<p>
-				No account required to try. Identify a plant, request a visible-health check, and follow
-				its care and recovery in your Garden.
+				No account required to try. Identify plants on either platform. The iPhone app also
+				offers visible-health checks and guided recovery; Android currently offers basic care and a local Garden.
 			</p>
 		</div>
 		<div class="download-actions">
@@ -411,7 +442,7 @@
 				href={APP_STORE_URL}
 				aria-label="Download Cambium on the App Store"
 			>
-				<span class="device-icon" aria-hidden="true"></span>
+				<img class="store-icon" src={appleIcon} alt="" width="32" height="32" />
 				<span>
 					<span class="store-kicker">iPhone app</span>
 					<span class="store-label">{storeCTA}</span>
@@ -422,7 +453,7 @@
 				href={PLAY_STORE_URL}
 				aria-label="Download Cambium on Google Play"
 			>
-				<span class="device-icon" aria-hidden="true"></span>
+				<img class="store-icon" src={googlePlayIcon} alt="" width="32" height="32" />
 				<span>
 					<span class="store-kicker">Android app</span>
 					<span class="store-label">{playStoreCTA}</span>
@@ -437,6 +468,18 @@
 </section>
 
 <style>
+	.guide-teaser { background: var(--bg-secondary); border-block: 1px solid var(--border-hairline); }
+	.guide-teaser-head { display: flex; align-items: end; justify-content: space-between; gap: 2rem; margin-bottom: 2rem; }
+	.guide-teaser-head h2 { font-family: var(--font-serif); font-weight: 600; }
+	.guide-teaser-head .section-lede { max-width: 43rem; }
+	.guide-teaser-head > a { flex: 0 0 auto; font-weight: 750; text-decoration: none; }
+	.guide-teaser-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+	.guide-teaser-grid a { display: grid; grid-template-columns: 1fr auto; gap: .8rem; min-height: 10rem; padding: 1.35rem; background: var(--bg-elevated); border: 1px solid var(--border-soft); border-radius: var(--radius-md); text-decoration: none; }
+	.guide-teaser-grid a span:first-child { grid-column: 1 / -1; color: var(--accent-primary); font-size: .76rem; font-weight: 800; }
+	.guide-teaser-grid a strong { align-self: end; color: var(--text-primary); font: 600 1.35rem/1.2 var(--font-serif); }
+	.guide-teaser-grid a span:last-child { align-self: end; }
+	.guide-teaser-grid a:hover { border-color: var(--accent-primary); box-shadow: var(--shadow-sm); }
+	@media (max-width: 760px) { .guide-teaser-head { display: block; } .guide-teaser-head > a { display: inline-block; margin-top: 1rem; } .guide-teaser-grid { grid-template-columns: 1fr; } .guide-teaser-grid a { min-height: 6.5rem; } }
 	.hero {
 		padding: 3.5rem 0 4rem;
 		overflow: hidden;
@@ -1251,40 +1294,10 @@
 		text-decoration: none;
 	}
 
-	.device-icon {
-		position: relative;
-		width: 1.55rem;
+	.store-icon {
+		width: 2rem;
 		height: 2rem;
-		border: 2px solid currentColor;
-		border-radius: 0.42rem;
 		flex: 0 0 auto;
-		opacity: 0.9;
-	}
-
-	.device-icon::before {
-		content: '';
-		position: absolute;
-		top: 0.18rem;
-		left: 50%;
-		width: 0.45rem;
-		height: 0.12rem;
-		border-radius: 99px;
-		background: currentColor;
-		transform: translateX(-50%);
-		opacity: 0.7;
-	}
-
-	.device-icon::after {
-		content: '';
-		position: absolute;
-		left: 50%;
-		bottom: 0.16rem;
-		width: 0.18rem;
-		height: 0.18rem;
-		border-radius: 50%;
-		background: currentColor;
-		transform: translateX(-50%);
-		opacity: 0.7;
 	}
 
 	.store-kicker,

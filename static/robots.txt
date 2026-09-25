@@ -1,5 +1,5 @@
-# https://getcambiumapp.com
+# https://www.getcambiumapp.com
 User-agent: *
 Allow: /
 
-Sitemap: https://getcambiumapp.com/sitemap.xml
+Sitemap: https://www.getcambiumapp.com/sitemap.xml

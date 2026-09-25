@@ -1,5 +1,5 @@
 <script lang="ts">
-	const SITE_URL = 'https://getcambiumapp.com';
+	const SITE_URL = 'https://www.getcambiumapp.com';
 	const DEFAULT_IMAGE = `${SITE_URL}/cambium-logo.png`;
 
 	let {

@@ -20,12 +20,13 @@
 			<a href="/#how-it-works">How it works</a>
 			<a href="/#features">Features</a>
 			<a href="/#pricing">Pricing</a>
+			<a href="/plant-health">Plant health</a>
 			<a href="/#trust">Trust</a>
 			<a href="/support">Support</a>
 		</nav>
 
 		<div class="actions desktop">
-			<Button href="/#download" variant="primary">Get the app</Button>
+			<Button href="/#download" variant="primary" arrowDirection="down">Get the app</Button>
 		</div>
 
 		<button
@@ -45,9 +46,10 @@
 			<a href="/#how-it-works" onclick={close}>How it works</a>
 			<a href="/#features" onclick={close}>Features</a>
 			<a href="/#pricing" onclick={close}>Pricing</a>
+			<a href="/plant-health" onclick={close}>Plant health</a>
 			<a href="/#trust" onclick={close}>Trust</a>
 			<a href="/support" onclick={close}>Support</a>
-			<Button href="/#download" variant="primary" onclick={close}>Get the app</Button>
+			<Button href="/#download" variant="primary" arrowDirection="down" onclick={close}>Get the app</Button>
 		</nav>
 	{/if}
 </header>

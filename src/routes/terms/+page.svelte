@@ -1,6 +1,6 @@
 <script lang="ts">
 	import Seo from '$lib/components/Seo.svelte';
-	const updated = 'September 13, 2026';
+	const updated = 'September 24, 2026';
 </script>
 
 <Seo
@@ -40,13 +40,14 @@
 		<section>
 			<h2>Saved data</h2>
 			<p>
-				A Cambium account is optional for free use and existing store purchases. It is
-				required before a new purchase so entitlement ownership can be used across supported
-				platforms. Signing in turns on sync for the account Garden and stores a synchronized copy
-				under your Firebase account for use on supported iOS and Android devices. Guest Garden data
+				On iPhone, a Cambium account is optional for free use and existing App Store purchases;
+				new purchases require sign-in.
+				Signing in turns on sync for the account Garden and stores a synchronized copy
+				under your Firebase account for use on supported Apple devices. Guest Garden data
 				remains on the device until you choose to add it. You can turn sync off, export, remove the
 				account Garden from one device, or delete it everywhere
-				from Settings. Removing the app can also remove local data,
+				from Settings. The current Android app stores its Garden locally and does not offer account sync.
+				Removing the app can also remove local data,
 				subject to your device backup settings.
 			</p>
 		</section>
@@ -54,12 +55,13 @@
 		<section>
 			<h2>Purchases</h2>
 			<p>
-				Purchases are processed by Apple or Google and are subject to the applicable store terms. An annual subscription renews automatically unless canceled through your store
+				Purchases are currently available on iPhone and processed by Apple under the App Store terms. An annual subscription renews automatically unless canceled through your store
 				account before renewal. A Founder's Lifetime purchase is a one-time, non-consumable
 				purchase that unlocks the Cambium Plus functionality offered with that product; it does
-				not promise every future product or service. Prices and any trial terms are shown by the
+				not promise every future product or service. Current Plus purchases include unlimited
+				identifications, health checks, and Recovery Loops on iPhone. Prices and any trial terms are shown by the
 				store before confirmation. Refunds are handled under the applicable store policy.
-				Deleting a Cambium account does not cancel, refund, or erase an Apple or Google purchase. Store
+				Deleting a Cambium account does not cancel, refund, or erase an App Store purchase. Store
 				billing must be managed separately through the applicable store account.
 			</p>
 		</section>

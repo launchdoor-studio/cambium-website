@@ -4,19 +4,19 @@
 	const faqs = [
 		{
 			q: 'Do I need an account to use Cambium?',
-			a: 'Not for free use or an existing store purchase. Sign-in is required before a new purchase so Plus can work across supported platforms. Signing in also turns on sync for your account Garden; guest plants stay on the device until you add them. You can turn sync off or export your Garden at any time.'
+			a: 'No account is needed for free use on either platform. On iPhone, existing App Store purchases work without signing in, while new purchases require sign-in. Signing in also syncs an account Garden across supported Apple devices. The current Android app has a local Garden and does not offer account sync or purchases.'
 		},
 		{
 			q: "What's included in the free plan?",
-			a: '3 identifications, 2 full diagnoses, and 3 recovery re-checks per month; 1 active recovery plan; up to 3 saved plants; toxicity warnings; and watering reminders. Enough to follow one plant through a full recovery before deciding whether to upgrade.'
+			a: 'On iPhone: 3 identifications, 2 full diagnoses, and 3 recovery re-checks per month; 1 active recovery plan; up to 3 saved plants; toxicity warnings; and watering reminders. On Android: 3 identifications per month, basic care and toxicity information, and a local Garden. Health checks and Recovery Loops are currently iPhone features.'
 		},
 		{
 			q: 'What does Cambium Plus unlock?',
-			a: "Unlimited identification, diagnoses, saved plants, history, recovery plans, and guided re-checks. Annual is $24.99/year in the U.S. with a 7-day trial for eligible new subscribers. Founder's Lifetime is $99 once in the U.S. and is available through December 31, 2026. Your App Store or Google Play listing shows the current local price and eligibility before purchase."
+			a: "On iPhone, Cambium Plus includes unlimited identifications, health checks, saved plants, history, and Recovery Loops. Annual is $24.99/year in the U.S. with a 7-day trial for eligible new subscribers. Founder's Lifetime is $49.99 once in the U.S. and is available through December 31, 2026. Locally adjusted App Store pricing is available in India, Brazil, Indonesia, and Mexico; the App Store shows your final local price before purchase. Plus purchases are not yet available in the current Android app."
 		},
 		{
 			q: 'How does plant identification actually work?',
-			a: "Every photo you scan is sent from the app to CambiumRelay, our server, which uses OpenAI's image analysis to identify the plant and assess its visible health. This happens for every scan — Cambium does not identify plants locally on your device."
+			a: "Each photo you submit is sent to CambiumRelay, our server, which uses OpenAI's image analysis to suggest a plant identification. On iPhone, you can separately request a visible-health check. Cambium does not identify plants locally on your device."
 		},
 		{
 			q: 'Is my data used to train AI models?',
@@ -28,31 +28,31 @@
 		},
 		{
 			q: 'How do I cancel my subscription?',
-			a: 'Open Cambium → Settings → Manage purchase. Cambium opens the subscription controls for the store that owns the purchase. You can also manage it directly in the App Store or Google Play.'
+			a: 'On iPhone, open Cambium → Settings → Manage subscription, or manage it directly in your App Store account. The current Android app does not offer subscriptions.'
 		},
 		{
 			q: 'How do I restore a purchase on a new device?',
-			a: 'Open Cambium → Settings → Restore purchases.'
+			a: 'On iPhone, open Cambium → Settings → Restore purchases. The current Android app does not offer purchases.'
 		},
 		{
 			q: 'How do I export my data?',
-			a: 'Open Cambium → Settings → Export my data to share a JSON file containing your plants, photos, care profiles, scans, diagnoses, treatment steps, and recovery history.'
+			a: 'On iPhone, open Cambium → Settings → Export my data to share a JSON file containing your plants, photos, care profiles, scans, diagnoses, treatment steps, and recovery history. Export is not yet available in the current Android app.'
 		},
 		{
 			q: 'How does Garden sync work?',
-			a: 'Sign in on each supported iOS or Android device and your account Garden starts syncing automatically. A guest Garden remains separate until you choose Add guest Garden to account. You can turn sync off in Settings, and local editing continues when you are offline.'
+			a: 'On iPhone, sign in on each supported Apple device to sync your account Garden. A guest Garden remains separate until you choose Add guest Garden to account. You can turn sync off in Settings. The current Android app saves its Garden locally and does not sync it.'
 		},
 		{
 			q: 'How do I delete my data?',
-			a: 'To delete an account and synchronized data, open Cambium → Settings → Account → Delete Cambium account and confirm your identity. Garden controls also let you remove an account Garden from one device or delete it everywhere without deleting the account. Deletion does not cancel a store subscription.'
+			a: 'On iPhone, open Cambium → Settings → Account → Delete Cambium account and confirm your identity. Garden controls also let you remove an account Garden from one device or delete its synced copy. On Android, delete local Garden data in Settings. Deletion does not cancel an App Store subscription.'
 		},
 		{
 			q: "The camera won't open, or the photo picker isn't working.",
-			a: 'Make sure Cambium has Camera and Photo Library permission in your device Settings → Cambium. If you denied permission at first launch, you need to enable it manually there.'
+			a: 'For camera trouble, check Camera permission for Cambium in your device settings. The system photo picker does not require full Photo Library permission. If picking a photo still fails, restart the app and try another image.'
 		},
 		{
 			q: "Watering reminders aren't showing up.",
-			a: "Reminders are scheduled locally on your device and depend on your device's notification permission. Check Settings → Notifications → Cambium is allowed, and that Do Not Disturb or a Focus mode isn't silencing them."
+			a: "Watering reminders are currently available on iPhone. They are scheduled locally and depend on notification permission. Check Settings → Notifications → Cambium and your Focus settings."
 		},
 		{
 			q: 'A scan or diagnosis failed, or took too long.',
@@ -60,7 +60,7 @@
 		},
 		{
 			q: "I hit a monthly limit but I'm subscribed to Cambium Plus.",
-			a: 'Force-quit and reopen Cambium so it can re-check your subscription status, then try Settings → Restore purchases. If the limit still shows, contact support.'
+			a: 'On iPhone, current Plus purchases include unlimited AI access. If your plan is not recognized, close and reopen Cambium, then try Settings → Restore purchases. If the limit still appears, contact support.'
 		}
 	];
 
@@ -87,9 +87,8 @@
 		<p class="eyebrow">Help</p>
 		<h1>Support</h1>
 		<p class="lede">
-			Answers to common questions below. Can't find what you need? Email us directly, or use
-			Settings → Contact support in the app, which includes your app version and
-			platform so we can help faster.
+			Answers to common questions below. Can't find what you need? Email us directly. On iPhone,
+			Settings → Contact support prepares an email with your app version and platform.
 		</p>
 
 		<a class="contact" href="mailto:support@getcambiumapp.com?subject=Cambium%20Support">
