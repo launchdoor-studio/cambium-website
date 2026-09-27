@@ -1,6 +1,6 @@
 <script lang="ts">
 	import Seo from '$lib/components/Seo.svelte';
-	import GuideIllustration from '$lib/components/GuideIllustration.svelte';
+	import GuidePhoto from '$lib/components/GuidePhoto.svelte';
 	import type { PageData } from './$types';
 
 	let { data }: { data: PageData } = $props();
@@ -52,7 +52,7 @@
 	<div class="guide-grid">
 		{#each data.guides as guide}
 			<article class="guide-card">
-				<GuideIllustration symptom={guide.slug} />
+				<GuidePhoto slug={guide.slug} compact />
 				<div class="card-copy">
 					<p class="reading-time">{guide.readingTime}</p>
 					<h3><a href="/plant-health/{guide.slug}">{guide.title}</a></h3>
@@ -91,7 +91,7 @@
 	.section-heading h2 { font: 600 clamp(2.2rem, 4vw, 3.2rem)/1.1 var(--font-serif); }
 	.guide-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
 	.guide-card { min-width: 0; overflow: hidden; border: 1px solid var(--border-hairline); border-radius: var(--radius-lg); background: var(--bg-elevated); box-shadow: var(--shadow-sm); }
-	.guide-card :global(.illustration) { border: 0; border-radius: 0; border-bottom: 1px solid var(--border-soft); }
+	.guide-card :global(.guide-photo) { border: 0; border-radius: 0; border-bottom: 1px solid var(--border-soft); }
 	.card-copy { padding: 1.35rem; }
 	.reading-time { color: var(--accent-primary); font-size: .77rem; font-weight: 750; letter-spacing: .05em; text-transform: uppercase; margin-bottom: .65rem; }
 	h3 { font: 600 1.47rem/1.18 var(--font-serif); margin-bottom: .75rem; }

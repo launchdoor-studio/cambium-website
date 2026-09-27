@@ -37,6 +37,17 @@ for (const path of paths) {
       assert.ok(html.includes(`id="${id}"`), `Broken section link ${id} on ${path}`);
     }
     const article = blocks.find((item) => item['@type'] === 'Article');
+    const photo = html.match(/<img\b[^>]*src="(\/images\/plant-health\/[^"]+)"[^>]*>/)?.[0];
+    assert.ok(photo, `Missing guide photograph: ${path}`);
+    assert.match(photo, /alt="[^"]+"/, `Missing photo alt text: ${path}`);
+    assert.match(photo, /srcset="[^"]+"/, `Missing responsive images: ${path}`);
+    const photoPath = photo.match(/src="([^"]+)"/)[1];
+    assert.ok(existsSync(new URL(photoPath.slice(1), root)), `Missing photo asset: ${photoPath}`);
+    assert.equal(article.image, `${host}${photoPath}`, `Article image differs from visible photograph: ${path}`);
+    assert.ok(html.includes(`<meta property="og:image" content="${article.image}"`), `Missing photo social preview: ${path}`);
+    const credit = JSON.parse(read('images/plant-health/credits.json'))[path.split('/').pop()];
+    assert.ok(credit?.author && credit.source && credit.licenseUrl && credit.changes, `Incomplete photo credit: ${path}`);
+    assert.ok(html.includes(credit.source.replace(/&/g, '&amp;')) && html.includes(credit.licenseUrl), `Missing visible source/license links: ${path}`);
     for (const date of [article.datePublished, article.dateModified]) {
       assert.ok(html.includes(`datetime="${date}"`), `Schema date not visible on ${path}`);
     }

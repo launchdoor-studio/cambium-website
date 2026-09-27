@@ -1,6 +1,7 @@
 <script lang="ts">
 	import Seo from '$lib/components/Seo.svelte';
-	import GuideIllustration from '$lib/components/GuideIllustration.svelte';
+	import GuidePhoto from '$lib/components/GuidePhoto.svelte';
+	import { guidePhotos } from '$lib/guidePhotos';
 	import { APP_STORE_URL, PLAY_STORE_URL } from '$lib/appStore';
 	import type { PageData } from './$types';
 
@@ -16,6 +17,7 @@
 			'@context': 'https://schema.org',
 			'@type': 'Article',
 			headline: data.guide.title,
+			image: `${siteUrl}${guidePhotos[data.guide.slug].src}`,
 			description: data.guide.description,
 			mainEntityOfPage: `${siteUrl}/plant-health/${data.guide.slug}`,
 			datePublished: data.guide.published,
@@ -43,6 +45,7 @@
 	description={data.guide.description}
 	path="/plant-health/{data.guide.slug}"
 	type="article"
+	image={`${siteUrl}${guidePhotos[data.guide.slug].src}`}
 	{jsonLd}
 />
 
@@ -62,7 +65,7 @@
 				<span>{data.guide.readingTime}</span>
 			</div>
 		</div>
-		<GuideIllustration symptom={data.guide.slug} />
+		<GuidePhoto slug={data.guide.slug} priority />
 	</header>
 
 	<div class="content-grid">
@@ -153,6 +156,6 @@
 	.related-box ul { list-style: none; margin: 0; padding: 0; }
 	.related-box li { padding: .6rem 0; border-top: 1px solid var(--border-hairline); }
 	.related-box a { font-size: .88rem; text-decoration: none; }
-	@media (max-width: 850px) { .guide-head, .content-grid { grid-template-columns: 1fr; } .guide-head :global(.illustration) { max-width: 33rem; } .sidebar { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+	@media (max-width: 850px) { .guide-head, .content-grid { grid-template-columns: 1fr; } .guide-head :global(.guide-photo) { max-width: 33rem; } .sidebar { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 	@media (max-width: 570px) { .guide { padding-top: 1.25rem; } .breadcrumbs { margin-bottom: 1.7rem; } .breadcrumbs .last-separator, .breadcrumbs [aria-current] { display: none; } .guide-head { gap: 1.5rem; } .byline { display: grid; } .byline span + span::before { display: none; } .sidebar { grid-template-columns: 1fr; } .article-body { font-size: 1rem; } }
 </style>
