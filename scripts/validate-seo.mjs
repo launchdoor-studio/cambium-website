@@ -32,6 +32,14 @@ for (const path of paths) {
       .map((match) => JSON.parse(match[1]));
     assert.ok(blocks.some((item) => item['@type'] === 'Article'), `Missing Article schema: ${path}`);
     assert.ok(blocks.some((item) => item['@type'] === 'BreadcrumbList'), `Missing breadcrumb schema: ${path}`);
+    assert.ok(html.includes('aria-label="In this guide"'), `Missing section navigation: ${path}`);
+    for (const [, id] of html.matchAll(/href="#(section-[a-z0-9-]+)"/g)) {
+      assert.ok(html.includes(`id="${id}"`), `Broken section link ${id} on ${path}`);
+    }
+    const article = blocks.find((item) => item['@type'] === 'Article');
+    for (const date of [article.datePublished, article.dateModified]) {
+      assert.ok(html.includes(`datetime="${date}"`), `Schema date not visible on ${path}`);
+    }
   }
 
   for (const [, href] of html.matchAll(/<a\b[^>]*href="(\/plant-health(?:\/[a-z-]+)?)"/g)) {
@@ -47,4 +55,13 @@ for (const path of paths) {
 }
 assert.equal((sitemap.match(/<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/g) ?? []).length, paths.length);
 assert.ok(read('robots.txt').includes(`Sitemap: ${host}/sitemap.xml`));
+assert.match(read('robots.txt'), /User-agent: OAI-SearchBot\s+Allow: \//);
+const hub = read('plant-health.html');
+const collection = [...hub.matchAll(/<script type="application\/ld\+json">([^<]+)<\/script>/g)]
+  .map((match) => JSON.parse(match[1])).find((item) => item['@type'] === 'CollectionPage');
+assert.ok(collection, 'Missing library CollectionPage schema');
+assert.equal(collection.mainEntity.itemListElement.length, slugs.length);
+for (const slug of slugs) {
+  assert.ok(collection.mainEntity.itemListElement.some((item) => item.url === `${host}/plant-health/${slug}`), `Guide missing from library schema: ${slug}`);
+}
 console.log(`SEO validation passed for ${paths.length} pages, including ${slugs.length} guides.`);

@@ -2,4 +2,8 @@
 User-agent: *
 Allow: /
 
+# ChatGPT search access; independent of OpenAI's training crawler.
+User-agent: OAI-SearchBot
+Allow: /
+
 Sitemap: https://www.getcambiumapp.com/sitemap.xml

@@ -12,6 +12,7 @@ export type Guide = {
 	readingTime: string;
 	related: string[];
 	sources: GuideSource[];
+	headings: { id: string; title: string }[];
 	html: string;
 };
 
@@ -24,6 +25,19 @@ const files = import.meta.glob('../content/plant-health/*.md', {
 const guides: Guide[] = Object.entries(files).map(([path, raw]) => {
 	const slug = path.split('/').at(-1)?.replace(/\.md$/, '') ?? '';
 	const { data, content } = matter(raw);
+	const headings: Guide['headings'] = [];
+	const usedIds = new Map<string, number>();
+	const renderer = new marked.Renderer();
+	renderer.heading = function ({ tokens, depth, text }) {
+		const title = text.replace(/[*_`]/g, '');
+		const base = `section-${title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}`;
+		const count = (usedIds.get(base) ?? 0) + 1;
+		usedIds.set(base, count);
+		const id = count === 1 ? base : `${base}-${count}`;
+		if (depth === 2) headings.push({ id, title });
+		return `<h${depth} id="${id}">${this.parser.parseInline(tokens)}</h${depth}>\n`;
+	};
+	const html = marked.parse(content, { async: false, renderer }) as string;
 	const guide: Guide = {
 		slug,
 		title: String(data.title),
@@ -37,7 +51,8 @@ const guides: Guide[] = Object.entries(files).map(([path, raw]) => {
 			name: String(source.name),
 			url: String(source.url)
 		})) : [],
-		html: marked.parse(content, { async: false }) as string
+		headings,
+		html
 	};
 	if (!guide.slug || !guide.title || !guide.sources.length || !/^\d{4}-\d{2}-\d{2}$/.test(guide.updated)) {
 		throw new Error(`Invalid plant-health guide: ${path}`);
@@ -46,6 +61,10 @@ const guides: Guide[] = Object.entries(files).map(([path, raw]) => {
 });
 
 const guideOrder = [
+	'how-often-to-water-houseplants',
+	'overwatering-vs-underwatering',
+	'fungus-gnats',
+	'when-to-repot-houseplants',
 	'yellow-leaves',
 	'brown-leaf-tips',
 	'drooping-leaves',
@@ -53,7 +72,11 @@ const guideOrder = [
 	'leaf-spots',
 	'spider-mites'
 ];
-guides.sort((a, b) => guideOrder.indexOf(a.slug) - guideOrder.indexOf(b.slug));
+const rank = (slug: string) => {
+	const index = guideOrder.indexOf(slug);
+	return index === -1 ? guideOrder.length : index;
+};
+guides.sort((a, b) => rank(a.slug) - rank(b.slug) || a.title.localeCompare(b.title));
 
 const guideBySlug = new Map(guides.map((guide) => [guide.slug, guide]));
 

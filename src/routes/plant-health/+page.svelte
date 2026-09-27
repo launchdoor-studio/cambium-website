@@ -4,12 +4,28 @@
 	import type { PageData } from './$types';
 
 	let { data }: { data: PageData } = $props();
+	const siteUrl = 'https://www.getcambiumapp.com';
+	const jsonLd = $derived({
+		'@context': 'https://schema.org',
+		'@type': 'CollectionPage',
+		name: 'Plant Health Guides for Houseplants',
+		url: `${siteUrl}/plant-health`,
+		inLanguage: 'en',
+		mainEntity: {
+			'@type': 'ItemList',
+			itemListElement: data.guides.map((guide, index) => ({
+				'@type': 'ListItem', position: index + 1,
+				name: guide.title, url: `${siteUrl}/plant-health/${guide.slug}`
+			}))
+		}
+	});
 </script>
 
 <Seo
 	title="Plant Health Guides for Houseplants | Cambium"
-	description="Clear, source-backed guides to yellow leaves, brown tips, drooping, root rot, leaf spots, and spider mites. Learn what to check before you act."
+	description="Houseplant watering, repotting, pest, and leaf-problem guides. Check what your plant needs with practical steps and horticultural sources."
 	path="/plant-health"
+	{jsonLd}
 />
 
 <section class="intro container">
@@ -20,6 +36,12 @@
 		check the pot, roots, light, and recent care before choosing a next step.
 	</p>
 	<p class="principle">Written by the Cambium editorial team using university extension and horticultural guidance. These guides support observation; they do not replace a hands-on diagnosis.</p>
+	<nav class="topic-links" aria-label="Common plant care questions">
+		<a href="/plant-health/how-often-to-water-houseplants">When to water</a>
+		<a href="/plant-health/overwatering-vs-underwatering">Too wet or too dry?</a>
+		<a href="/plant-health/fungus-gnats">Tiny flies in the soil</a>
+		<a href="/plant-health/when-to-repot-houseplants">When to repot</a>
+	</nav>
 </section>
 
 <section class="container guide-section" aria-labelledby="all-guides">
@@ -47,6 +69,13 @@
 	<p>Check moisture below the surface, drainage, leaf undersides, and recent changes. If a plant declines quickly or several plants are affected, a local extension plant clinic can examine samples that a photo cannot.</p>
 </section>
 
+<section class="container editorial" aria-labelledby="editorial-title">
+	<p class="eyebrow">Our editorial approach</p>
+	<h2 id="editorial-title">Useful checks, with sources you can follow.</h2>
+	<p>The Cambium editorial team writes for people caring for houseplants at home. Each guide links to published university extension or horticultural guidance, separates observations from possible causes, and explains what a photo cannot establish. The articles are not individually reviewed by a horticultural expert.</p>
+	<p>Publication and update dates are shown on every guide. We revise advice when the evidence or practical guidance changes; we do not refresh dates just to make a page look new. If you spot an error, <a href="/support">contact Cambium support</a> with the guide URL and the source we should check.</p>
+</section>
+
 <style>
 	.intro { padding-top: clamp(3rem, 7vw, 6rem); padding-bottom: 3.5rem; }
 	.eyebrow { color: var(--accent-primary); font-size: .76rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; margin-bottom: 1rem; }
@@ -54,6 +83,9 @@
 	h1 em { color: var(--accent-primary); font-weight: 500; }
 	.lede { max-width: 48rem; margin-top: 1.7rem; font-size: clamp(1.15rem, 2vw, 1.4rem); color: var(--text-secondary); line-height: 1.55; }
 	.principle { max-width: 46rem; margin-top: 1.3rem; color: var(--text-secondary); font-size: .91rem; }
+	.topic-links { display: flex; flex-wrap: wrap; gap: .65rem; margin-top: 1.7rem; }
+	.topic-links a { padding: .65rem .9rem; border: 1px solid var(--border-soft); border-radius: var(--radius-md); background: var(--bg-elevated); font-size: .9rem; font-weight: 650; text-decoration: none; }
+	.topic-links a:hover { background: var(--accent-soft); }
 	.guide-section { padding-block: 2rem 3rem; }
 	.section-heading { margin-bottom: 1.5rem; }
 	.section-heading h2 { font: 600 clamp(2.2rem, 4vw, 3.2rem)/1.1 var(--font-serif); }
@@ -70,6 +102,9 @@
 	.note { margin-top: 2rem; padding: 2rem; border-radius: var(--radius-lg); background: var(--accent-soft); }
 	.note h2 { font: 600 1.8rem var(--font-serif); margin-bottom: .65rem; }
 	.note p { max-width: 55rem; color: var(--text-secondary); }
+	.editorial { padding-top: 3rem; max-width: 54rem; }
+	.editorial h2 { font: 600 2rem/1.2 var(--font-serif); margin-bottom: 1rem; }
+	.editorial > p:not(.eyebrow) { color: var(--text-secondary); line-height: 1.65; margin-bottom: 1rem; }
 	@media (max-width: 900px) { .guide-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 	@media (max-width: 620px) { .guide-grid { grid-template-columns: 1fr; } .intro { padding-bottom: 1rem; } .note { padding: 1.5rem; } }
 </style>

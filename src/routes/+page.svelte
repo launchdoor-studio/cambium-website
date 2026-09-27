@@ -419,12 +419,12 @@
 				<h2 id="guide-teaser-title">Start with what you can see.</h2>
 				<p class="section-lede">A symptom is a clue, not a verdict. Check what changed before you change your plant’s care.</p>
 			</div>
-			<a href="/plant-health">Explore all six guides <span aria-hidden="true">→</span></a>
+			<a href="/plant-health">Explore all plant care guides <span aria-hidden="true">→</span></a>
 		</div>
 		<div class="guide-teaser-grid">
 			<a href="/plant-health/yellow-leaves"><span>01</span><strong>Why are my leaves turning yellow?</strong><span aria-hidden="true">→</span></a>
-			<a href="/plant-health/drooping-leaves"><span>02</span><strong>Too dry, or too wet?</strong><span aria-hidden="true">→</span></a>
-			<a href="/plant-health/root-rot"><span>03</span><strong>How to check for root rot</strong><span aria-hidden="true">→</span></a>
+			<a href="/plant-health/overwatering-vs-underwatering"><span>02</span><strong>Too dry, or too wet?</strong><span aria-hidden="true">→</span></a>
+			<a href="/plant-health/fungus-gnats"><span>03</span><strong>How to deal with tiny flies in plant pots</strong><span aria-hidden="true">→</span></a>
 		</div>
 	</div>
 </section>

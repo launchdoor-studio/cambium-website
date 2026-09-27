@@ -20,6 +20,8 @@
 			mainEntityOfPage: `${siteUrl}/plant-health/${data.guide.slug}`,
 			datePublished: data.guide.published,
 			dateModified: data.guide.updated,
+			inLanguage: 'en',
+			articleSection: 'Houseplant care and health',
 			author: { '@type': 'Organization', name: 'Cambium editorial team', url: siteUrl },
 			publisher: { '@type': 'Organization', name: 'Cambium', logo: { '@type': 'ImageObject', url: `${siteUrl}/cambium-logo.png` } },
 			citation: data.guide.sources.map((source) => source.url)
@@ -66,6 +68,14 @@
 	<div class="content-grid">
 		<div class="main-copy">
 			<div class="quick-take"><strong>Start here</strong><p>{data.guide.summary}</p></div>
+			<nav class="contents" aria-label="In this guide">
+				<h2>In this guide</h2>
+				<ul>
+					{#each data.guide.headings as heading}
+						<li><a href="#{heading.id}">{heading.title}</a></li>
+					{/each}
+				</ul>
+			</nav>
 			<div class="article-body">{@html data.guide.html}</div>
 			<section class="sources" aria-labelledby="sources-title">
 				<h2 id="sources-title">Sources and further reading</h2>
@@ -109,12 +119,22 @@
 	.byline { display: flex; flex-wrap: wrap; gap: .4rem 1rem; margin-top: 1.65rem; font-size: .78rem; color: var(--text-secondary); }
 	.byline span + span::before { content: '•'; margin-right: 1rem; color: var(--accent-gold); }
 	.content-grid { display: grid; grid-template-columns: minmax(0, 1fr) 18rem; gap: clamp(2rem, 5vw, 5rem); padding-top: 3rem; }
+	.main-copy { min-width: 0; }
 	.quick-take { border-left: 4px solid var(--accent-gold); background: var(--bg-secondary); padding: 1.1rem 1.3rem; margin-bottom: 2rem; }
 	.quick-take strong { color: var(--accent-primary); font-size: .77rem; letter-spacing: .1em; text-transform: uppercase; }
 	.quick-take p { margin-top: .35rem; line-height: 1.6; }
+	.contents { max-width: 44rem; margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border-hairline); }
+	.contents h2 { font: 600 1.3rem var(--font-serif); margin-bottom: .6rem; }
+	.contents ul { padding-left: 1.2rem; display: grid; gap: .4rem; }
+	.contents a { font-size: .9rem; }
 	.article-body { max-width: 44rem; font-size: 1.02rem; line-height: 1.8; }
 	.article-body :global(p) { margin-bottom: 1.25rem; }
 	.article-body :global(h2) { font: 600 2rem/1.15 var(--font-serif); margin: 2.3rem 0 .9rem; }
+	.article-body :global(h3) { font: 600 1.4rem/1.3 var(--font-serif); margin: 1.7rem 0 .7rem; }
+	.article-body :global(h2), .article-body :global(h3) { scroll-margin-top: 7rem; }
+	.article-body :global(table) { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; margin-bottom: 1.5rem; font-size: .9rem; }
+	.article-body :global(th), .article-body :global(td) { padding: .75rem; border: 1px solid var(--border-soft); text-align: left; min-width: 7rem; vertical-align: top; }
+	.article-body :global(th) { background: var(--accent-soft); }
 	.article-body :global(ul), .article-body :global(ol) { padding-left: 1.35rem; margin: 0 0 1.5rem; }
 	.article-body :global(li) { margin-bottom: .65rem; }
 	.article-body :global(strong) { color: var(--text-primary); }

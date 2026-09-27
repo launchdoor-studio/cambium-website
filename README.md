@@ -49,3 +49,23 @@ src/
   to the separate `website-clicks` Cloudflare Worker because the linked Vercel team is
   on Hobby, which does not report custom events. Review Search Console, Bing Webmaster
   Tools, and analytics at 30, 60, and 90 days after publication.
+
+## Search and AI search discovery
+
+- The library now covers symptoms, watering, repotting, and pests. Topic selection is
+  based on recurring beginner care questions, not verified keyword-volume estimates.
+  Use Search Console queries to refine the next batch instead of producing near-duplicate pages.
+- Articles are rendered into HTML with direct answers, source links, section anchors,
+  visible dates, Article and BreadcrumbList schema. The hub includes a CollectionPage
+  and ItemList matching its visible guide links.
+- `robots.txt` allows Googlebot and Bingbot through the wildcard rule and explicitly
+  allows OAI-SearchBot for ChatGPT search. This is independent of GPTBot training access;
+  no training-crawler policy was changed. Hosting/CDN rules must also permit legitimate
+  crawlers. A request with a crawler user agent is a fetch smoke check, not proof that
+  the crawler's real IP range is unblocked or that a page is indexed.
+- After publication, inspect new URLs in Search Console and Bing Webmaster Tools,
+  confirm the sitemap is fetched, and monitor query impressions and identifiable AI
+  referrals in Vercel Analytics. Search and AI citations cannot be guaranteed.
+- Guidance checked September 27, 2026:
+  [Google AI features](https://developers.google.com/search/docs/appearance/ai-features),
+  [OpenAI crawlers](https://developers.openai.com/api/docs/bots).
