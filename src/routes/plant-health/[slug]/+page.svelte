@@ -46,6 +46,9 @@
 	path="/plant-health/{data.guide.slug}"
 	type="article"
 	image={`${siteUrl}${guidePhotos[data.guide.slug].src}`}
+	imageAlt={guidePhotos[data.guide.slug].alt}
+	imageWidth={guidePhotos[data.guide.slug].width}
+	imageHeight={guidePhotos[data.guide.slug].height}
 	{jsonLd}
 />
 
