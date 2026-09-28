@@ -158,5 +158,53 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "changes": "Resized and converted to WebP; display crop varies with layout. These photo derivatives retain the source license."
+  },
+  "mealybugs-on-houseplants": {
+    "src": "/images/plant-health/mealybugs-on-houseplants-906.webp",
+    "srcset": "/images/plant-health/mealybugs-on-houseplants-480.webp 480w, /images/plant-health/mealybugs-on-houseplants-906.webp 906w",
+    "width": 906,
+    "height": 1359,
+    "alt": "A white mealybug nestled inside a pink orchid flower.",
+    "caption": "A mealybug on an orchid flower; inspect hidden leaf joints and stems too.",
+    "position": "50% 50%",
+    "author": "Gianni Del Bufalo",
+    "source": "https://commons.wikimedia.org/wiki/File:Cocciniglia_-_Mealybug_-_Gianni_Del_Bufalo_bygdb.jpg",
+    "title": "Cocciniglia - Mealybug - Gianni Del Bufalo bygdb.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Cocciniglia_-_Mealybug_-_Gianni_Del_Bufalo_bygdb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized and converted to WebP; display crop varies with layout. These photo derivatives retain the source license."
+  },
+  "powdery-mildew-houseplants": {
+    "src": "/images/plant-health/powdery-mildew-houseplants-960.webp",
+    "srcset": "/images/plant-health/powdery-mildew-houseplants-480.webp 480w, /images/plant-health/powdery-mildew-houseplants-960.webp 960w",
+    "width": 960,
+    "height": 1280,
+    "alt": "Begonia leaves with patches of pale powdery mildew.",
+    "caption": "Powdery mildew on begonia foliage. Other white marks may have different causes.",
+    "position": "50% 50%",
+    "author": "Scot Nelson",
+    "source": "https://commons.wikimedia.org/wiki/File:Begonia_Powdery_mildew_(16112475571).jpg",
+    "title": "Begonia Powdery mildew (16112475571).jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/6/67/Begonia_Powdery_mildew_%2816112475571%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized and converted to WebP; display crop varies with layout. These photo derivatives retain the source license."
+  },
+  "leggy-houseplants": {
+    "src": "/images/plant-health/leggy-houseplants-960.webp",
+    "srcset": "/images/plant-health/leggy-houseplants-480.webp 480w, /images/plant-health/leggy-houseplants-960.webp 960w",
+    "width": 960,
+    "height": 720,
+    "alt": "Potted plant with long, thin, pale stems and sparse leaves.",
+    "caption": "An example of stretched growth; check the plant’s normal habit and light exposure.",
+    "position": "50% 50%",
+    "author": "சஞ்சீவி சிவகுமார்",
+    "source": "https://commons.wikimedia.org/wiki/File:Etiolation_of_plants.JPG",
+    "title": "Etiolation of plants.JPG",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Etiolation_of_plants.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP; display crop varies with layout. These photo derivatives retain the source license."
   }
 }
