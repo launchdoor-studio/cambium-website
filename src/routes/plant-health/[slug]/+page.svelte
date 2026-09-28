@@ -49,6 +49,7 @@
 	imageAlt={guidePhotos[data.guide.slug].alt}
 	imageWidth={guidePhotos[data.guide.slug].width}
 	imageHeight={guidePhotos[data.guide.slug].height}
+	imageType="image/webp"
 	{jsonLd}
 />
 

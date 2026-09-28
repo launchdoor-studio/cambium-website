@@ -1,6 +1,6 @@
 <script lang="ts">
 	const SITE_URL = 'https://www.getcambiumapp.com';
-	const DEFAULT_IMAGE = `${SITE_URL}/images/plant-health/how-often-to-water-houseplants-960.webp`;
+	const DEFAULT_IMAGE = `${SITE_URL}/images/social/plant-care.jpg`;
 
 	let {
 		title,
@@ -8,8 +8,9 @@
 		path = '/',
 		image = DEFAULT_IMAGE,
 		imageAlt = 'A houseplant being watered in a terracotta pot',
-		imageWidth = 960,
-		imageHeight = 640,
+		imageWidth = 1125,
+		imageHeight = 750,
+		imageType = 'image/jpeg',
 		type = 'website',
 		jsonLd
 	}: {
@@ -20,6 +21,7 @@
 		imageAlt?: string;
 		imageWidth?: number;
 		imageHeight?: number;
+		imageType?: string;
 		type?: string;
 		jsonLd?: Record<string, unknown> | Record<string, unknown>[];
 	} = $props();
@@ -42,7 +44,7 @@
 	<meta property="og:image:alt" content={imageAlt} />
 	<meta property="og:image:width" content={String(imageWidth)} />
 	<meta property="og:image:height" content={String(imageHeight)} />
-	<meta property="og:image:type" content="image/webp" />
+	<meta property="og:image:type" content={imageType} />
 	<meta property="og:locale" content="en_US" />
 
 	<meta name="twitter:card" content="summary_large_image" />

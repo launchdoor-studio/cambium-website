@@ -23,12 +23,13 @@ for (const path of paths) {
   assert.ok(html.includes(`<link rel="canonical" href="${host}${path === '/' ? '' : path}"`), `Wrong canonical: ${path}`);
   assert.match(html, /<h1[ >]/, `Missing heading: ${path}`);
   const socialImage = html.match(/<meta property="og:image" content="([^"]+)"/)?.[1];
-  assert.ok(socialImage?.startsWith(`${host}/images/plant-health/`), `Missing photographic social image: ${path}`);
+  assert.ok(socialImage?.startsWith(`${host}/images/`), `Missing photographic social image: ${path}`);
   assert.ok(existsSync(new URL(socialImage.slice(host.length + 1), root)), `Missing social image asset: ${path}`);
   assert.ok(html.includes(`<meta name="twitter:image" content="${socialImage}"`), `X image differs from Open Graph image: ${path}`);
   assert.match(html, /<meta property="og:image:alt" content="[^"]+"/, `Missing social image alt text: ${path}`);
   assert.match(html, /<meta name="twitter:image:alt" content="[^"]+"/, `Missing X image alt text: ${path}`);
   assert.match(html, /<meta name="twitter:card" content="summary_large_image"/, `Missing large X card: ${path}`);
+  assert.ok(html.includes(`<meta property="og:image:type" content="${path.startsWith('/plant-health/') ? 'image/webp' : 'image/jpeg'}"`), `Wrong social image type: ${path}`);
 
   if (path.startsWith('/plant-health/')) {
     assert.ok(html.includes('apps.apple.com/us/app/cambium-ai-plant-identifier/id6790491406'), `Missing iPhone link: ${path}`);
