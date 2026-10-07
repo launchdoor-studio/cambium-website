@@ -40,13 +40,12 @@
 		<section>
 			<h2>Saved data</h2>
 			<p>
-				On iPhone, a Cambium account is optional for free use and existing App Store purchases;
-				new purchases require sign-in.
+				A Cambium account is optional for free use on iOS and Android; new purchases require sign-in. Existing App Store purchases can still be restored without an account.
 				Signing in turns on sync for the account Garden and stores a synchronized copy
-				under your Firebase account for use on supported Apple devices. Guest Garden data
+				under your Firebase account for use on supported iOS and Android devices. Guest Garden data
 				remains on the device until you choose to add it. You can turn sync off, export, remove the
 				account Garden from one device, or delete it everywhere
-				from Settings. The current Android app stores its Garden locally and does not offer account sync.
+				from Settings. Guest Garden data stays local until you choose to add it to the account.
 				Removing the app can also remove local data,
 				subject to your device backup settings.
 			</p>
@@ -55,13 +54,12 @@
 		<section>
 			<h2>Purchases</h2>
 			<p>
-				Purchases are currently available on iPhone and processed by Apple under the App Store terms. An annual subscription renews automatically unless canceled through your store
+				Purchases are processed by Apple on iOS and Google Play on Android under the applicable store terms. An annual subscription renews automatically unless canceled through your store
 				account before renewal. A Founder's Lifetime purchase is a one-time, non-consumable
 				purchase that unlocks the Cambium Plus functionality offered with that product; it does
-				not promise every future product or service. Current Plus purchases include unlimited
-				identifications, health checks, and Recovery Loops on iPhone. Prices and any trial terms are shown by the
+				not promise every future product or service. Plus includes unlimited Garden storage, history and Recovery Loops. Allowance plans include 30 identifications and 8 shared health analyses per UTC month; diagnoses and recovery re-checks share that allowance. Earlier unlimited plans retain unlimited AI access. The app shows the benefits of the product before purchase. Prices and any trial terms are shown by the
 				store before confirmation. Refunds are handled under the applicable store policy.
-				Deleting a Cambium account does not cancel, refund, or erase an App Store purchase. Store
+				Deleting a Cambium account does not cancel, refund, or erase an App Store or Google Play purchase. Store
 				billing must be managed separately through the applicable store account.
 			</p>
 		</section>

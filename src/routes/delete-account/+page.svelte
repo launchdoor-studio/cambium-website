@@ -13,14 +13,14 @@
 		<p class="eyebrow">Data controls</p>
 		<h1>Delete your Cambium data</h1>
 		<p class="lede">
-			On iPhone, signing in turns on sync for your account Garden across supported Apple devices;
-			guest plants stay local until you add them. The current Android app keeps its Garden locally.
+			On iOS and Android, signing in turns on sync for your account Garden across supported devices;
+			guest plants stay local until you add them.
 		</p>
 
 		<section>
 			<h2>Delete your Cambium account</h2>
 			<p>
-				On iPhone, open Cambium → Settings → Account → Delete Cambium account. Confirm your identity with a
+				On either platform, open Cambium → Settings → Account → Delete Cambium account. Confirm your identity with a
 				linked sign-in method, review the subscription warning, and confirm deletion. Cambium removes
 				the Firebase authentication account, its RevenueCat customer record, synchronized Garden
 				records and photos, and cached entitlement status. If the in-app control is unavailable,
@@ -34,7 +34,7 @@
 		<section>
 			<h2>Remove or delete a Garden</h2>
 			<p>
-				On iPhone, when sync is enabled, “Remove from this device” disables sync and clears that account’s
+				When sync is enabled, “Remove from this device” disables sync and clears that account’s
 				local cache without deleting its cloud Garden. “Delete Garden everywhere” deletes the
 				synchronized Garden and its local copy while keeping the account. On either platform, local-only
 				users can delete local Garden data and reset the random identity used for monthly limits
@@ -61,8 +61,8 @@
 			<ul>
 				<li>Deletion cannot be undone.</li>
 				<li>Removing a Garden from one device does not delete its synchronized cloud copy.</li>
-				<li>Deleting local or cloud Garden data does not cancel an App Store subscription. Cancel it separately through Cambium Settings or your App Store account.</li>
-				<li>Purchase records retained by Apple are governed by App Store policies.</li>
+				<li>Deleting local or cloud Garden data does not cancel a subscription. Cancel it separately through Cambium Settings or the App Store or Google Play account used to buy it.</li>
+				<li>Purchase records retained by Apple or Google Play are governed by the applicable store policies.</li>
 				<li>Uninstalling Cambium also removes local app data, subject to your device backup settings.</li>
 			</ul>
 		</section>

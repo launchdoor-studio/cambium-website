@@ -116,8 +116,8 @@
 	];
 
 	const paidPerks = [
-		'Unlimited identifications and health checks',
-		'Unlimited recovery re-checks',
+		'AI access according to your plan',
+		'Health checks and recovery re-checks',
 		'Unlimited saved plants',
 		'Unlimited saved scan and diagnosis history',
 		'Unlimited recovery plans, notes, and progress'
@@ -126,7 +126,7 @@
 
 <Seo
 	title="Cambium: Plant Identification, Health & Care"
-	description="Identify plants on iPhone and Android. On iPhone, check visible health, follow care plans, and track recovery. Free to try."
+	description="Identify plants on iPhone and Android, check visible health, follow care plans, and track recovery. Free to try."
 	path="/"
 	{jsonLd}
 />
@@ -141,7 +141,7 @@
 				<span class="soft">Know what it needs.</span>
 			</h1>
 			<p class="lede">
-				Identify plants and see essential care on iPhone or Android. On iPhone, check visible
+				Identify plants and see essential care on iPhone or Android. Check visible
 				health and turn the result into <span class="em">clear care guidance</span> you can track in your Garden.
 			</p>
 			<div class="hero-cta">
@@ -151,7 +151,7 @@
 			<ul class="trust-pills" aria-label="Product promises">
 				<li>Free to try, no account required</li>
 				<li>Clear annual or one-time pricing</li>
-				<li>Guest Garden stays local; iPhone account Garden syncs</li>
+				<li>Guest Garden stays local; account Garden syncs</li>
 			</ul>
 		</div>
 
@@ -172,7 +172,7 @@
 				<p class="eyebrow">The core loop</p>
 				<h2>From one photo to a useful care plan.</h2>
 				<p class="section-lede">
-					On iPhone, Cambium turns a photo into an identification, visible-health assessment, practical care
+					Cambium turns a photo into an identification, visible-health assessment, practical care
 					steps, and a detailed result you can revisit later.
 				</p>
 				<div class="loop-proof" aria-label="Scan flow summary">
@@ -205,8 +205,7 @@
 			<p class="eyebrow">Built for plant people</p>
 			<h2>Calm, useful, and honest</h2>
 			<p class="section-lede">
-				On iPhone, Cambium includes health checks, Recovery Loops, reminders, and account Garden sync.
-				The current Android app includes identification, basic care, toxicity information, and a local Garden.
+				On iOS and Android, Cambium includes identification, health checks, Recovery Loops, reminders, and account Garden sync.
 			</p>
 		</header>
 
@@ -263,7 +262,7 @@
 			<p class="eyebrow">Health, not hype</p>
 			<h2>A score only when the image supports it</h2>
 			<p class="section-lede left">
-				On iPhone, when visible evidence supports a score, Cambium shows it on a 0–100 scale alongside
+				When visible evidence supports a score, Cambium shows it on a 0–100 scale alongside
 				the observations behind it. If the photo is inconclusive, Cambium says so instead of inventing precision.
 			</p>
 			<ul class="bands">
@@ -308,7 +307,7 @@
 			<p class="eyebrow">Honest pricing</p>
 			<h2>A free tier that’s actually usable</h2>
 			<p class="section-lede">
-				On iPhone, choose the free tier, an annual subscription, or the limited one-time founder offer. Android currently offers free plant identification; Plus purchases are not yet available there.
+				On either platform, choose the free tier, an annual subscription, or the limited one-time founder offer.
 			</p>
 		</header>
 
@@ -322,7 +321,7 @@
 						<li>{perk}</li>
 					{/each}
 				</ul>
-				<p class="free-platform-note">The features above describe the iPhone free tier. Android currently includes 3 plant identifications per month, care essentials, toxicity information, and a local Garden.</p>
+				<p class="free-platform-note">Free features are available on iOS and Android. Your guest Garden stays private on this device.</p>
 				<div class="price-actions">
 					<Button href={APP_STORE_URL} variant="secondary" storeIcon="apple" class="full">{storeCTA}</Button>
 					<Button href={PLAY_STORE_URL} variant="secondary" storeIcon="google-play" class="full">{playStoreCTA}</Button>
@@ -342,7 +341,10 @@
 						<li>{perk}</li>
 					{/each}
 				</ul>
-				<Button href={APP_STORE_URL} variant="primary" storeIcon="apple" class="full">{storeCTA}</Button>
+				<div class="price-actions">
+					<Button href={APP_STORE_URL} variant="primary" storeIcon="apple" class="full">{storeCTA}</Button>
+					<Button href={PLAY_STORE_URL} variant="secondary" storeIcon="google-play" class="full">{playStoreCTA}</Button>
+				</div>
 			</article>
 
 			<article class="price-card founders">
@@ -357,11 +359,14 @@
 					<li>Everything in Annual</li>
 					<li>One payment for the included Plus features</li>
 				</ul>
-				<Button href={APP_STORE_URL} variant="secondary" storeIcon="apple" class="full">{storeCTA}</Button>
+				<div class="price-actions">
+					<Button href={APP_STORE_URL} variant="secondary" storeIcon="apple" class="full">{storeCTA}</Button>
+					<Button href={PLAY_STORE_URL} variant="secondary" storeIcon="google-play" class="full">{playStoreCTA}</Button>
+				</div>
 			</article>
 		</div>
 
-		<p class="pricing-footnote">Prices shown are U.S. App Store prices. Locally adjusted iPhone pricing is available in India, Brazil, Indonesia, and Mexico. The App Store shows your final local price and trial eligibility before purchase.</p>
+		<p class="pricing-footnote">Prices shown are U.S. prices. The App Store or Google Play shows your final local price and trial eligibility before purchase. Allowance plans include 30 identifications and 8 shared health analyses per UTC month; diagnoses and recovery re-checks share the health allowance. Earlier unlimited plans retain unlimited AI access.</p>
 	</div>
 </section>
 
@@ -436,8 +441,7 @@
 			<p class="eyebrow light">Available on iOS and Android</p>
 			<h2>Scan your first plant today</h2>
 			<p>
-				No account required to try. Identify plants on either platform. The iPhone app also
-				offers visible-health checks and guided recovery; Android currently offers basic care and a local Garden.
+				No account required to try. Identify plants, check visible health and track recovery on either platform. Sign in to sync your account Garden.
 			</p>
 		</div>
 		<div class="download-actions">

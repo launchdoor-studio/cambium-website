@@ -4,47 +4,47 @@
 	const faqs = [
 		{
 			q: 'Do I need an account to use Cambium?',
-			a: 'No account is needed for free use on either platform. On iPhone, existing App Store purchases work without signing in, while new purchases require sign-in. Signing in also syncs an account Garden across supported Apple devices. The current Android app has a local Garden and does not offer account sync or purchases.'
+			a: "Free use needs no account on either platform. New purchases require sign-in; existing App Store purchases can still be restored without an account. Signing in syncs your account Garden across supported devices. Guest plants stay separate until you add them."
 		},
 		{
 			q: "What's included in the free plan?",
-			a: 'On iPhone: 3 identifications, 2 full diagnoses, and 3 recovery re-checks per month; 1 active recovery plan; up to 3 saved plants; toxicity warnings; and watering reminders. On Android: 3 identifications per month, basic care and toxicity information, and a local Garden. Health checks and Recovery Loops are currently iPhone features.'
+			a: "On iOS and Android: 3 identifications, 2 diagnoses and 3 recovery re-checks per UTC month; 1 active Recovery Loop; up to 3 saved plants; toxicity warnings; and watering reminders."
 		},
 		{
 			q: 'What does Cambium Plus unlock?',
-			a: "On iPhone, Cambium Plus includes unlimited identifications, health checks, saved plants, history, and Recovery Loops. Annual is $24.99/year in the U.S. with a 7-day trial for eligible new subscribers. Founder's Lifetime is $49.99 once in the U.S. and is available through December 31, 2026. Locally adjusted App Store pricing is available in India, Brazil, Indonesia, and Mexico; the App Store shows your final local price before purchase. Plus purchases are not yet available in the current Android app."
+			a: "Plus includes unlimited saved plants, history and Recovery Loops. Allowance plans include 30 identifications and 8 shared health analyses per UTC month; diagnoses and recovery re-checks share the health allowance. Earlier unlimited plans retain unlimited AI access. Annual is $24.99/year in the U.S. with a seven-day trial for eligible new subscribers. Founder’s Lifetime is $49.99 once in the U.S., available through December 31, 2026. Your app and store checkout show the product benefits, local price and trial eligibility before purchase."
 		},
 		{
 			q: 'How does plant identification actually work?',
-			a: "Each photo you submit is sent to CambiumRelay, our server, which uses OpenAI's image analysis to suggest a plant identification. On iPhone, you can separately request a visible-health check. Cambium does not identify plants locally on your device."
+			a: "Each photo is sent to CambiumRelay, our server, which uses OpenAI’s image analysis to suggest an identification or assess visible health. Cambium does not identify plants locally on your device."
 		},
 		{
 			q: 'Is my data used to train AI models?',
-			a: "No. Cambium does not use your photos to train any model, and we don't sell your personal information."
+			a: "Cambium does not use your photos to train a model or sell your personal information. Submitted photos are processed by OpenAI under its API data policies, as explained in our Privacy Policy."
 		},
 		{
 			q: 'Does Cambium use ads or trackers?',
-			a: 'No. Cambium has no advertising SDKs and no third-party analytics or crash-reporting SDKs.'
+			a: "Cambium has no advertising SDKs, third-party analytics SDKs or crash-reporting SDKs. Optional first-party aggregate product events can be disabled in Settings. Website analytics are described separately in our Privacy Policy."
 		},
 		{
 			q: 'How do I cancel my subscription?',
-			a: 'On iPhone, open Cambium → Settings → Manage subscription, or manage it directly in your App Store account. The current Android app does not offer subscriptions.'
+			a: "On iPhone, use Settings → Manage subscription or your App Store account. On Android, use Settings → Manage purchase or Google Play → Payments & subscriptions → Subscriptions. Cancel through the store account used to buy it. Deleting a Cambium account does not cancel billing."
 		},
 		{
 			q: 'How do I restore a purchase on a new device?',
-			a: 'On iPhone, open Cambium → Settings → Restore purchases. The current Android app does not offer purchases.'
+			a: "Use Settings → Restore purchases with the store account used to buy it. For access on another platform, sign in with the same Cambium account associated with the purchase. If access is missing, contact support before buying again."
 		},
 		{
 			q: 'How do I export my data?',
-			a: 'On iPhone, open Cambium → Settings → Export my data to share a JSON file containing your plants, photos, care profiles, scans, diagnoses, treatment steps, and recovery history. Export is not yet available in the current Android app.'
+			a: "Use Settings → Export my data on iPhone or Settings → Export Garden on Android. Review the generated file before sharing it."
 		},
 		{
 			q: 'How does Garden sync work?',
-			a: 'On iPhone, sign in on each supported Apple device to sync your account Garden. A guest Garden remains separate until you choose Add guest Garden to account. You can turn sync off in Settings. The current Android app saves its Garden locally and does not sync it.'
+			a: "Sign in to the same Cambium account on each device. Account Garden sync starts automatically. Guest plants stay separate until you choose Add guest Garden to account. You can turn sync off in Settings; removing a Garden from one device keeps its cloud copy, while Delete Garden everywhere removes the synchronized Garden."
 		},
 		{
 			q: 'How do I delete my data?',
-			a: 'On iPhone, open Cambium → Settings → Account → Delete Cambium account and confirm your identity. Garden controls also let you remove an account Garden from one device or delete its synced copy. On Android, delete local Garden data in Settings. Deletion does not cancel an App Store subscription.'
+			a: "Use Settings → Account → Delete Cambium account and confirm your identity. Garden controls let you remove an account Garden from one device or delete its synchronized copy. Guest Garden data can be deleted locally. Deletion does not cancel App Store or Google Play billing."
 		},
 		{
 			q: "The camera won't open, or the photo picker isn't working.",
@@ -52,7 +52,7 @@
 		},
 		{
 			q: "Watering reminders aren't showing up.",
-			a: "Watering reminders are currently available on iPhone. They are scheduled locally and depend on notification permission. Check Settings → Notifications → Cambium and your Focus settings."
+			a: "Reminders are scheduled locally on both platforms and require notification permission. Check Cambium’s notification permissions and your device’s Focus, Do Not Disturb and battery settings."
 		},
 		{
 			q: 'A scan or diagnosis failed, or took too long.',
@@ -60,7 +60,7 @@
 		},
 		{
 			q: "I hit a monthly limit but I'm subscribed to Cambium Plus.",
-			a: 'On iPhone, current Plus purchases include unlimited AI access. If your plan is not recognized, close and reopen Cambium, then try Settings → Restore purchases. If the limit still appears, contact support.'
+			a: "Allowance plans include 30 identifications and 8 shared health analyses each UTC month. Diagnoses and recovery re-checks share the health allowance. Earlier unlimited purchases remain unlimited. Check your plan in Settings and try Restore purchases if it is not recognized. Contact support if the allowance does not match the product you bought."
 		}
 	];
 
@@ -87,7 +87,7 @@
 		<p class="eyebrow">Help</p>
 		<h1>Support</h1>
 		<p class="lede">
-			Answers to common questions below. Can't find what you need? Email us directly. On iPhone,
+			Answers to common questions below. Can't find what you need? Email us directly.
 			Settings → Contact support prepares an email with your app version and platform.
 		</p>
 

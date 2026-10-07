@@ -1,6 +1,6 @@
 <script lang="ts">
 	import Seo from '$lib/components/Seo.svelte';
-	const updated = 'September 25, 2026';
+	const updated = 'September 28, 2026';
 </script>
 
 <Seo
@@ -19,11 +19,10 @@
 			<h2>Overview</h2>
 			<p>
 				Cambium is a plant-identification and care application provided by MaskedSyntax. A
-				Cambium account is optional for free use and existing App Store purchases on iPhone;
-				new iPhone purchases require sign-in.
-				Your guest Garden is stored locally. On iPhone, signing in turns on sync for your account Garden
-				across supported Apple devices; you can turn sync off in Settings. The current Android app
-				stores its Garden locally without account sync. Plant
+				Cambium account is optional for free use on iOS and Android; new purchases require sign-in.
+				Existing App Store purchases can still be restored without an account.
+				Your guest Garden is stored locally. When you sign in, sync turns on for your account Garden
+				across supported devices using the same Cambium account; you can turn sync off in Settings. Plant
 				photos are sent for analysis only when you choose to identify a plant or check its visible
 				health. This policy describes what Cambium does today.
 			</p>
@@ -33,7 +32,7 @@
 			<h2>Information we process</h2>
 			<ul>
 				<li>
-				<strong>Account information:</strong> if you choose to sign in on iPhone, Firebase Authentication
+				<strong>Account information:</strong> if you choose to sign in, Firebase Authentication
 					processes your email address, provider account identifier, Firebase user identifier, and
 					any name you choose to share through Apple or Google. Cambium uses the Firebase identifier
 				to connect purchase access to your account and, when you sign in, to keep
@@ -54,9 +53,9 @@
 				<li>
 					<strong>Garden data:</strong> plant names, care information, photos, diagnoses, notes,
 					treatment progress, and scan history are stored in private app storage on your device.
-				When you sign in on iPhone, account Garden records and normalized Garden photos are also
+				When you sign in, account Garden records and normalized Garden photos are also
 					stored in Google Cloud Firestore and Firebase Storage under your Firebase account so they
-				can synchronize across supported Apple devices. Your guest Garden stays local until you choose
+				can synchronize across supported iOS and Android devices. Your guest Garden stays local until you choose
 					to add it to the account, and Cambium never replaces either Garden silently. You can turn
 					sync off in Settings. An export leaves the app
 					only when you explicitly share the generated file.
@@ -64,7 +63,7 @@
 				<li>
 					<strong>Usage information:</strong> a randomly generated installation identifier and
 					monthly scan counts are sent to CambiumRelay to enforce free-plan limits and prevent abuse.
-					On iPhone, diagnosis and recovery re-check counts are also used to enforce their free limits.
+					Identification, diagnosis and recovery re-check counts enforce the applicable plan limits. Signed-in usage is associated with your Firebase account; free guest usage uses the installation identifier.
 					If you have an active Apple purchase, its App Store receipt can be sent so the relay can
 					confirm your access. It identifies the product and expiry, but contains no card or bank
 					details; the relay verifies it and discards it rather than storing it. Cambium can also
@@ -74,14 +73,14 @@
 					identifier, and can be disabled in Settings where that control is available.
 				</li>
 				<li>
-					<strong>Purchase information:</strong> Apple processes iPhone purchase payments directly.
+					<strong>Purchase information:</strong> Apple processes iOS purchase payments and Google Play processes Android purchase payments.
 					Cambium and RevenueCat receive the product, purchase status, trial status, store, and expiry
 					needed to unlock paid features. They never receive your card or bank
 					details. Existing purchases can still be verified directly from Apple without an account.
 				</li>
 				<li>
 					<strong>Support messages:</strong> if you contact support, we receive the information you
-					choose to include. The iPhone app pre-fills its version and platform in a support
+					choose to include. The app pre-fills its version and platform in a support
 					email draft; you can edit or remove those details before sending.
 				</li>
 			</ul>
@@ -116,7 +115,7 @@
 			<h2>How information is used</h2>
 			<p>
 				We use this information to identify plants, provide visible-health and care guidance,
-				operate iPhone purchases, synchronize the iPhone account Garden for signed-in users unless they disable it, enforce usage limits, respond to support requests, and
+				operate purchases, synchronize the account Garden for signed-in users unless they disable it, enforce usage limits, respond to support requests, and
 				protect the service.
 			</p>
 		</section>
@@ -126,8 +125,8 @@
 			<p>
 				Cambium relies on Cloudflare for CambiumRelay, usage counters, and aggregate website store-click counts; OpenAI for image-based
 				plant analysis; Apple for iOS distribution and payment processing; Google for Android
-				distribution; Google Firebase for optional iPhone accounts and account-based
-				Firestore/Storage Garden sync; and RevenueCat for iPhone purchase entitlement
+				distribution and payment processing; Google Firebase for optional accounts and account-based
+				Firestore/Storage Garden sync; and RevenueCat for purchase entitlement
 				management. Cambium sends OpenAI a hashed safety identifier rather than its installation
 				UUID and requests that API responses are not stored. These
 				providers process information only as needed to provide their services and under their own
@@ -148,7 +147,7 @@
 				the Firebase authentication account and Cambium's RevenueCat customer record and clears its
 				cached entitlement status, synchronized Garden records, and synchronized Garden photos.
 				Account deletion does not cancel or erase a purchase record held
-				by Apple. See our <a href="/delete-account">data deletion instructions</a>. Support messages
+				by Apple or Google Play. See our <a href="/delete-account">data deletion instructions</a>. Support messages
 				remain in our support mailbox as needed to respond and maintain ordinary business records.
 			</p>
 		</section>
@@ -157,16 +156,16 @@
 			<h2>Your choices</h2>
 			<ul>
 				<li>Use scanning and local Garden storage without an account.</li>
-				<li>On iPhone, sign in with Apple, Google, or a passwordless email link and link providers with your consent.</li>
-				<li>On iPhone, turn account Garden sync off or back on, and choose whether to add an existing guest Garden.</li>
+				<li>Sign in with Apple, Google, or a passwordless email link and link providers with your consent.</li>
+				<li>Turn account Garden sync off or back on, and choose whether to add an existing guest Garden.</li>
 				<li>Remove an account Garden from one device or delete its synchronized copy everywhere.</li>
 				<li>Delete your Cambium account from Settings.</li>
-				<li>On iPhone, export your local data as JSON from Settings → Export my data.</li>
-				<li>Delete local Garden data from Settings. On iPhone, you can also reset the usage identity.</li>
+				<li>Export your Garden from Settings (Export my data on iPhone or Export Garden on Android).</li>
+				<li>Delete local Garden data or reset the usage identity from Settings.</li>
 				<li>Disable notification permission in your device settings.</li>
 				<li
-				>Manage or cancel an iPhone subscription through Settings → Manage subscription or directly
-				in your App Store account.</li
+				>Manage or cancel a subscription through Settings → Manage subscription on iPhone or Manage purchase on Android, or directly
+				in the App Store or Google Play account used to buy it.</li
 				>
 			</ul>
 		</section>
