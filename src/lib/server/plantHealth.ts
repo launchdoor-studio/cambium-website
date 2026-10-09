@@ -61,6 +61,8 @@ const guides: Guide[] = Object.entries(files).map(([path, raw]) => {
 });
 
 const guideOrder = [
+	'curling-houseplant-leaves',
+	'mushrooms-in-houseplant-soil',
 	'how-often-to-water-houseplants',
 	'leggy-houseplants',
 	'overwatering-vs-underwatering',
