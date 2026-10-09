@@ -23,7 +23,7 @@
 
 <Seo
 	title="Plant Health Guides for Houseplants | Cambium"
-	description="Houseplant watering, repotting, pest, and leaf-problem guides. Check what your plant needs with practical steps and horticultural sources."
+	description="Houseplant watering, light, humidity, pest, and leaf-problem guides. Check what your plant needs with practical steps and horticultural sources."
 	path="/plant-health"
 	{jsonLd}
 />
@@ -37,6 +37,9 @@
 	</p>
 	<p class="principle">Written by the Cambium editorial team using university extension and horticultural guidance. These guides support observation; they do not replace a hands-on diagnosis.</p>
 	<nav class="topic-links" aria-label="Common plant care questions">
+		<a href="/plant-health/houseplant-leaf-drop">Falling leaves</a>
+		<a href="/plant-health/houseplant-sunburn">Sunburned leaves</a>
+		<a href="/plant-health/thrips-on-houseplants">Silvery leaf damage</a>
 		<a href="/plant-health/curling-houseplant-leaves">Curling leaves</a>
 		<a href="/plant-health/mushrooms-in-houseplant-soil">Mushrooms in the pot</a>
 		<a href="/plant-health/how-often-to-water-houseplants">When to water</a>
