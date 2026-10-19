@@ -98,7 +98,7 @@
 			<div class="download-box">
 				<p class="eyebrow">Take the next look</p>
 				<h2>Keep a record of your plant.</h2>
-				<p>Identify a plant on iPhone or Android. The iPhone app also offers visible-health checks and recovery tracking. A photo cannot confirm every cause, so use it alongside these checks.</p>
+				<p>Identify a plant on iPhone or Android and save it in your Garden. Compare the app's care guidance with the checks in this guide; a photo cannot confirm every cause.</p>
 				<a href={APP_STORE_URL}>Download for iPhone <span aria-hidden="true">↗</span></a>
 				<a href={PLAY_STORE_URL}>Get it for Android <span aria-hidden="true">↗</span></a>
 			</div>
