@@ -334,5 +334,53 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "changes": "Resized and converted to WebP; display crop varies with layout. These photo derivatives retain the source license."
+  },
+  "whiteflies-on-houseplants": {
+    "src": "/images/plant-health/whiteflies-on-houseplants-960.webp",
+    "srcset": "/images/plant-health/whiteflies-on-houseplants-480.webp 480w, /images/plant-health/whiteflies-on-houseplants-960.webp 960w",
+    "width": 960,
+    "height": 540,
+    "alt": "One adult whitefly on the underside of an eggplant leaf, surrounded by pale leaf hairs.",
+    "caption": "An adult whitefly on an outdoor eggplant leaf; inspect houseplant leaf undersides for similar insects.",
+    "position": "50% 50%",
+    "author": "Wee Hong",
+    "source": "https://commons.wikimedia.org/wiki/File:Bemisia_tabaci_under_leaf_of_eggplant.jpg",
+    "title": "Bemisia tabaci under leaf of eggplant.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Bemisia_tabaci_under_leaf_of_eggplant.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP; display crop varies with layout. These photo derivatives retain the source license."
+  },
+  "monstera-leaves-not-splitting": {
+    "src": "/images/plant-health/monstera-leaves-not-splitting-960.webp",
+    "srcset": "/images/plant-health/monstera-leaves-not-splitting-480.webp 480w, /images/plant-health/monstera-leaves-not-splitting-960.webp 960w",
+    "width": 960,
+    "height": 1280,
+    "alt": "A light green new Monstera leaf unfurling with one visible opening.",
+    "caption": "A new Monstera leaf with one opening. Later leaves may develop more, depending on maturity and growing conditions.",
+    "position": "50% 40%",
+    "author": "Secretlondon",
+    "source": "https://commons.wikimedia.org/wiki/File:New_monstera_leaf_with_one_hole.jpg",
+    "title": "New monstera leaf with one hole.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/5/5e/New_monstera_leaf_with_one_hole.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP; display crop varies with layout. These photo derivatives retain the source license."
+  },
+  "orchid-not-blooming": {
+    "src": "/images/plant-health/orchid-not-blooming-960.webp",
+    "srcset": "/images/plant-health/orchid-not-blooming-480.webp 480w, /images/plant-health/orchid-not-blooming-960.webp 960w",
+    "width": 960,
+    "height": 639,
+    "alt": "White and pink moth orchid flowers above bark mix in a small indoor pot.",
+    "caption": "A flowering moth orchid shown as a species example, not a diagnosis of why another orchid has stopped blooming.",
+    "position": "50% 45%",
+    "author": "El Lubo",
+    "source": "https://commons.wikimedia.org/wiki/File:Desk_Orchid.jpg",
+    "title": "Desk Orchid.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Desk_Orchid.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized and converted to WebP; display crop varies with layout. The source author released the photo under CC0."
   }
 }
