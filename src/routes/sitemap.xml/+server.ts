@@ -6,7 +6,7 @@ const SITE_URL = 'https://www.getcambiumapp.com';
 // Update these dates only when the corresponding page's visible content changes substantially.
 const staticRoutes = [
 	{ path: '/', lastmod: '2026-09-27' },
-	{ path: '/plant-health', lastmod: '2026-10-19' },
+	{ path: '/plant-health', lastmod: '2026-10-23' },
 	{ path: '/support', lastmod: '2026-09-25' },
 	{ path: '/privacy', lastmod: '2026-09-25' },
 	{ path: '/terms', lastmod: '2026-09-25' },

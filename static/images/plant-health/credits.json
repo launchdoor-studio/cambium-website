@@ -382,5 +382,53 @@
     "license": "CC0",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "changes": "Resized and converted to WebP; display crop varies with layout. The source author released the photo under CC0."
+  },
+  "springtails-in-houseplant-soil": {
+    "src": "/images/plant-health/springtails-in-houseplant-soil-960.webp",
+    "srcset": "/images/plant-health/springtails-in-houseplant-soil-480.webp 480w, /images/plant-health/springtails-in-houseplant-soil-960.webp 960w",
+    "width": 960,
+    "height": 944,
+    "alt": "Three tiny globular springtails photographed at high magnification on a wet surface.",
+    "caption": "Magnified springtails on a wet surface. In a houseplant pot they are much smaller and often appear after watering.",
+    "position": "50% 47%",
+    "author": "Thomas Bresson",
+    "source": "https://commons.wikimedia.org/wiki/File:2012-12-21_14-40-28-Collembola-sp.jpg",
+    "title": "2012-12-21 14-40-28-Collembola-sp.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/2/29/2012-12-21_14-40-28-Collembola-sp.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "changes": "Resized and converted to WebP; display crop varies with layout. These photo derivatives retain the source license."
+  },
+  "sticky-houseplant-leaves": {
+    "src": "/images/plant-health/sticky-houseplant-leaves-960.webp",
+    "srcset": "/images/plant-health/sticky-houseplant-leaves-480.webp 480w, /images/plant-health/sticky-houseplant-leaves-960.webp 960w",
+    "width": 960,
+    "height": 720,
+    "alt": "Schefflera houseplant leaves with a dark sooty coating.",
+    "caption": "Sooty mold on Schefflera foliage, a possible consequence of sticky insect honeydew.",
+    "position": "50% 50%",
+    "author": "Amnon Shavit",
+    "source": "https://commons.wikimedia.org/wiki/File:Sooty_mold_Schefflera_1.JPG",
+    "title": "Sooty mold Schefflera 1.JPG",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/2/25/Sooty_mold_Schefflera_1.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP; display crop varies with layout. These photo derivatives retain the source license."
+  },
+  "bumps-on-houseplant-leaves": {
+    "src": "/images/plant-health/bumps-on-houseplant-leaves-960.webp",
+    "srcset": "/images/plant-health/bumps-on-houseplant-leaves-480.webp 480w, /images/plant-health/bumps-on-houseplant-leaves-960.webp 960w",
+    "width": 960,
+    "height": 1280,
+    "alt": "Close view of raised reddish-brown edema marks on a fiddle-leaf fig leaf.",
+    "caption": "Edema marks on a fiddle-leaf fig leaf; similar-looking bumps can have other causes.",
+    "position": "50% 50%",
+    "author": "BezierBaby",
+    "source": "https://commons.wikimedia.org/wiki/File:Edema_on_a_Ficus_lyrata_leaf.jpg",
+    "title": "Edema on a Ficus lyrata leaf.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Edema_on_a_Ficus_lyrata_leaf.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP; display crop varies with layout. These photo derivatives retain the source license."
   }
 }

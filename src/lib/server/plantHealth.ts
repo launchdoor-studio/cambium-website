@@ -61,6 +61,9 @@ const guides: Guide[] = Object.entries(files).map(([path, raw]) => {
 });
 
 const guideOrder = [
+	'springtails-in-houseplant-soil',
+	'sticky-houseplant-leaves',
+	'bumps-on-houseplant-leaves',
 	'whiteflies-on-houseplants',
 	'monstera-leaves-not-splitting',
 	'orchid-not-blooming',

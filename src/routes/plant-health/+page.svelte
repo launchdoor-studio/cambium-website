@@ -23,7 +23,7 @@
 
 <Seo
 	title="Plant Health Guides for Houseplants | Cambium"
-	description="Houseplant watering, light, orchid, Monstera, pest, and leaf-problem guides. Check what your plant needs with practical steps and horticultural sources."
+	description="Houseplant watering, light, pests, sticky leaves, soil bugs, and leaf-problem guides. Check what your plant needs with practical steps and horticultural sources."
 	path="/plant-health"
 	{jsonLd}
 />
@@ -37,6 +37,9 @@
 	</p>
 	<p class="principle">Written by the Cambium editorial team using university extension and horticultural guidance. These guides support observation; they do not replace a hands-on diagnosis.</p>
 	<nav class="topic-links" aria-label="Common plant care questions">
+		<a href="/plant-health/springtails-in-houseplant-soil">Jumping soil bugs</a>
+		<a href="/plant-health/sticky-houseplant-leaves">Sticky leaves</a>
+		<a href="/plant-health/bumps-on-houseplant-leaves">Bumps on leaves</a>
 		<a href="/plant-health/whiteflies-on-houseplants">Tiny white flies</a>
 		<a href="/plant-health/monstera-leaves-not-splitting">Monstera without splits</a>
 		<a href="/plant-health/orchid-not-blooming">Orchid not blooming</a>
