@@ -430,5 +430,53 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "changes": "Resized and converted to WebP; display crop varies with layout. These photo derivatives retain the source license."
+  },
+  "how-to-clean-houseplant-leaves": {
+    "src": "/images/plant-health/humidity-for-houseplants-960.webp",
+    "srcset": "/images/plant-health/humidity-for-houseplants-480.webp 480w, /images/plant-health/humidity-for-houseplants-960.webp 960w",
+    "width": 960,
+    "height": 729,
+    "alt": "Indoor tropical plant collection arranged around two humidifiers.",
+    "caption": "An indoor plant collection with humidifiers; different houseplants need different humidity levels.",
+    "position": "50% 50%",
+    "author": "Huy Phan",
+    "source": "https://www.pexels.com/photo/potted-plants-inside-a-house-7907407/",
+    "title": "Potted Plants Inside a House",
+    "original": "https://images.pexels.com/photos/7907407/pexels-photo-7907407.jpeg",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "changes": "Resized and converted to WebP; display crop varies with layout. These photo derivatives retain the source license."
+  },
+  "how-to-fertilize-houseplants": {
+    "src": "/images/plant-health/when-to-repot-houseplants-960.webp",
+    "srcset": "/images/plant-health/when-to-repot-houseplants-480.webp 480w, /images/plant-health/when-to-repot-houseplants-960.webp 960w",
+    "width": 960,
+    "height": 1296,
+    "alt": "Dense spider plant roots holding the shape of their former pot.",
+    "caption": "A root-bound spider plant: examine root crowding alongside growth and watering needs.",
+    "position": "50% 55%",
+    "author": "Keith Williamson",
+    "source": "https://commons.wikimedia.org/wiki/File:Root-bound_Chlorophytum_comosum.jpg",
+    "title": "File:Root-bound Chlorophytum comosum.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/9/94/Root-bound_Chlorophytum_comosum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized and converted to WebP; display crop varies with layout. These photo derivatives retain the source license."
+  },
+  "white-crust-on-houseplant-soil": {
+    "src": "/images/plant-health/mushrooms-in-houseplant-soil-960.webp",
+    "srcset": "/images/plant-health/mushrooms-in-houseplant-soil-480.webp 480w, /images/plant-health/mushrooms-in-houseplant-soil-960.webp 960w",
+    "width": 960,
+    "height": 1441,
+    "alt": "Two yellow flower pot parasol mushrooms emerging from potting mix beside a houseplant.",
+    "caption": "Flower pot parasol mushrooms growing in houseplant potting mix. Never eat an unidentified mushroom.",
+    "position": "50% 50%",
+    "author": "Impudicuss",
+    "source": "https://commons.wikimedia.org/wiki/File:Leucocoprinus_birnbaumii_growing_on_potting_mix.jpg",
+    "title": "Leucocoprinus birnbaumii growing on potting mix.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/8/87/Leucocoprinus_birnbaumii_growing_on_potting_mix.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized and converted to WebP; display crop varies with layout. These photo derivatives retain the source license."
   }
 }
