@@ -60,40 +60,8 @@ const guides: Guide[] = Object.entries(files).map(([path, raw]) => {
 	return guide;
 });
 
-const guideOrder = [
-	'springtails-in-houseplant-soil',
-	'sticky-houseplant-leaves',
-	'bumps-on-houseplant-leaves',
-	'whiteflies-on-houseplants',
-	'monstera-leaves-not-splitting',
-	'orchid-not-blooming',
-	'houseplant-leaf-drop',
-	'houseplant-sunburn',
-	'thrips-on-houseplants',
-	'scale-insects-on-houseplants',
-	'aphids-on-houseplants',
-	'humidity-for-houseplants',
-	'curling-houseplant-leaves',
-	'mushrooms-in-houseplant-soil',
-	'how-often-to-water-houseplants',
-	'leggy-houseplants',
-	'overwatering-vs-underwatering',
-	'fungus-gnats',
-	'mealybugs-on-houseplants',
-	'powdery-mildew-houseplants',
-	'when-to-repot-houseplants',
-	'yellow-leaves',
-	'brown-leaf-tips',
-	'drooping-leaves',
-	'root-rot',
-	'leaf-spots',
-	'spider-mites'
-];
-const rank = (slug: string) => {
-	const index = guideOrder.indexOf(slug);
-	return index === -1 ? guideOrder.length : index;
-};
-guides.sort((a, b) => rank(a.slug) - rank(b.slug) || a.title.localeCompare(b.title));
+// ISO publication dates sort chronologically; use titles to break same-day ties.
+guides.sort((a, b) => b.published.localeCompare(a.published) || a.title.localeCompare(b.title));
 
 const guideBySlug = new Map(guides.map((guide) => [guide.slug, guide]));
 
