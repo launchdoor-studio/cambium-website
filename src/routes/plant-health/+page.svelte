@@ -37,6 +37,7 @@
 	</p>
 	<p class="principle">Written by the Cambium editorial team using university extension and horticultural guidance. These guides support observation; they do not replace a hands-on diagnosis.</p>
 	<nav class="topic-links" aria-label="Common plant care questions">
+		<a href="/plant-health/houseplant-not-growing">Plant stopped growing</a>
 		<a href="/plant-health/springtails-in-houseplant-soil">Jumping soil bugs</a>
 		<a href="/plant-health/sticky-houseplant-leaves">Sticky leaves</a>
 		<a href="/plant-health/bumps-on-houseplant-leaves">Bumps on leaves</a>
