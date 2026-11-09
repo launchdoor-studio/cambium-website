@@ -89,7 +89,7 @@
 				When downloaded through Apple, Apple's
 				<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Standard EULA</a>
 				also applies. Questions about these terms can be sent to
-				<a href="mailto:support@getcambiumapp.com">support@getcambiumapp.com</a>.
+				<a href="mailto:hello@maskedsyntax.com">hello@maskedsyntax.com</a>.
 			</p>
 		</section>
 
