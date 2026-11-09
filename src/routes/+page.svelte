@@ -18,7 +18,7 @@
 			name: 'Cambium',
 			url: 'https://www.getcambiumapp.com',
 			logo: 'https://www.getcambiumapp.com/cambium-logo.png',
-			email: 'aftaab@aftaab.dev'
+			email: 'hello@maskedsyntax.com'
 		},
 		{
 			'@context': 'https://schema.org',

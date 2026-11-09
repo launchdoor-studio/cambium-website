@@ -183,7 +183,7 @@
 			<p>
 				We may update this policy when the product or legal requirements change. The updated date
 				will be shown above. Questions or privacy requests can be sent to
-				<a href="mailto:support@getcambiumapp.com">support@getcambiumapp.com</a>, or see our
+				<a href="mailto:hello@maskedsyntax.com">hello@maskedsyntax.com</a>, or see our
 				<a href="/support">Support page</a>.
 			</p>
 		</section>

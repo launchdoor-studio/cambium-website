@@ -37,7 +37,7 @@ src/
 
 ## Notes
 
-- Support and privacy contact: `support@getcambiumapp.com`.
+- Support and privacy contact: `hello@maskedsyntax.com`.
 - Plant-health articles live in `src/lib/content/plant-health/*.md`. Add front matter for
   title, description, summary, publication and update dates, related guide slugs, and
   named source links. The hub, article routes, and sitemap read the files at build time.

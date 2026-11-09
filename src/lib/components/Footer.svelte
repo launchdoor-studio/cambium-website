@@ -29,7 +29,7 @@
 				<a href="/privacy">Privacy</a>
 				<a href="/terms">Terms</a>
 				<a href="/delete-account">Data deletion</a>
-				<a href="mailto:support@getcambiumapp.com">Contact</a>
+				<a href="mailto:hello@maskedsyntax.com">Contact</a>
 			</div>
 			<div>
 				<h2>Download</h2>
