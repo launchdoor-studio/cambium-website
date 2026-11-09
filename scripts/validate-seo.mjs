@@ -8,7 +8,7 @@ const host = 'https://www.getcambiumapp.com';
 const slugs = readdirSync(new URL('plant-health/', root))
   .filter((name) => name.endsWith('.html'))
   .map((name) => name.replace(/\.html$/, ''));
-const paths = ['/', '/support', '/privacy', '/terms', '/delete-account', '/plant-health',
+const paths = ['/', '/download', '/support', '/privacy', '/terms', '/delete-account', '/plant-health',
   ...slugs.map((slug) => `/plant-health/${slug}`)];
 const titles = new Set();
 
@@ -26,6 +26,11 @@ for (const path of paths) {
   assert.ok(socialImage?.startsWith(`${host}/images/`), `Missing photographic social image: ${path}`);
   assert.ok(existsSync(new URL(socialImage.slice(host.length + 1), root)), `Missing social image asset: ${path}`);
   assert.ok(html.includes(`<meta name="twitter:image" content="${socialImage}"`), `X image differs from Open Graph image: ${path}`);
+  if (path === '/download') {
+    assert.ok(html.includes('apps.apple.com/us/app/cambium-ai-plant-identifier/id6790491406'), 'Missing App Store link on download page');
+    assert.ok(html.includes('play.google.com/store/apps/details?id=com.maskedsyntax.cambium'), 'Missing Google Play link on download page');
+    assert.match(html, /<h2[^>]*id="choose-store"[^>]*>Download Cambium<\/h2>/, 'Missing store choices on download page');
+  }
   assert.match(html, /<meta property="og:image:alt" content="[^"]+"/, `Missing social image alt text: ${path}`);
   assert.match(html, /<meta name="twitter:image:alt" content="[^"]+"/, `Missing X image alt text: ${path}`);
   assert.match(html, /<meta name="twitter:card" content="summary_large_image"/, `Missing large X card: ${path}`);

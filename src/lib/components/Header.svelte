@@ -26,7 +26,7 @@
 		</nav>
 
 		<div class="actions desktop">
-			<Button href="/#download" variant="primary" arrowDirection="down">Get the app</Button>
+			<Button href="/download" variant="primary">Get the app</Button>
 		</div>
 
 		<button
@@ -49,7 +49,7 @@
 			<a href="/plant-health" onclick={close}>Plant health</a>
 			<a href="/#trust" onclick={close}>Trust</a>
 			<a href="/support" onclick={close}>Support</a>
-			<Button href="/#download" variant="primary" arrowDirection="down" onclick={close}>Get the app</Button>
+			<Button href="/download" variant="primary" onclick={close}>Get the app</Button>
 		</nav>
 	{/if}
 </header>

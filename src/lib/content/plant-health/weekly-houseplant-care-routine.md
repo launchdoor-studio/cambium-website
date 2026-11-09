@@ -22,7 +22,7 @@ Houseplant care gets easier when you stop treating every plant the same way. A c
 
 Start with its label or a reliable identification. The [Royal Horticultural Society](https://www.rhs.org.uk/plants/types/houseplants/growing-guide) recommends researching each plant's light, temperature, water, and humidity needs before choosing where it lives. Write down the likely species, its location, and any care instructions that came with it.
 
-If the label is missing, [Cambium](https://www.getcambiumapp.com/#download) can suggest a likely plant identification from a photo on iPhone or Android. You can review its care basics and save the plant in your Garden, so you have a starting point when you check it next week. The photo result is an estimate: confirm an uncertain identification before relying on species-specific advice, especially for toxicity or treatment decisions.
+If the label is missing, [Cambium](/download) can suggest a likely plant identification from a photo on iPhone or Android. You can review its care basics and save the plant in your Garden, so you have a starting point when you check it next week. The photo result is an estimate: confirm an uncertain identification before relying on species-specific advice, especially for toxicity or treatment decisions.
 
 ## Check light and the plant's new growth
 

@@ -33,6 +33,7 @@
 			</div>
 			<div>
 				<h2>Download</h2>
+				<a href="/download">Get Cambium</a>
 				<a href={APP_STORE_URL}>App Store</a>
 				<a href={PLAY_STORE_URL}>Google Play</a>
 			</div>
