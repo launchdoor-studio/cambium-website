@@ -1,4 +1,20 @@
 {
+  "weekly-houseplant-care-routine": {
+    "src": "/images/plant-health/weekly-houseplant-care-routine-960.webp",
+    "srcset": "/images/plant-health/weekly-houseplant-care-routine-480.webp 480w, /images/plant-health/weekly-houseplant-care-routine-960.webp 960w",
+    "width": 960,
+    "height": 640,
+    "alt": "A woman closely inspecting the leaves of a potted houseplant.",
+    "caption": "A close look at leaves can reveal new changes during a weekly houseplant check.",
+    "position": "50% 50%",
+    "author": "Kaboompics",
+    "source": "https://www.pexels.com/photo/woman-with-eyeglasses-looking-at-leaves-6640426/",
+    "title": "Woman with Eyeglasses Looking at Leaves",
+    "original": "https://images.pexels.com/photos/6640426/pexels-photo-6640426.jpeg",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "changes": "Resized and converted to WebP; display crop varies with layout. These photo derivatives retain the source license."
+  },
   "houseplant-not-growing": {
     "src": "/images/plant-health/houseplant-not-growing-960.webp",
     "srcset": "/images/plant-health/houseplant-not-growing-480.webp 480w, /images/plant-health/houseplant-not-growing-960.webp 960w",
