@@ -37,6 +37,7 @@
 	</p>
 	<p class="principle">Written by the Cambium editorial team using university extension and horticultural guidance. These guides support observation; they do not replace a hands-on diagnosis.</p>
 	<nav class="topic-links" aria-label="Common plant care questions">
+		<a href="/plant-health/how-to-propagate-pothos-in-water">Propagate pothos in water</a>
 		<a href="/plant-health/weekly-houseplant-care-routine">Weekly plant care routine</a>
 		<a href="/plant-health/houseplant-not-growing">Plant stopped growing</a>
 		<a href="/plant-health/springtails-in-houseplant-soil">Jumping soil bugs</a>

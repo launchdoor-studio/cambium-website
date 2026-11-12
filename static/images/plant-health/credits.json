@@ -1,4 +1,20 @@
 {
+  "how-to-propagate-pothos-in-water": {
+    "src": "/images/plant-health/how-to-propagate-pothos-in-water-960.webp",
+    "srcset": "/images/plant-health/how-to-propagate-pothos-in-water-480.webp 480w, /images/plant-health/how-to-propagate-pothos-in-water-960.webp 960w",
+    "width": 960,
+    "height": 1440,
+    "alt": "Variegated pothos stem cuttings in a small glass jar of water.",
+    "caption": "Pothos cuttings in water; a stem node must be present for a new vine to grow.",
+    "position": "50% 72%",
+    "author": "Alex Lvrs",
+    "source": "https://unsplash.com/photos/clear-glass-jar-CsP9SwLpe_Y",
+    "title": "Clear glass jar",
+    "original": "https://images.unsplash.com/photo-1571235640631-170092bbd6da",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "changes": "Resized and converted to WebP; display crop varies with layout."
+  },
   "weekly-houseplant-care-routine": {
     "src": "/images/plant-health/weekly-houseplant-care-routine-960.webp",
     "srcset": "/images/plant-health/weekly-houseplant-care-routine-480.webp 480w, /images/plant-health/weekly-houseplant-care-routine-960.webp 960w",

@@ -7,7 +7,7 @@ const SITE_URL = 'https://www.getcambiumapp.com';
 const staticRoutes = [
 	{ path: '/', lastmod: '2026-09-27' },
 	{ path: '/download', lastmod: '2026-11-09' },
-	{ path: '/plant-health', lastmod: '2026-11-09' },
+	{ path: '/plant-health', lastmod: '2026-11-12' },
 	{ path: '/support', lastmod: '2026-09-25' },
 	{ path: '/privacy', lastmod: '2026-09-25' },
 	{ path: '/terms', lastmod: '2026-09-25' },
