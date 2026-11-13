@@ -8,7 +8,7 @@
 	const jsonLd = $derived({
 		'@context': 'https://schema.org',
 		'@type': 'CollectionPage',
-		name: 'Plant Health Guides for Houseplants',
+		name: 'Houseplant Care Guides and Stories',
 		url: `${siteUrl}/plant-health`,
 		inLanguage: 'en',
 		mainEntity: {
@@ -22,21 +22,24 @@
 </script>
 
 <Seo
-	title="Plant Health Guides for Houseplants | Cambium"
-	description="Houseplant watering, light, pests, sticky leaves, soil bugs, and leaf-problem guides. Check what your plant needs with practical steps and horticultural sources."
+	title="Houseplant Care Guides and Stories | Cambium"
+	description="Explore houseplant care, indoor gardening, propagation, and surprising plant facts alongside practical guides to watering, light, and pests."
 	path="/plant-health"
 	{jsonLd}
 />
 
 <section class="intro container">
 	<p class="eyebrow">Plant health library</p>
-	<h1>Better questions for a <em>healthier plant.</em></h1>
+	<h1>Grow plants. <em>Enjoy the journey.</em></h1>
 	<p class="lede">
-		A leaf can tell you something is wrong. It rarely tells you exactly why. These guides help you
-		check the pot, roots, light, and recent care before choosing a next step.
+		Houseplants are more than problems to solve. Explore their odd little stories, the pleasure of
+		growing them indoors, and clear care guides for the moments when a plant needs help.
 	</p>
-	<p class="principle">Written by the Cambium editorial team using university extension and horticultural guidance. These guides support observation; they do not replace a hands-on diagnosis.</p>
-	<nav class="topic-links" aria-label="Common plant care questions">
+	<p class="principle">Written by the Cambium editorial team with horticultural and university extension sources. We keep plant facts, practical advice, and the limits of photo-based identification clear.</p>
+	<nav class="topic-links" aria-label="Houseplant topics">
+		<a href="/plant-health/why-grow-houseplants">Why grow houseplants?</a>
+		<a href="/plant-health/indoor-vs-outdoor-gardening">Indoors vs outdoors</a>
+		<a href="/plant-health/fun-facts-about-houseplants">Fun plant facts</a>
 		<a href="/plant-health/how-to-propagate-pothos-in-water">Propagate pothos in water</a>
 		<a href="/plant-health/weekly-houseplant-care-routine">Weekly plant care routine</a>
 		<a href="/plant-health/houseplant-not-growing">Plant stopped growing</a>
@@ -58,10 +61,20 @@
 	</nav>
 </section>
 
+<section class="container discover" aria-labelledby="discover-title">
+	<p class="eyebrow">A little more to explore</p>
+	<h2 id="discover-title">Life with houseplants</h2>
+	<div class="discover-grid">
+		<a href="/plant-health/why-grow-houseplants"><strong>Why grow them?</strong><span>Make room for a small indoor garden.</span></a>
+		<a href="/plant-health/indoor-vs-outdoor-gardening"><strong>What changes indoors?</strong><span>Compare windows, pots, weather, and pests.</span></a>
+		<a href="/plant-health/fun-facts-about-houseplants"><strong>What makes them surprising?</strong><span>Meet four curious plant features.</span></a>
+	</div>
+</section>
+
 <section class="container guide-section" aria-labelledby="all-guides">
 	<div class="section-heading">
-		<p class="eyebrow">Start with what you see</p>
-		<h2 id="all-guides">Explore the guides</h2>
+		<p class="eyebrow">Care, curiosity, and discovery</p>
+		<h2 id="all-guides">Explore all the stories and guides</h2>
 	</div>
 	<div class="guide-grid">
 		{#each data.guides as guide}
@@ -85,8 +98,8 @@
 
 <section class="container editorial" aria-labelledby="editorial-title">
 	<p class="eyebrow">Our editorial approach</p>
-	<h2 id="editorial-title">Useful checks, with sources you can follow.</h2>
-	<p>The Cambium editorial team writes for people caring for houseplants at home. Each guide links to published university extension or horticultural guidance, separates observations from possible causes, and explains what a photo cannot establish. The articles are not individually reviewed by a horticultural expert.</p>
+	<h2 id="editorial-title">Curious stories and care advice, with sources you can follow.</h2>
+	<p>The Cambium editorial team writes for people enjoying and caring for houseplants at home. Each story or guide links to published university extension or horticultural guidance. Our problem guides separate observations from possible causes and explain what a photo cannot establish. The articles are not individually reviewed by a horticultural expert.</p>
 	<p>Publication and update dates are shown on every guide. We revise advice when the evidence or practical guidance changes; we do not refresh dates just to make a page look new. If you spot an error, <a href="/support">contact Cambium support</a> with the guide URL and the source we should check.</p>
 </section>
 
@@ -100,6 +113,13 @@
 	.topic-links { display: flex; flex-wrap: wrap; gap: .65rem; margin-top: 1.7rem; }
 	.topic-links a { padding: .65rem .9rem; border: 1px solid var(--border-soft); border-radius: var(--radius-md); background: var(--bg-elevated); font-size: .9rem; font-weight: 650; text-decoration: none; }
 	.topic-links a:hover { background: var(--accent-soft); }
+	.discover { padding-block: 0 2rem; }
+	.discover h2 { font: 600 clamp(2rem, 4vw, 2.8rem)/1.1 var(--font-serif); margin-bottom: 1.1rem; }
+	.discover-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+	.discover-grid a { display: flex; flex-direction: column; gap: .5rem; padding: 1.35rem; border: 1px solid var(--border-soft); border-radius: var(--radius-lg); background: var(--accent-soft); text-decoration: none; }
+	.discover-grid a:hover { border-color: var(--accent-primary); }
+	.discover-grid strong { color: var(--text-primary); font: 600 1.38rem/1.16 var(--font-serif); }
+	.discover-grid span { color: var(--text-secondary); font-size: .91rem; line-height: 1.5; }
 	.guide-section { padding-block: 2rem 3rem; }
 	.section-heading { margin-bottom: 1.5rem; }
 	.section-heading h2 { font: 600 clamp(2.2rem, 4vw, 3.2rem)/1.1 var(--font-serif); }
@@ -120,5 +140,5 @@
 	.editorial h2 { font: 600 2rem/1.2 var(--font-serif); margin-bottom: 1rem; }
 	.editorial > p:not(.eyebrow) { color: var(--text-secondary); line-height: 1.65; margin-bottom: 1rem; }
 	@media (max-width: 900px) { .guide-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-	@media (max-width: 620px) { .guide-grid { grid-template-columns: 1fr; } .intro { padding-bottom: 1rem; } .note { padding: 1.5rem; } }
+	@media (max-width: 620px) { .guide-grid, .discover-grid { grid-template-columns: 1fr; } .intro { padding-bottom: 1rem; } .note { padding: 1.5rem; } }
 </style>
