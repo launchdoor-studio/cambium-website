@@ -1,4 +1,20 @@
 {
+  "how-to-arrange-a-houseplant-shelf": {
+    "src": "/images/plant-health/how-to-arrange-a-houseplant-shelf-960.webp",
+    "srcset": "/images/plant-health/how-to-arrange-a-houseplant-shelf-480.webp 480w, /images/plant-health/how-to-arrange-a-houseplant-shelf-960.webp 960w",
+    "width": 960,
+    "height": 640,
+    "alt": "Assorted houseplants in terracotta pots arranged on a white shelf in front of a window.",
+    "caption": "A shelf of houseplants beside a window, where light and access matter as much as the arrangement.",
+    "position": "50% 50%",
+    "author": "Tara Winstead",
+    "source": "https://www.pexels.com/photo/a-collection-of-indoor-plants-on-a-white-shelf-7663969/",
+    "title": "A Collection of Indoor Plants on a White Shelf",
+    "original": "https://images.pexels.com/photos/7663969/pexels-photo-7663969.jpeg",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "changes": "Resized and converted to WebP; display crop varies with layout."
+  },
   "why-grow-houseplants": {
     "src": "/images/plant-health/why-grow-houseplants-960.webp",
     "srcset": "/images/plant-health/why-grow-houseplants-480.webp 480w, /images/plant-health/why-grow-houseplants-960.webp 960w",

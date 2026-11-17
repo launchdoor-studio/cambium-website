@@ -37,6 +37,7 @@
 	</p>
 	<p class="principle">Written by the Cambium editorial team with horticultural and university extension sources. We keep plant facts, practical advice, and the limits of photo-based identification clear.</p>
 	<nav class="topic-links" aria-label="Houseplant topics">
+		<a href="/plant-health/how-to-arrange-a-houseplant-shelf">Arrange a plant shelf</a>
 		<a href="/plant-health/why-grow-houseplants">Why grow houseplants?</a>
 		<a href="/plant-health/indoor-vs-outdoor-gardening">Indoors vs outdoors</a>
 		<a href="/plant-health/fun-facts-about-houseplants">Fun plant facts</a>
