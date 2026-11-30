@@ -37,6 +37,11 @@
 	</p>
 	<p class="principle">Written by the Cambium editorial team with horticultural and university extension sources. We keep plant facts, practical advice, and the limits of photo-based identification clear.</p>
 	<nav class="topic-links" aria-label="Houseplant topics">
+		<a href="/plant-health/best-houseplants-to-give-as-gifts">5 houseplants to give</a>
+		<a href="/plant-health/new-houseplant-first-two-weeks">A new plant's first two weeks</a>
+		<a href="/plant-health/how-to-make-a-houseplant-terrarium">Build a terrarium</a>
+		<a href="/plant-health/why-prayer-plant-leaves-move-at-night">Why prayer plants move</a>
+		<a href="/plant-health/grow-lights-for-houseplants">Grow lights for houseplants</a>
 		<a href="/plant-health/how-to-arrange-a-houseplant-shelf">Arrange a plant shelf</a>
 		<a href="/plant-health/why-grow-houseplants">Why grow houseplants?</a>
 		<a href="/plant-health/indoor-vs-outdoor-gardening">Indoors vs outdoors</a>
