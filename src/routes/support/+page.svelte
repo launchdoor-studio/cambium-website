@@ -91,8 +91,8 @@
 			Settings → Contact support prepares an email with your app version and platform.
 		</p>
 
-		<a class="contact" href="mailto:hello@maskedsyntax.com?subject=Cambium%20Support">
-			Email hello@maskedsyntax.com
+		<a class="contact" href="mailto:hello@launchdoor.studio?subject=Cambium%20Support">
+			Email hello@launchdoor.studio
 		</a>
 
 		<section class="faqs">

@@ -18,7 +18,12 @@
 			name: 'Cambium',
 			url: 'https://www.getcambiumapp.com',
 			logo: 'https://www.getcambiumapp.com/cambium-logo.png',
-			email: 'hello@maskedsyntax.com'
+			email: 'hello@launchdoor.studio',
+			parentOrganization: {
+				'@type': 'Organization',
+				name: 'Launchdoor Studio',
+				url: 'https://launchdoor.studio'
+			}
 		},
 		{
 			'@context': 'https://schema.org',
@@ -28,6 +33,7 @@
 			applicationCategory: 'LifestyleApplication',
 			url: 'https://www.getcambiumapp.com',
 			installUrl: APP_STORE_URL,
+			author: { '@type': 'Organization', name: 'Launchdoor Studio', url: 'https://launchdoor.studio' },
 			description:
 				'Identify plants, understand visible health concerns, get a clear care plan, and save detailed results in your Garden.',
 			offers: [

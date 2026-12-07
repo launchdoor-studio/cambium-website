@@ -1,6 +1,6 @@
 <script lang="ts">
 	import Seo from '$lib/components/Seo.svelte';
-	const updated = 'September 28, 2026';
+	const updated = 'December 7, 2026';
 </script>
 
 <Seo
@@ -18,7 +18,7 @@
 		<section>
 			<h2>Overview</h2>
 			<p>
-				Cambium is a plant-identification and care application provided by MaskedSyntax. A
+				Cambium is a plant-identification and care application provided by Launchdoor Studio. A
 				Cambium account is optional for free use on iOS and Android; new purchases require sign-in.
 				Existing App Store purchases can still be restored without an account.
 				Your guest Garden is stored locally. When you sign in, sync turns on for your account Garden
@@ -183,7 +183,7 @@
 			<p>
 				We may update this policy when the product or legal requirements change. The updated date
 				will be shown above. Questions or privacy requests can be sent to
-				<a href="mailto:hello@maskedsyntax.com">hello@maskedsyntax.com</a>, or see our
+				<a href="mailto:hello@launchdoor.studio">hello@launchdoor.studio</a>, or see our
 				<a href="/support">Support page</a>.
 			</p>
 		</section>

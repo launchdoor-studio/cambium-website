@@ -26,7 +26,7 @@
 				records and photos, and cached entitlement status. If the in-app control is unavailable,
 				contact support below.
 			</p>
-			<a class="request" href="mailto:hello@maskedsyntax.com?subject=Cambium%20account%20deletion%20help">
+			<a class="request" href="mailto:hello@launchdoor.studio?subject=Cambium%20account%20deletion%20help">
 				Get account deletion help
 			</a>
 		</section>
@@ -41,7 +41,7 @@
 				where that control is available.
 				Deletion cannot be undone.
 			</p>
-			<a class="request" href="mailto:hello@maskedsyntax.com?subject=Cambium%20data%20deletion%20help">
+			<a class="request" href="mailto:hello@launchdoor.studio?subject=Cambium%20data%20deletion%20help">
 				Get deletion help
 			</a>
 		</section>

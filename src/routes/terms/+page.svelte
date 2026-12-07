@@ -1,6 +1,6 @@
 <script lang="ts">
 	import Seo from '$lib/components/Seo.svelte';
-	const updated = 'September 24, 2026';
+	const updated = 'December 7, 2026';
 </script>
 
 <Seo
@@ -18,7 +18,7 @@
 		<section>
 			<h2>Using Cambium</h2>
 			<p>
-				Cambium is provided by MaskedSyntax to help identify plants and organize plant-care
+				Cambium is provided by Launchdoor Studio to help identify plants and organize plant-care
 				information. By using Cambium, you agree to these terms and the
 				<a href="/privacy">Privacy Policy</a>. You must use the service lawfully and must not
 				attempt to disrupt, reverse engineer, overload, or misuse it.
@@ -77,7 +77,7 @@
 			<h2>Disclaimer and liability</h2>
 			<p>
 				To the extent permitted by law, Cambium is provided “as is” and without warranties of
-				accuracy, fitness, or uninterrupted operation. MaskedSyntax is not liable for indirect or
+				accuracy, fitness, or uninterrupted operation. Launchdoor Studio is not liable for indirect or
 				consequential loss resulting from reliance on an image-based result. Nothing in these
 				terms excludes rights or remedies that cannot legally be excluded.
 			</p>
@@ -89,7 +89,7 @@
 				When downloaded through Apple, Apple's
 				<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Standard EULA</a>
 				also applies. Questions about these terms can be sent to
-				<a href="mailto:hello@maskedsyntax.com">hello@maskedsyntax.com</a>.
+				<a href="mailto:hello@launchdoor.studio">hello@launchdoor.studio</a>.
 			</p>
 		</section>
 

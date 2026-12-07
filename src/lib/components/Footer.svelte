@@ -29,7 +29,7 @@
 				<a href="/privacy">Privacy</a>
 				<a href="/terms">Terms</a>
 				<a href="/delete-account">Data deletion</a>
-				<a href="mailto:hello@maskedsyntax.com">Contact</a>
+				<a href="mailto:hello@launchdoor.studio">Contact</a>
 			</div>
 			<div>
 				<h2>Download</h2>
@@ -41,7 +41,10 @@
 	</div>
 
 	<div class="container bottom">
-		<p>© {new Date().getFullYear()} Cambium. Built with care for plant people.</p>
+		<p>
+			© {new Date().getFullYear()} Cambium. Built with care for plant people by
+			<a class="studio" href="https://launchdoor.studio" rel="noopener">Launchdoor Studio</a>.
+		</p>
 		<p class="domain">getcambiumapp.com</p>
 	</div>
 </footer>
@@ -131,6 +134,16 @@
 		border-top: 1px solid var(--border-hairline);
 		color: var(--text-secondary);
 		font-size: 0.8125rem;
+	}
+
+	.studio {
+		color: var(--text-primary);
+		font-weight: 600;
+		text-decoration: none;
+	}
+
+	.studio:hover {
+		color: var(--accent-primary);
 	}
 
 	.domain {
