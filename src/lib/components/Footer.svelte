@@ -43,7 +43,7 @@
 	<div class="container bottom">
 		<p>
 			© {new Date().getFullYear()} Cambium. Built with care for plant people by
-			<a class="studio" href="https://launchdoor.studio" rel="noopener">Launchdoor Studio</a>.
+			<a class="studio" href="https://launchdoor.studio" rel="noopener" target='_blank'>Launchdoor Studio</a>.
 		</p>
 		<p class="domain">getcambiumapp.com</p>
 	</div>
