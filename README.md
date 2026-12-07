@@ -3,13 +3,12 @@
 Marketing site for [www.getcambiumapp.com](https://www.getcambiumapp.com) - SvelteKit + static adapter.
 
 Design tokens and UI language match the native app (`Cambium/DesignSystem/` and
-`cambium-spec.md`): warm off-white / near-black backgrounds, deep moss accent,
+`cambium-spec.md` in the private app repo): warm off-white / near-black backgrounds, deep moss accent,
 terracotta/amber/moss health bands, and a calm premium plant-shop tone.
 
 ## Develop
 
 ```sh
-cd website
 npm install
 npm run dev
 ```

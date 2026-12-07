@@ -1,0 +1,21 @@
+name: Quality gates
+
+on:
+  pull_request:
+  push:
+    branches: [main, master]
+
+jobs:
+  website:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run check
+      - run: npm run build
+      - run: npm run test:seo
+      - run: npm run test:copy
