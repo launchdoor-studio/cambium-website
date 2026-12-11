@@ -24,7 +24,7 @@
 		},
 		{
 			q: 'Does Cambium use ads or trackers?',
-			a: "Cambium has no advertising SDKs, third-party analytics SDKs or crash-reporting SDKs. Optional first-party aggregate product events can be disabled in Settings. Website analytics are described separately in our Privacy Policy."
+			a: "Cambium has no advertising SDKs, third-party analytics SDKs or crash-reporting SDKs. Optional first-party usage measurement requires your permission on updated app versions. Turn usage sharing off in Settings to stop collection and request deletion of linked usage history. Website analytics are described separately in our Privacy Policy."
 		},
 		{
 			q: 'How do I cancel my subscription?',

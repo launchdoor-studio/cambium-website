@@ -17,7 +17,7 @@
 
 <Seo
 	title="Download Cambium for iPhone & Android | Plant Care App"
-	description="Get Cambium on the App Store or Google Play. Identify houseplants, see practical care guidance, and save plants in your Garden. Free to try."
+	description="Get Cambium on the App Store or Google Play. Identify plants, check visible health, follow care plans and track recovery in your Garden. Free to try."
 	path="/download"
 	{jsonLd}
 />
@@ -26,7 +26,7 @@
 	<div class="hero-copy">
 		<p class="eyebrow">Cambium for your phone</p>
 		<h1>Know what it is.<br /><em>Know what it needs.</em></h1>
-		<p class="lede">Take a photo to identify a likely plant, learn its care basics, and keep it in your Garden. Choose your phone’s store below to get started.</p>
+		<p class="lede">Take a photo to identify a likely plant, check its visible health, follow a care plan, and keep it in your Garden. Choose your phone’s store below to get started.</p>
 		<div class="hero-actions">
 			<Button href={APP_STORE_URL} variant="primary" storeIcon="apple">App Store</Button>
 			<Button href={PLAY_STORE_URL} variant="secondary" storeIcon="google-play">Google Play</Button>
@@ -55,14 +55,14 @@
 				<img src={appleIcon} alt="" width="32" height="32" />
 				<p class="platform">For iPhone</p>
 				<h3>App Store</h3>
-				<p>Identify plants, explore care guidance, and save the plants you’re looking after.</p>
+				<p>Identify plants, check visible health, follow care plans and track recovery in your Garden.</p>
 				<Button href={APP_STORE_URL} variant="primary" storeIcon="apple">Download on the App Store</Button>
 			</article>
 			<article class="store-card android">
 				<img src={googlePlayIcon} alt="" width="32" height="32" />
 				<p class="platform">For Android</p>
 				<h3>Google Play</h3>
-				<p>Identify plants, check their care basics, and keep a Garden on your phone.</p>
+				<p>Identify plants, check visible health, follow care plans, track recovery and get watering reminders.</p>
 				<Button href={PLAY_STORE_URL} variant="secondary" storeIcon="google-play">Get it on Google Play</Button>
 			</article>
 		</div>

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import Seo from '$lib/components/Seo.svelte';
-	const updated = 'December 7, 2026';
+	const updated = 'December 11, 2026';
 </script>
 
 <Seo
@@ -48,7 +48,9 @@
 					<a href="https://openai.com/enterprise-privacy/" target="_blank" rel="noopener"
 						>OpenAI's own API data usage policies</a
 					>, which are separate from this policy; under OpenAI's standard API terms, data sent
-					through their API is not used to train their models.
+					through their API is not used to train their models. To help OpenAI detect abuse, each
+					request also carries a one-way hash of the app's random installation identifier; OpenAI
+					does not receive the identifier itself.
 				</li>
 				<li>
 					<strong>Garden data:</strong> plant names, care information, photos, diagnoses, notes,
@@ -66,11 +68,18 @@
 					Identification, diagnosis and recovery re-check counts enforce the applicable plan limits. Signed-in usage is associated with your Firebase account; free guest usage uses the installation identifier.
 					If you have an active Apple purchase, its App Store receipt can be sent so the relay can
 					confirm your access. It identifies the product and expiry, but contains no card or bank
-					details; the relay verifies it and discards it rather than storing it. Cambium can also
-					send optional aggregate product events such as onboarding completion, scan success, or
-					a broad error category. These events do not include photos, plant names, results,
-					diagnoses, notes, account identifiers, advertising identifiers, or the installation
-					identifier, and can be disabled in Settings where that control is available.
+					details; the relay verifies it and discards it rather than storing it.
+				</li>
+				<li>
+					<strong>Optional product usage measurement:</strong> on app versions that support usage sharing,
+					Cambium asks before collecting selected actions and their outcomes, your plan and any
+					purchased product type, app version, platform, language, store country, session, a coarse
+					time-since-install range, and a random installation identifier through CambiumRelay. With your
+					permission, these records help us understand first use, return visits, and upgrades after
+					a free allowance. They do not include plant photos, plant names, diagnosis text, notes,
+					email, or account identity, and are not used for advertising or cross-app tracking.
+					Scanning works whether or not you share usage. Earlier versions may send optional
+					aggregate events without this installation linkage; those legacy events expire within 30 days.
 				</li>
 				<li>
 					<strong>Purchase information:</strong> Apple processes iOS purchase payments and Google Play processes Android purchase payments.
@@ -102,9 +111,9 @@
 			<p>
 				Cambium does not sell personal information. The mobile apps do not include advertising SDKs,
 				third-party analytics SDKs, or crash-reporting SDKs. Firebase Authentication and RevenueCat
-				are used for account and purchase functionality, not advertising or cross-app tracking. Optional first-party
-				aggregate product events do not create a behavioral profile and are retained for no more
-				than 30 days. We do not use your photos to train
+				are used for account and purchase functionality, not advertising or cross-app tracking.
+				Optional usage measurement stays within Cambium's first-party service and is not joined
+				to your Firebase or RevenueCat account identity. We do not use your photos to train
 				a Cambium model. Watering and care reminders are
 				scheduled entirely on your device; no notification content or push token is sent to a
 				server.
@@ -116,7 +125,8 @@
 			<p>
 				We use this information to identify plants, provide visible-health and care guidance,
 				operate purchases, synchronize the account Garden for signed-in users unless they disable it, enforce usage limits, respond to support requests, and
-				protect the service.
+				protect the service. When you choose to share product usage, we also use it to understand
+				getting started, returning to the app, and plan-limit or upgrade experiences.
 			</p>
 		</section>
 
@@ -143,6 +153,15 @@
 				with a random installation identifier only as long as needed to enforce the free tier.
 			</p>
 			<p>
+				Optional linked usage records are retained for 60 days. Turning usage sharing off in Settings
+				stops collection immediately and requests deletion of those linked records. If the request
+				cannot be delivered while offline, Cambium retries when the app next has connectivity.
+				Identifier-free daily summaries are retained for 400 days. Separately, the AI service keeps
+				identifier-free model-call, token-total, and technical-outcome accounting for up to 400 days
+				to measure operating costs and reconcile provider billing. This accounting is not joined
+				to optional product usage identities.
+			</p>
+			<p>
 				You can delete a Cambium account in Settings after confirming your identity. This removes
 				the Firebase authentication account and Cambium's RevenueCat customer record and clears its
 				cached entitlement status, synchronized Garden records, and synchronized Garden photos.
@@ -162,6 +181,7 @@
 				<li>Delete your Cambium account from Settings.</li>
 				<li>Export your Garden from Settings (Export my data on iPhone or Export Garden on Android).</li>
 				<li>Delete local Garden data or reset the usage identity from Settings.</li>
+				<li>Choose whether to share product usage in Settings; turning it off requests deletion of linked usage history.</li>
 				<li>Disable notification permission in your device settings.</li>
 				<li
 				>Manage or cancel a subscription through Settings → Manage subscription on iPhone or Manage purchase on Android, or directly

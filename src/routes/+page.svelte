@@ -3,6 +3,7 @@
 	import HealthRing from '$lib/components/HealthRing.svelte';
 	import PhoneFrame from '$lib/components/PhoneFrame.svelte';
 	import ScanResultPreview from '$lib/components/ScanResultPreview.svelte';
+	import ScreenshotGallery from '$lib/components/ScreenshotGallery.svelte';
 	import Seo from '$lib/components/Seo.svelte';
 	import { APP_STORE_URL, PLAY_STORE_URL } from '$lib/appStore';
 	import appleIcon from '$lib/assets/apple.svg';
@@ -50,7 +51,7 @@
 			applicationCategory: 'LifestyleApplication',
 			url: 'https://www.getcambiumapp.com',
 			installUrl: PLAY_STORE_URL,
-			description: 'Identify plants, see basic care and toxicity information, and save them to a local Garden.',
+			description: 'Identify plants, check visible health, follow treatment plans, track recovery, get watering reminders and sync your Garden.',
 			offers: [{ '@type': 'Offer', name: 'Free', price: '0', priceCurrency: 'USD' }]
 		}
 	];
@@ -201,6 +202,21 @@
 				{/each}
 			</ol>
 		</div>
+	</div>
+</section>
+
+<!-- Screenshots -->
+<section id="screenshots" class="section screenshots">
+	<div class="container">
+		<header class="section-head">
+			<p class="eyebrow">Inside the app</p>
+			<h2>See Cambium on your phone</h2>
+			<p class="section-lede">
+				The same screens you'll find on the App Store and Google Play: identification, visible-health checks,
+				treatment plans, Recovery Loops and your Garden.
+			</p>
+		</header>
+		<ScreenshotGallery />
 	</div>
 </section>
 
