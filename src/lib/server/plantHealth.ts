@@ -7,6 +7,7 @@ export type Guide = {
 	title: string;
 	description: string;
 	summary: string;
+	appTip: string;
 	published: string;
 	updated: string;
 	readingTime: string;
@@ -43,6 +44,7 @@ const guides: Guide[] = Object.entries(files).map(([path, raw]) => {
 		title: String(data.title),
 		description: String(data.description),
 		summary: String(data.summary),
+		appTip: String(data.appTip ?? ''),
 		published: String(data.published),
 		updated: String(data.updated),
 		readingTime: `About ${Math.max(1, Math.ceil(content.trim().split(/\s+/).length / 150))} min read`,
@@ -54,7 +56,7 @@ const guides: Guide[] = Object.entries(files).map(([path, raw]) => {
 		headings,
 		html
 	};
-	if (!guide.slug || !guide.title || !guide.sources.length || !/^\d{4}-\d{2}-\d{2}$/.test(guide.updated)) {
+	if (!guide.slug || !guide.title || !guide.appTip || !guide.sources.length || !/^\d{4}-\d{2}-\d{2}$/.test(guide.updated)) {
 		throw new Error(`Invalid plant-health guide: ${path}`);
 	}
 	return guide;

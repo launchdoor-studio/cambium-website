@@ -2,6 +2,7 @@
 title: "How to Fertilize Houseplants: Timing, Labels, and Mistakes"
 description: "Learn when houseplants need fertilizer, how to follow product labels, and why extra feeding can worsen problems in a struggling plant."
 summary: "Match feeding to active growth and the product label. More fertilizer is not a reliable fix for yellow leaves or stalled growth."
+appTip: "Scan your plant to see its basic care, and run a health check on yellow or stalled leaves first, since more fertilizer is not a reliable fix."
 published: '2026-11-02'
 updated: '2026-11-02'
 related:

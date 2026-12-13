@@ -2,6 +2,7 @@
 title: "Why Are My Houseplant Leaves Turning Yellow?"
 description: Yellow leaves can point to watering, light, root trouble, or normal aging. Use these checks before changing your plant's care.
 summary: A few yellow leaves do not tell the whole story. Check the pattern, potting mix, roots, and recent changes before acting.
+appTip: "Run a health check on the yellowing plant. Cambium shows the visible evidence and numbered care steps, and you can schedule a re-check to track recovery."
 published: '2026-09-25'
 updated: '2026-09-25'
 related:

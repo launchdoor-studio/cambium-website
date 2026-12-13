@@ -2,6 +2,7 @@
 title: "Houseplant Care While You’re Away for a Week"
 description: "Use this simple pre-trip checklist to check moisture, light, and temperature without overwatering every houseplant before you leave."
 summary: "Most plants need a sensible check before a short trip, not a dramatic last-minute soak or an untested watering gadget."
+appTip: "Before you leave, save each plant to your Garden with its watering reminder, then run a quick health check when you get home to spot anything that changed."
 published: '2026-11-30'
 updated: '2026-11-30'
 related:

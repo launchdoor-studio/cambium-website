@@ -2,6 +2,7 @@
 title: "Are Christmas Plants Toxic to Cats and Dogs?"
 description: "Poinsettia, amaryllis, holly, mistletoe, and Christmas cactus differ widely in risk to pets. See which holiday plants need the most care around cats and dogs."
 summary: "Amaryllis and mistletoe deserve the most caution around pets. Poinsettia and holly usually cause stomach upset, and Christmas cactus is listed as non-toxic."
+appTip: "Not sure what someone just gave you? Scan it in Cambium: pet and human toxicity warnings appear with the identification and are free on every plan."
 published: '2026-12-08'
 updated: '2026-12-08'
 related:

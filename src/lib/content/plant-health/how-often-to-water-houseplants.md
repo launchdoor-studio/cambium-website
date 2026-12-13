@@ -2,6 +2,7 @@
 title: "How Often Should You Water Houseplants?"
 description: "Skip the weekly watering rule. Learn to check potting mix, pot weight, drainage, and plant type before watering an indoor plant."
 summary: "Water when your plant's potting mix has dried to the level its species needs. Use a reminder to check the plant, rather than automatically adding water."
+appTip: "Cambium's watering reminders live on your device. Save each plant to your Garden and use the reminder as a nudge to check the mix, not an automatic pour."
 published: '2026-09-27'
 updated: '2026-09-27'
 related:

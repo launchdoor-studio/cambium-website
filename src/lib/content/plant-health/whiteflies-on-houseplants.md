@@ -2,6 +2,7 @@
 title: "Whiteflies on Houseplants: How to Spot and Manage Them"
 description: "Tiny white insects flying from a houseplant may be whiteflies. Learn what to check under the leaves and how to manage an infestation safely."
 summary: "Whiteflies lift off when foliage is disturbed, but their young stay beneath leaves. Check both stages before choosing a treatment."
+appTip: "Photograph the undersides of the leaves for a health check, follow the treatment steps, and schedule re-checks in Cambium to catch the next generation."
 published: '2026-10-19'
 updated: '2026-10-19'
 related:

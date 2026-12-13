@@ -2,6 +2,7 @@
 title: "Can Houseplants Get Sunburned? Recognize Leaf Scorch"
 description: "Pale, bleached patches after a move into strong light may be sunburn. Learn how to check the light exposure and protect new growth without overcorrecting."
 summary: "A sudden move into direct sun can scorch leaves adapted to shade. Compare the damage with the light-facing side, then give the plant a suitable, steadier spot."
+appTip: "Photograph the scorched leaves for a health check, then compare re-check photos over the next few weeks to confirm new leaves are coming in healthy in their new spot."
 published: '2026-10-10'
 updated: '2026-10-10'
 related:

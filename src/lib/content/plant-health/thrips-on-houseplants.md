@@ -2,6 +2,7 @@
 title: "Thrips on Houseplants: Signs, Checks, and What to Do"
 description: "Silvery patches and distorted new leaves may point to thrips. Learn where to look, how to confirm an infestation, and practical indoor control steps."
 summary: "Check new growth and leaf undersides for tiny moving insects before treating silvery damage as thrips. Isolate the plant and keep monitoring after removal."
+appTip: "Photograph new growth and leaf undersides for a health check, isolate the plant, and schedule re-checks in Cambium to keep monitoring after removal."
 published: '2026-10-10'
 updated: '2026-10-10'
 related:

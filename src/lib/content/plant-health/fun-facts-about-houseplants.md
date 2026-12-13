@@ -2,6 +2,7 @@
 title: "Four Fun Houseplant Facts You Can Spot at Home"
 description: "Why do monsteras have holes, spider plants make babies, orchids grow aerial roots, and some hoyas smell stronger at night? Explore four visible houseplant surprises."
 summary: "Look closely: a monstera's holes, a spider plant's babies, an orchid's aerial roots, and a hoya's evening scent all have a story."
+appTip: "Spotted something curious on a plant? Scan it in Cambium to learn what it is, see its basic care, and save it to your Garden."
 published: '2026-11-13'
 updated: '2026-11-13'
 related:

@@ -2,6 +2,7 @@
 title: "Mushrooms in Houseplant Soil: Are They a Problem?"
 description: "A mushroom or white growth in a plant pot can be surprising. Learn what to check, how to manage damp potting mix, and when the plant needs closer attention."
 summary: "A mushroom in the pot often feeds on organic matter, not the houseplant. Check moisture and drainage, and keep unidentified mushrooms away from children and pets."
+appTip: "Run a health check on the houseplant itself to see whether it shows visible problems, and set a watering reminder in Cambium so you check the mix before watering."
 published: '2026-10-09'
 updated: '2026-10-09'
 related:

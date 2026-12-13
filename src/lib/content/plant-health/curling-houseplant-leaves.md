@@ -2,6 +2,7 @@
 title: "Why Are My Houseplant Leaves Curling? Check These Clues First"
 description: "Curling houseplant leaves can point to water stress, temperature changes, or pests. Use the pot, new growth, and leaf undersides to narrow the possibilities."
 summary: "A curled leaf is a clue, not a diagnosis. Check the potting mix, recent heat or drafts, and new growth before changing your care routine."
+appTip: "Photograph the curling leaves for a health check, then follow the care steps and schedule a re-check to compare photos after you change one thing at a time."
 published: '2026-10-09'
 updated: '2026-10-09'
 related:

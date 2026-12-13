@@ -38,6 +38,7 @@ for (const path of paths) {
 
   if (path.startsWith('/plant-health/')) {
     assert.ok(html.includes('apps.apple.com/us/app/cambium-ai-plant-identifier/id6790491406'), `Missing iPhone link: ${path}`);
+    assert.ok(html.includes('id="app-cta-title"'), `Missing end-of-guide app prompt: ${path}`);
     assert.ok(html.includes('play.google.com/store/apps/details?id=com.maskedsyntax.cambium'), `Missing Android link: ${path}`);
     assert.match(html, /Sources and further reading/, `Missing sources: ${path}`);
     assert.match(html, /<time datetime="2026-\d\d-\d\d"/, `Missing visible date: ${path}`);

@@ -2,6 +2,7 @@
 title: "Why Are My Houseplant Leaves Sticky? Check for Honeydew"
 description: "Sticky leaves may be honeydew from sap-feeding pests. Learn where to inspect, what black sooty mold means, and when a sticky drop has another explanation."
 summary: "A shiny, sticky coating is often insect honeydew. Inspect the leaves and stems above it for scale, aphids, mealybugs, or whiteflies before cleaning."
+appTip: "Photograph the sticky leaves and the stems above them for a health check, then schedule a re-check in Cambium to confirm the honeydew stops coming back."
 published: '2026-10-23'
 updated: '2026-10-23'
 related:

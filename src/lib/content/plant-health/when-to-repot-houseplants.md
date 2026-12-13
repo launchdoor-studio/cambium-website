@@ -2,6 +2,7 @@
 title: "When Should You Repot a Houseplant? Signs and Next Steps"
 description: "Check roots, drying speed, pot stability, and potting mix before repotting. Learn when a larger pot helps and when it can make problems worse."
 summary: "Repot when root crowding or deteriorated potting mix calls for it. A yellow leaf alone is not a reason to move a plant into a much larger pot."
+appTip: "Run a health check before you repot, then save the plant to your Garden and compare re-check photos as it settles into its new pot."
 published: '2026-09-27'
 updated: '2026-09-27'
 related:

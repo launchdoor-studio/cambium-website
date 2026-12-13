@@ -2,6 +2,7 @@
 title: "White Powder on Houseplant Leaves: Is It Powdery Mildew?"
 description: "A white coating can have several causes. Learn what powdery mildew looks like on indoor plants, what else to inspect, and practical first steps."
 summary: "A spreading, dusty coating may be powdery mildew, but residue and pests can look similar. Inspect both sides of leaves before changing care."
+appTip: "Photograph both sides of the affected leaves for a health check, then schedule a re-check in Cambium to compare photos and see whether the coating spreads."
 published: '2026-09-28'
 updated: '2026-09-28'
 related:

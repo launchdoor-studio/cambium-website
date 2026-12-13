@@ -2,6 +2,7 @@
 title: "Why Grow Houseplants? The Joy of a Small Indoor Garden"
 description: "You do not need a yard to enjoy growing plants. Explore the small pleasures of houseplants, from choosing a spot to watching new leaves and sharing cuttings."
 summary: "A windowsill can be a garden. Here's what makes houseplants satisfying, how to start small, and which popular claims deserve a closer look."
+appTip: "Starting small? Scan your first plant in Cambium to learn what it is and how to care for it, then save it to your Garden with a watering reminder."
 published: '2026-11-13'
 updated: '2026-11-13'
 related:

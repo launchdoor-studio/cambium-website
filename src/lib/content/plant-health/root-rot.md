@@ -2,6 +2,7 @@
 title: "Suspect Root Rot? Check the Roots Before You Repot"
 description: Yellowing and wilting can accompany root damage, but roots need inspection. Learn the signs and practical next steps for a houseplant.
 summary: Root rot is hard to confirm from leaves alone. Look for persistently wet mix and soft, discolored roots before deciding what to do.
+appTip: "Run a health check before and after you inspect the roots, then follow the numbered care steps and compare re-check photos as the plant recovers."
 published: '2026-09-25'
 updated: '2026-09-25'
 related:

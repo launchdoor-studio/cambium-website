@@ -2,6 +2,7 @@
 title: "Poinsettia Care: Keep It Colorful and Stop Leaf Drop"
 description: "Poinsettias drop leaves after cold, drafts, or watering mistakes. Learn how to water, where to place one, and what to do after the holidays."
 summary: "A poinsettia stays colorful longest in a bright, steady spot with careful watering. Most leaf drop traces back to watering, cold, or drafts."
+appTip: "Scan your poinsettia to see its care and pet safety notes, then save it to your Garden with a watering reminder to check the mix every day or two."
 published: '2026-12-05'
 updated: '2026-12-05'
 related:

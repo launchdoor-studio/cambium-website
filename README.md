@@ -38,7 +38,8 @@ src/
 
 - Support and privacy contact: `hello@maskedsyntax.com`.
 - Plant-health articles live in `src/lib/content/plant-health/*.md`. Add front matter for
-  title, description, summary, publication and update dates, related guide slugs, and
+  title, description, summary, `appTip` (one sentence on how Cambium helps with the topic,
+  shown in the download prompt at the end of the guide), publication and update dates, related guide slugs, and
   named source links. The hub, article routes, and sitemap read the files at build time.
   Change `updated` only when the article is meaningfully revised. Keep claims specific
   to the currently released iPhone and Android apps.

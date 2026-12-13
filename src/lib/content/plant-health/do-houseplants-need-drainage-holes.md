@@ -2,6 +2,7 @@
 title: "Do Houseplants Really Need Drainage Holes?"
 description: "Learn why drainage holes matter for indoor pots, how to use a decorative cachepot, and why pebbles at the bottom are not a substitute."
 summary: "A drainage hole makes excess water visible and removable. Keep a plant in a draining inner pot if you love a decorative pot without one."
+appTip: "Save each potted plant to your Garden in Cambium and set a watering reminder that prompts you to check the mix, which matters most in pots without drainage."
 published: '2026-11-30'
 updated: '2026-11-30'
 related:

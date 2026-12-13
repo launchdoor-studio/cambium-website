@@ -2,6 +2,7 @@
 title: "African Violet Care: Light, Water, and Flowers"
 description: "Keep an African violet flowering with suitable indirect light, careful watering, and a small pot. Learn what to check when flowers stop."
 summary: "African violets reward a suitable bright spot and steady care with flowers above soft, velvety leaves."
+appTip: "Scan your African violet to confirm what you're growing, save it to your Garden, and set a watering reminder that prompts you to feel the mix before you water."
 published: '2026-11-30'
 updated: '2026-11-30'
 related:

@@ -2,6 +2,7 @@
 title: "Why Do Prayer Plant Leaves Move at Night?"
 description: "Prayer plants can raise their patterned leaves at night and open them by day. Learn what this movement is and when leaf changes deserve a closer look."
 summary: "The daily rise and fall of prayer plant leaves is a normal movement called nyctinasty, not a sign that the plant is unwell."
+appTip: "Save your prayer plant to your Garden in Cambium, and run a health check if the leaves start to curl, brown, or fade."
 published: '2026-11-30'
 updated: '2026-11-30'
 related:

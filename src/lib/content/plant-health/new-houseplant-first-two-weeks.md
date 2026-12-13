@@ -2,6 +2,7 @@
 title: "Bringing Home a New Houseplant: Its First Two Weeks"
 description: "Bought a new houseplant? Check it for pests, find a suitable spot, and let it adjust before repotting or changing several things at once."
 summary: "Give a new plant a calm start: inspect it, keep it apart briefly, learn its light needs, and water only after checking the mix."
+appTip: "Scan your new plant to see its name, light needs, and toxicity warnings, then save it to your Garden with a watering reminder for its first weeks at home."
 published: '2026-11-30'
 updated: '2026-11-30'
 related:

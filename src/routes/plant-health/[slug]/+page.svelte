@@ -1,5 +1,6 @@
 <script lang="ts">
 	import Seo from '$lib/components/Seo.svelte';
+	import Button from '$lib/components/Button.svelte';
 	import GuidePhoto from '$lib/components/GuidePhoto.svelte';
 	import { guidePhotos } from '$lib/guidePhotos';
 	import { APP_STORE_URL, PLAY_STORE_URL } from '$lib/appStore';
@@ -84,6 +85,16 @@
 				</ul>
 			</nav>
 			<div class="article-body">{@html data.guide.html}</div>
+			<section class="app-cta" aria-labelledby="app-cta-title">
+				<p class="eyebrow">Try it with Cambium</p>
+				<h2 id="app-cta-title">Check your own plant.</h2>
+				<p>{data.guide.appTip}</p>
+				<div class="app-cta-buttons">
+					<Button href={APP_STORE_URL} variant="primary" storeIcon="apple">Download on the App Store</Button>
+					<Button href={PLAY_STORE_URL} variant="secondary" storeIcon="google-play">Get it on Google Play</Button>
+				</div>
+				<p class="app-cta-note">Free to try, no account required. A photo can't confirm every cause, so use the app alongside the checks in this guide.</p>
+			</section>
 			<section class="sources" aria-labelledby="sources-title">
 				<h2 id="sources-title">Sources and further reading</h2>
 				<p>These guides summarize published horticultural guidance. A local plant clinic can inspect a sample if the cause remains unclear.</p>
@@ -145,6 +156,11 @@
 	.article-body :global(ul), .article-body :global(ol) { padding-left: 1.35rem; margin: 0 0 1.5rem; }
 	.article-body :global(li) { margin-bottom: .65rem; }
 	.article-body :global(strong) { color: var(--text-primary); }
+	.app-cta { max-width: 44rem; margin-top: 2.5rem; padding: 1.6rem 1.7rem; border-radius: var(--radius-md); border: 1px solid var(--border-soft); border-left: 4px solid var(--accent-primary); background: var(--bg-secondary); }
+	.app-cta h2 { font: 600 1.9rem/1.15 var(--font-serif); }
+	.app-cta p:not(.eyebrow) { margin-top: .7rem; line-height: 1.65; }
+	.app-cta-buttons { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.3rem; }
+	.app-cta .app-cta-note { margin-top: 1rem; font-size: .82rem; color: var(--text-secondary); }
 	.sources { max-width: 44rem; padding-top: 1.8rem; margin-top: 3rem; border-top: 1px solid var(--border-hairline); }
 	.sources h2 { font: 600 1.65rem var(--font-serif); margin-bottom: .6rem; }
 	.sources p { color: var(--text-secondary); font-size: .9rem; }

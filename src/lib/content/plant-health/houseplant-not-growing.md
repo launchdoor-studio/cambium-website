@@ -2,6 +2,7 @@
 title: "Why Is My Houseplant Not Growing? What to Check First"
 description: "Houseplant growth stalled? Check seasonal light, watering, roots, and pests before adding fertilizer or moving to a bigger pot."
 summary: "A pause in new leaves can be normal in low light, but declining foliage or soggy roots call for a closer look. Check the conditions before feeding."
+appTip: "Scan the plant to confirm its light and care needs, save it to your Garden, and scan it again over the coming weeks to see whether new growth appears."
 published: '2026-11-08'
 updated: '2026-11-08'
 related:

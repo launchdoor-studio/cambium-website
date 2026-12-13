@@ -2,6 +2,7 @@
 title: "Overwatering vs. Underwatering: How to Tell the Difference"
 description: "Both wet and dry roots can cause wilting and yellow leaves. Compare soil moisture, pot weight, drainage, and roots before changing care."
 summary: "Drooping or yellow leaves alone cannot distinguish overwatering from underwatering. Check the root-zone moisture and drainage before you add more water."
+appTip: "Run a health check on your plant and follow the care steps, then let Cambium's watering reminders prompt you to check the mix before you water again."
 published: '2026-09-27'
 updated: '2026-09-27'
 related:

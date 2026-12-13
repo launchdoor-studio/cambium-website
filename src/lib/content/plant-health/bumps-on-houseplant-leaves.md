@@ -2,6 +2,7 @@
 title: "Small Bumps on Houseplant Leaves: Is It Edema or a Pest?"
 description: "Raised, corky leaf blisters may be edema, while removable bumps can be scale insects. Learn what to inspect before changing watering or treating a pest."
 summary: "Check whether a bump is part of the leaf or an attached insect. Corky blisters can be edema from excess water uptake; the pattern alone is not a diagnosis."
+appTip: "Photograph the bumps up close and run a health check. Cambium explains the visible evidence it sees, and you can schedule a re-check to see whether new bumps appear."
 published: '2026-10-23'
 updated: '2026-10-23'
 related:

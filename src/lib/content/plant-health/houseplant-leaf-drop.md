@@ -2,6 +2,7 @@
 title: "Why Is My Houseplant Dropping Leaves? A Practical Checklist"
 description: "Sudden leaf drop can follow a move, changing light, watering problems, or pests. Use the fallen leaves and recent care history to decide what to check next."
 summary: "A few old leaves falling is different from rapid loss across the plant. Check what changed in light, temperature, watering, and pest activity before acting."
+appTip: "Run a health check on the plant that's dropping leaves, then schedule a re-check in Cambium to see whether the drop slows after you change one thing at a time."
 published: '2026-10-10'
 updated: '2026-10-10'
 related:

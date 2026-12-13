@@ -2,6 +2,7 @@
 title: "Drooping Houseplant Leaves: Too Dry or Too Wet?"
 description: A drooping plant may need water, or its roots may be stressed by wet soil. Check moisture, roots, heat, and recent changes first.
 summary: Drooping leaves can follow both drought and root stress. Test the potting mix before reaching for the watering can.
+appTip: "Run a health check on your drooping plant, follow the numbered care steps, and schedule a re-check so you can compare photos once the root zone has settled."
 published: '2026-09-25'
 updated: '2026-09-25'
 related:

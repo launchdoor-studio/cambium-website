@@ -2,6 +2,7 @@
 title: "Aphids on Houseplants: How to Spot and Remove Them"
 description: "Clusters on new growth, sticky leaves, and curling foliage may indicate aphids. Find out what to inspect and how to manage a small indoor infestation."
 summary: "Look for small, soft-bodied insects around new leaves and buds. Rinse or remove a small colony, then recheck the plant and its neighbors."
+appTip: "Run a health check on the affected leaves, follow the numbered treatment steps, and schedule a re-check so you can compare photos and spot a returning colony early."
 published: '2026-10-10'
 updated: '2026-10-10'
 related:

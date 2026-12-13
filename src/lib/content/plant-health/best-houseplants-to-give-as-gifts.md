@@ -2,6 +2,7 @@
 title: "5 Houseplants That Make Great Gifts—and Who Each One Suits"
 description: "Five thoughtful houseplant gift ideas, from spider plant to African violet, matched to the recipient's light, space, and interest in plant care."
 summary: "The best plant gift fits the person and the room. These five offer different shapes, light needs, and care experiences."
+appTip: "Giving or receiving a plant this season? Scan it to see its name, basic care, and toxicity warnings, then save it to your Garden with its own watering reminder."
 published: '2026-11-30'
 updated: '2026-11-30'
 related:

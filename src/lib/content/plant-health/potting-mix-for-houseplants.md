@@ -2,6 +2,7 @@
 title: "How to Choose Potting Mix for Different Houseplants"
 description: "Understand what potting mix does, when a general mix works, and why orchids and many succulents need different root conditions."
 summary: "Choose a mix for the plant's roots and watering needs, not by a single 'best soil' recipe for every houseplant."
+appTip: "Scan your plant to see its basic care and watering needs before you choose a mix, then save it to your Garden with a watering reminder for after repotting."
 published: '2026-11-30'
 updated: '2026-11-30'
 related:

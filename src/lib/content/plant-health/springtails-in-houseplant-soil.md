@@ -2,6 +2,7 @@
 title: "Tiny Jumping Bugs in Houseplant Soil? Check for Springtails"
 description: "Small bugs that jump from damp potting mix may be springtails. Learn how to tell them from fungus gnats, when they matter, and how to manage moisture."
 summary: "Springtails usually feed on decaying material and seldom harm a houseplant. Confirm that the bugs jump, then check whether the mix stays too wet."
+appTip: "Save the plant to your Garden and use Cambium's watering reminders to check the mix first, so the pot dries out more between waterings."
 published: '2026-10-23'
 updated: '2026-10-23'
 related:

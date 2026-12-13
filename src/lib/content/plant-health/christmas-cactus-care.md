@@ -2,6 +2,7 @@
 title: "Christmas Cactus Care: Why It Won't Bloom or Drops Its Buds"
 description: "A Christmas cactus needs long nights and cool temperatures to set buds, and steady conditions to keep them. Learn what to check when it won't flower."
 summary: "Holiday cacti bloom after weeks of long, dark nights and cool temperatures. Bud drop usually follows a move, a draft, or a swing in watering."
+appTip: "Scan your holiday cactus to confirm which kind it is, then save it to your Garden with a watering reminder so its care stays steady while the buds form."
 published: '2026-12-03'
 updated: '2026-12-03'
 related:

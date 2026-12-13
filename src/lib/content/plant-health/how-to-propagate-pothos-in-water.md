@@ -2,6 +2,7 @@
 title: "How to Propagate Pothos in Water (and When to Pot It)"
 description: "Learn where to cut a pothos vine, how to root the cutting in water, what to check if it stalls, and when to move it into potting mix."
 summary: "A pothos cutting needs a piece of stem with a node. Here's how to root it in water and decide when it is ready for a pot."
+appTip: "Scan your pothos to confirm what you're growing, then save the potted cutting to your Garden with a watering reminder once it moves from water to mix."
 published: '2026-11-12'
 updated: '2026-11-12'
 related:

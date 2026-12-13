@@ -2,6 +2,7 @@
 title: "Scale Insects on Houseplants: Find the Bumps and Manage Them"
 description: "Brown or gray bumps and sticky leaves can signal scale insects. Learn what to inspect, how to remove small infestations, and when to isolate a plant."
 summary: "Look closely at stems, leaf veins, and undersides for attached scale insects. Sticky honeydew is a clue for some scales, but its absence does not rule them out."
+appTip: "Photograph the stems and leaf undersides for a health check, follow the treatment steps, and schedule re-checks to watch for scale that returns."
 published: '2026-10-10'
 updated: '2026-10-10'
 related:

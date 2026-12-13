@@ -2,6 +2,7 @@
 title: "Do Houseplants Need More Humidity? What Actually Helps"
 description: "Dry indoor air can stress some tropical houseplants. Learn when humidity matters, how to improve it, and why misting is not a cure for every brown tip."
 summary: "Match humidity to the plant. Grouping plants or using a humidifier can help some tropical species, but first check watering, light, and drafts too."
+appTip: "Scan your plant to see what it needs, and run a health check on crispy or curling leaves before assuming the air is too dry."
 published: '2026-10-10'
 updated: '2026-10-10'
 related:

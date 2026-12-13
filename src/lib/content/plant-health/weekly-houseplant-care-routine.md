@@ -2,6 +2,7 @@
 title: "How to Care for Houseplants: A Simple Weekly Routine"
 description: "A practical weekly houseplant care routine: identify your plant, check light and soil, inspect leaves, and use Cambium to keep its care details together."
 summary: "A short weekly check helps you notice changes before guessing at a treatment. Learn your plant's needs, check the pot and leaves, and keep a record."
+appTip: "Cambium can hold your routine's record: save each plant to your Garden with its location, set watering reminders, and keep scans together in each plant's history."
 published: '2026-11-09'
 updated: '2026-11-09'
 related:

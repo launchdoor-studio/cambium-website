@@ -2,6 +2,7 @@
 title: "Brown Leaf Tips on Houseplants: What to Check First"
 description: Brown tips can come from uneven watering, dry air, or mineral buildup. Learn what to inspect before changing your routine.
 summary: Brown tips are common and have several causes. The potting mix and the pattern of damage give better clues than the tip alone.
+appTip: "Take a clear photo of the browned leaves for a health check. Cambium shows the visible evidence behind its assessment, so you can compare it with the checks in this guide."
 published: '2026-09-25'
 updated: '2026-09-25'
 related:

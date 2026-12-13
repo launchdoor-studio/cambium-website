@@ -2,6 +2,7 @@
 title: "How to Clean Houseplant Leaves Without Damaging Them"
 description: "Remove dust from houseplant leaves with gentle methods suited to smooth or fuzzy foliage. Learn what to avoid and when to check for pests."
 summary: "Dusty foliage needs gentle cleaning; sticky patches or persistent white marks deserve a closer inspection."
+appTip: "Found sticky patches or white marks while cleaning? Photograph them for a health check in Cambium before you wipe away the evidence."
 published: '2026-11-02'
 updated: '2026-11-02'
 related:

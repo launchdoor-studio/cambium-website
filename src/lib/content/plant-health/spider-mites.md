@@ -2,6 +2,7 @@
 title: "Spider Mites on Houseplants: Signs and First Steps"
 description: Fine leaf stippling and webbing can point to spider mites. Learn how to inspect a houseplant and respond without guessing.
 summary: Spider mites are tiny. Look for fine stippling and inspect leaf undersides before choosing a treatment.
+appTip: "Photograph the stippled leaves for a health check, isolate the plant, and schedule re-checks in Cambium to compare photos while you monitor for mites."
 published: '2026-09-25'
 updated: '2026-09-25'
 related:

@@ -2,6 +2,7 @@
 title: "Amaryllis Care: From Bulb to Bloom, and What to Do After"
 description: "Pot an amaryllis bulb correctly, give it bright light, and keep its leaves growing after flowering so it can bloom again next winter."
 summary: "Amaryllis bulbs need little water until they grow, then bright light. After flowering, the leaves feed the bulb for next year's flowers."
+appTip: "Save your amaryllis to your Garden and keep its watering reminder running after the flowers fade, while the leaves are feeding next year's bulb."
 published: '2026-12-10'
 updated: '2026-12-10'
 related:

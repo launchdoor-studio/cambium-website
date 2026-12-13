@@ -2,6 +2,7 @@
 title: "White Cottony Bugs on Houseplants? Check for Mealybugs"
 description: "Learn where mealybugs hide on houseplants, how to distinguish them from other white marks, and what to do for a light or persistent infestation."
 summary: "White cottony clusters may be mealybugs. Inspect leaf joints and undersides, isolate the plant, and monitor after removing what you can see."
+appTip: "Run a health check on the cottony clusters, follow the treatment steps, and schedule re-checks in Cambium so you keep monitoring after the first cleanup."
 published: '2026-09-28'
 updated: '2026-09-28'
 related:

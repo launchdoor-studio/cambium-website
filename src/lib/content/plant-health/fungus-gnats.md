@@ -2,6 +2,7 @@
 title: "How to Get Rid of Fungus Gnats in Houseplants"
 description: "Tiny flies around your plant pots? Learn to identify likely fungus gnats, monitor adults, and address damp potting mix where larvae develop."
 summary: "Check where the flies originate, monitor adults with sticky traps, and correct persistently damp potting mix. Catching flying adults alone does not address larvae in the soil."
+appTip: "Save the affected plant to your Garden and use Cambium's watering reminders to check the mix before watering, which helps the top layer dry out between drinks."
 published: '2026-09-27'
 updated: '2026-09-27'
 related:

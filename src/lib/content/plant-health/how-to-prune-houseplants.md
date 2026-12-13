@@ -2,6 +2,7 @@
 title: "How to Prune a Houseplant Without Guessing"
 description: "Learn when to remove damaged leaves, where to cut a leggy stem, and why pruning cannot replace enough light for indoor plants."
 summary: "Decide what you want to change, use clean tools, and make a small cut suited to the plant's growth habit."
+appTip: "Scan your plant to confirm what it is and how it grows before you cut, then save it to your Garden and scan it again as the new growth fills in."
 published: '2026-11-30'
 updated: '2026-11-30'
 related:

@@ -2,6 +2,7 @@
 title: "White Crust on Houseplant Soil: Mineral Salts or Mold?"
 description: "Find out what white crust on potting soil may mean, how to distinguish deposits from fuzzy growth, and which drainage and fertilizer checks to make."
 summary: "A hard white deposit can be mineral or fertilizer salts. Texture, watering history, and drainage help you decide what to investigate."
+appTip: "Photograph the crust and the plant for a health check, then use Cambium's watering reminders to check the mix and drainage before each watering."
 published: '2026-11-02'
 updated: '2026-11-02'
 related:

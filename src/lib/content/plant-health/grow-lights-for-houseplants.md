@@ -2,6 +2,7 @@
 title: "Can a Grow Light Help Your Houseplants?"
 description: "A beginner's guide to deciding when indoor plants need supplemental light, where to place a grow light, and what to monitor afterward."
 summary: "A grow light can help when usable window light is scarce, but match the plant, lamp, distance, and daily duration instead of buying by color alone."
+appTip: "Scan your plant to see its light needs before you shop for a lamp, then save it to your Garden and scan it again later to compare new growth under the light."
 published: '2026-11-30'
 updated: '2026-11-30'
 related:

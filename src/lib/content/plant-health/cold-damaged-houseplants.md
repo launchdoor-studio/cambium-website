@@ -2,6 +2,7 @@
 title: "Cold-Damaged Houseplant? How to Spot Chill Injury"
 description: "Cold glass, drafts, and a chilly trip home can injure tropical houseplants even above freezing. Learn the signs of chill injury and what to do next."
 summary: "Tropical houseplants can be injured by cold well above freezing. Look for wilting, dark or water-soaked patches, and sudden yellowing after a cold spell."
+appTip: "Run a health check after a cold snap, then schedule a re-check in Cambium to compare photos as new growth appears and see how the plant is recovering."
 published: '2026-12-12'
 updated: '2026-12-12'
 related:

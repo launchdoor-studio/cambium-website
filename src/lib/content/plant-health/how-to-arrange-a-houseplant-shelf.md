@@ -2,6 +2,7 @@
 title: "How to Arrange a Houseplant Shelf That Looks Good and Grows Well"
 description: "Plant shelf ideas that work for the plants, too: choose the light, mix shapes and heights, leave room to grow, and make watering easy without soaking your furniture."
 summary: "A good plant shelf starts with light, then adds shape, space, and a way to water each pot without making a mess."
+appTip: "Scan each plant to see its light needs before you place it, then save them to your Garden with a location so each one keeps its own watering reminder."
 published: '2026-11-17'
 updated: '2026-11-17'
 related:

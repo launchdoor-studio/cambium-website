@@ -2,6 +2,7 @@
 title: "Why Won't My Moth Orchid Bloom Again?"
 description: "A healthy-looking Phalaenopsis can stop flowering in low light. Check light, roots, watering, and temperature before trying to trigger another bloom."
 summary: "For moth orchids, insufficient light is a common reason blooms do not return. Check the whole plant before changing temperature or fertilizer."
+appTip: "Scan your orchid to see its light and care needs, save it to your Garden, and run a health check if the leaves or roots look off before you change its care."
 published: '2026-10-19'
 updated: '2026-10-19'
 related:

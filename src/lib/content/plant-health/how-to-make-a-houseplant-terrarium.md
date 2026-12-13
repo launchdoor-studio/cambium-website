@@ -2,6 +2,7 @@
 title: "How to Build a Small Houseplant Terrarium"
 description: "Choose between an open and closed terrarium, match small plants to humidity and light, and learn what to watch after planting."
 summary: "A terrarium is a miniature indoor garden. Start with the container, then choose plants that fit its humidity, light, and eventual size."
+appTip: "Scan the small plants you're considering to confirm what they are and how they like to grow, then save the finished terrarium to your Garden."
 published: '2026-11-30'
 updated: '2026-11-30'
 related:

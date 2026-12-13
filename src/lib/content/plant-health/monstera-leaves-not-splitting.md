@@ -2,6 +2,7 @@
 title: "Why Are My Monstera Leaves Not Splitting?"
 description: "Monstera leaves without holes may be young or growing in low light. Learn what affects fenestrations and how to support healthier new growth."
 summary: "Young Monstera leaves are often solid. Bright filtered light and time can encourage larger, more divided new leaves; old leaves will not change shape."
+appTip: "Save your Monstera to your Garden and scan it again as new leaves unfurl. Its scan history keeps the photos together so you can see whether more light is helping."
 published: '2026-10-19'
 updated: '2026-10-19'
 related:

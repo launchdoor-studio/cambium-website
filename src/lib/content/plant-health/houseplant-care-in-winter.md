@@ -2,6 +2,7 @@
 title: "Houseplant Care in Winter: Water, Light, and Heat"
 description: "Shorter days, dry heated air, and cold windows change what houseplants need in winter. Adjust watering, light, and placement before problems start."
 summary: "Most houseplants grow slowly in winter. Water less often, give them the brightest light you can, and keep them away from cold glass and heat vents."
+appTip: "Save your plants to your Garden and use Cambium's watering reminders as a prompt to check the mix, so you can water less often as growth slows in winter."
 published: '2026-12-01'
 updated: '2026-12-01'
 related:

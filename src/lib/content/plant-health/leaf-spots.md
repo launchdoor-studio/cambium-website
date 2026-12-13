@@ -2,6 +2,7 @@
 title: "Brown Spots on Houseplant Leaves: A Careful First Check"
 description: Leaf spots can result from water, sun, pests, or disease. Compare the pattern and conditions before removing leaves or treating a plant.
 summary: A brown spot is not always an infection. First inspect its pattern, the leaf underside, light exposure, and recent care.
+appTip: "Photograph the spotted leaf, both sides if you can, for a health check. Cambium explains the visible evidence and gives cautious, numbered care steps."
 published: '2026-09-25'
 updated: '2026-09-25'
 related:

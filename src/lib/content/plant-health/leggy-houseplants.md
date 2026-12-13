@@ -2,6 +2,7 @@
 title: "Why Is My Houseplant Leggy? Check the Light First"
 description: "Long gaps between leaves and weak, leaning growth often point to a light mismatch. Learn how to check placement and help future growth stay compact."
 summary: "Long, thin stems and wide gaps between leaves often signal too little light. Check the plant's light needs and change its position gradually."
+appTip: "Scan your leggy plant to check its light needs, then save it to your Garden and scan it again in a few weeks to see whether new growth is more compact."
 published: '2026-09-28'
 updated: '2026-09-28'
 related:

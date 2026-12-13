@@ -2,6 +2,7 @@
 title: "Indoor vs Outdoor Gardening: What Changes for Houseplants?"
 description: "Indoor and outdoor plants both need light, water, and roots with air. Learn how windows, pots, weather, and pests change the way you care for houseplants."
 summary: "A pot by a window is a different growing place from a garden bed. Here's how light, water, weather, and pests change indoors."
+appTip: "Indoors or out, scan a plant in Cambium to learn what it is and see its basic care, then save it to your Garden to keep track of it."
 published: '2026-11-13'
 updated: '2026-11-13'
 related:
