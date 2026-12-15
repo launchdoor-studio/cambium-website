@@ -846,5 +846,21 @@
     "license": "Pexels License",
     "licenseUrl": "https://www.pexels.com/license/",
     "changes": "Resized and converted to WebP; display crop varies with layout."
+  },
+  "norfolk-island-pine-care": {
+    "src": "/images/plant-health/norfolk-island-pine-care-960.webp",
+    "srcset": "/images/plant-health/norfolk-island-pine-care-480.webp 480w, /images/plant-health/norfolk-island-pine-care-960.webp 960w",
+    "width": 960,
+    "height": 1280,
+    "alt": "A young Norfolk Island pine in a terracotta-colored pot on a wooden bench, its soft tiered branches lit by sun against a white brick wall.",
+    "caption": "A potted Norfolk Island pine about 70 cm (28 in) tall, growing in bright light.",
+    "position": "50% 40%",
+    "author": "Tangopaso",
+    "source": "https://commons.wikimedia.org/wiki/File:Araucaria_heterophylla_D2607_1.jpg",
+    "title": "Araucaria heterophylla D2607 1.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Araucaria_heterophylla_D2607_1.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-self",
+    "changes": "Rotated upright, resized and converted to WebP; display crop varies with layout. The source author released the photo into the public domain."
   }
 }
