@@ -39,8 +39,8 @@
 				'Identify plants, understand visible health concerns, get a clear care plan, and save detailed results in your Garden.',
 			offers: [
 				{ '@type': 'Offer', name: 'Free', price: '0', priceCurrency: 'USD' },
-				{ '@type': 'Offer', name: 'Annual', price: '24.99', priceCurrency: 'USD' },
-				{ '@type': 'Offer', name: "Founder's Lifetime", price: '49.99', priceCurrency: 'USD', availabilityEnds: '2026-12-31' }
+				{ '@type': 'Offer', name: 'Cambium Plus yearly', price: '34.99', priceCurrency: 'USD' },
+				{ '@type': 'Offer', name: 'Cambium Plus monthly', price: '4.99', priceCurrency: 'USD' }
 			]
 		},
 		{
@@ -51,7 +51,7 @@
 			applicationCategory: 'LifestyleApplication',
 			url: 'https://www.getcambiumapp.com',
 			installUrl: PLAY_STORE_URL,
-			description: 'Identify plants, check visible health, follow treatment plans, track recovery, get watering reminders and sync your Garden.',
+			description: 'Identify plants, check visible health, follow treatment plans, track recovery, get watering reminders and save plants in your Garden.',
 			offers: [{ '@type': 'Offer', name: 'Free', price: '0', priceCurrency: 'USD' }]
 		}
 	];
@@ -108,7 +108,7 @@
 		{
 			icon: 'privacy',
 			title: 'Privacy as a feature',
-			body: 'We don’t use your plant photos to train models, and we don’t use advertising or tracking SDKs. Scan photos pass securely through CambiumRelay for analysis; photos saved to a signed-in Garden are stored securely for sync.'
+			body: 'We don’t use your plant photos to train models, and we don’t use advertising or tracking SDKs. Scan photos pass securely through CambiumRelay for analysis; on iPhone, your Garden stays on your device.'
 		}
 	];
 
@@ -123,8 +123,8 @@
 	];
 
 	const paidPerks = [
-		'AI access according to your plan',
-		'Health checks and recovery re-checks',
+		'Unlimited plant scans',
+		'Unlimited health checks and re-checks',
 		'Unlimited saved plants',
 		'Unlimited saved scan and diagnosis history',
 		'Unlimited recovery plans, notes, and progress'
@@ -157,8 +157,8 @@
 			</div>
 			<ul class="trust-pills" aria-label="Product promises">
 				<li>Free to try, no account required</li>
-				<li>Clear annual or one-time pricing</li>
-				<li>Guest Garden stays local; account Garden syncs</li>
+				<li>Clear yearly or monthly pricing</li>
+				<li>On iPhone, your Garden stays on your device</li>
 			</ul>
 		</div>
 
@@ -227,7 +227,7 @@
 			<p class="eyebrow">Built for plant people</p>
 			<h2>Calm, useful, and honest</h2>
 			<p class="section-lede">
-				On iOS and Android, Cambium includes identification, health checks, Recovery Loops, reminders, and account Garden sync.
+				On iOS and Android, Cambium includes identification, health checks, Recovery Loops, reminders, and a Garden for your plants.
 			</p>
 		</header>
 
@@ -329,7 +329,7 @@
 			<p class="eyebrow">Honest pricing</p>
 			<h2>A free tier that’s actually usable</h2>
 			<p class="section-lede">
-				On either platform, choose the free tier, an annual subscription, or the limited one-time founder offer.
+				Stay on the free tier, or go unlimited with a yearly or monthly plan.
 			</p>
 		</header>
 
@@ -343,7 +343,7 @@
 						<li>{perk}</li>
 					{/each}
 				</ul>
-				<p class="free-platform-note">Free features are available on iOS and Android. Your guest Garden stays private on this device.</p>
+				<p class="free-platform-note">Free features are available on iOS and Android. No purchase or account needed to start.</p>
 				<div class="price-actions">
 					<Button href={APP_STORE_URL} variant="secondary" storeIcon="apple" class="full">{storeCTA}</Button>
 					<Button href={PLAY_STORE_URL} variant="secondary" storeIcon="google-play" class="full">{playStoreCTA}</Button>
@@ -352,9 +352,9 @@
 
 			<article class="price-card featured">
 				<span class="ribbon">Cambium Plus</span>
-				<h3>Annual</h3>
+				<h3>Yearly</h3>
 				<p class="price">
-					<span class="amount">$24.99</span>
+					<span class="amount">$34.99</span>
 					<span class="per">/ year</span>
 				</p>
 				<p class="price-note">7 days free for eligible new subscribers, then renews yearly until cancelled</p>
@@ -369,26 +369,24 @@
 				</div>
 			</article>
 
-			<article class="price-card founders">
-				<span class="ribbon soft">Limited time</span>
-				<h3>Founder’s Lifetime</h3>
+			<article class="price-card">
+				<h3>Monthly</h3>
 				<p class="price">
-					<span class="amount">$49.99</span>
-					<span class="per"> once</span>
+					<span class="amount">$4.99</span>
+					<span class="per">/ month</span>
 				</p>
-				<p class="price-note">One-time Cambium Plus access, no renewal · available through Dec 31, 2026</p>
+				<p class="price-note">No free trial. Renews monthly until cancelled</p>
 				<ul>
-					<li>Everything in Annual</li>
-					<li>One payment for the included Plus features</li>
+					<li>Everything in Yearly</li>
+					<li>Pay month by month</li>
 				</ul>
 				<div class="price-actions">
 					<Button href={APP_STORE_URL} variant="secondary" storeIcon="apple" class="full">{storeCTA}</Button>
-					<Button href={PLAY_STORE_URL} variant="secondary" storeIcon="google-play" class="full">{playStoreCTA}</Button>
 				</div>
 			</article>
 		</div>
 
-		<p class="pricing-footnote">Prices shown are U.S. prices. The App Store or Google Play shows your final local price and trial eligibility before purchase. Allowance plans include 30 identifications and 8 shared health analyses per UTC month; diagnoses and recovery re-checks share the health allowance. Earlier unlimited plans retain unlimited AI access.</p>
+		<p class="pricing-footnote">Plus prices shown are U.S. prices on iPhone; the App Store shows your local price and trial eligibility before purchase. Plans and prices on Android can differ for now, and Google Play shows them before you buy. Unlimited means fair use: after 30 scans or 8 health checks in a month, Cambium may use a simpler AI model, which can be less accurate, and daily limits of 100 scans and 30 health checks prevent abuse.</p>
 	</div>
 </section>
 
@@ -423,7 +421,7 @@
 				<span class="trust-code">03</span>
 				<div>
 					<strong>Photos stay yours</strong>
-					<span>Scan photos pass securely through CambiumRelay for analysis. Signed-in Garden photos are stored in Firebase only for account sync—never sold, used for ads, or used to train a model.</span>
+					<span>Scan photos pass securely through CambiumRelay for analysis. On iPhone, your Garden photos stay on your device. Your photos are never sold, used for ads, or used to train our models.</span>
 				</div>
 			</li>
 			<li>
@@ -463,7 +461,7 @@
 			<p class="eyebrow light">Available on iOS and Android</p>
 			<h2>Scan your first plant today</h2>
 			<p>
-				No account required to try. Identify plants, check visible health and track recovery on either platform. Sign in to sync your account Garden.
+				No account required to try. Identify plants, check visible health and track recovery on either platform.
 			</p>
 		</div>
 		<div class="download-actions">
@@ -1061,11 +1059,6 @@
 			0 20px 48px color-mix(in srgb, var(--accent-primary) 14%, transparent);
 	}
 
-	.price-card.founders {
-		background: var(--bg-elevated);
-		border-color: color-mix(in srgb, var(--accent-gold) 30%, var(--border-hairline));
-	}
-
 	.ribbon {
 		position: absolute;
 		top: 1rem;
@@ -1079,12 +1072,6 @@
 		background: linear-gradient(180deg, #487a56, var(--accent-primary));
 		color: var(--accent-on-primary);
 		box-shadow: 0 4px 12px color-mix(in srgb, var(--accent-primary) 25%, transparent);
-	}
-
-	.ribbon.soft {
-		background: linear-gradient(180deg, #d4a84a, var(--accent-gold));
-		color: #1f2317;
-		box-shadow: 0 4px 12px color-mix(in srgb, var(--accent-gold) 30%, transparent);
 	}
 
 	.price-card h3 {

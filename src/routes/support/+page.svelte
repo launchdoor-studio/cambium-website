@@ -4,7 +4,7 @@
 	const faqs = [
 		{
 			q: 'Do I need an account to use Cambium?',
-			a: "Free use needs no account on either platform. New purchases require sign-in; existing App Store purchases can still be restored without an account. Signing in syncs your account Garden across supported devices. Guest plants stay separate until you add them."
+			a: 'No. On iPhone, version 1.3.7 and later have no accounts or sign-in. The current Android app still offers optional sign-in, and you need it there to buy Plus.'
 		},
 		{
 			q: "What's included in the free plan?",
@@ -12,15 +12,15 @@
 		},
 		{
 			q: 'What does Cambium Plus unlock?',
-			a: "Plus includes unlimited saved plants, history and Recovery Loops. Allowance plans include 30 identifications and 8 shared health analyses per UTC month; diagnoses and recovery re-checks share the health allowance. Earlier unlimited plans retain unlimited AI access. Annual is $24.99/year in the U.S. with a seven-day trial for eligible new subscribers. Founder’s Lifetime is $49.99 once in the U.S., available through December 31, 2026. Your app and store checkout show the product benefits, local price and trial eligibility before purchase."
+			a: 'On iPhone, unlimited scans, health checks, recovery re-checks, saved plants and Recovery Loops. After 30 scans or 8 health checks in a month, Cambium may use a simpler AI model, which can be less accurate, and daily limits of 100 scans and 30 health checks prevent abuse. In the U.S. it is $34.99 a year, with a seven-day trial for eligible new subscribers, or $4.99 a month. Android plans can differ for now; Google Play shows what each one costs and the app shows what it includes before you buy.'
 		},
 		{
 			q: 'How does plant identification actually work?',
-			a: "Each photo is sent to CambiumRelay, our server, which uses OpenAI’s image analysis to suggest an identification or assess visible health. Cambium does not identify plants locally on your device."
+			a: 'Each photo is sent to CambiumRelay, our server, which uses image analysis from Anthropic or OpenAI to suggest an identification or assess visible health. Cambium does not identify plants locally on your device.'
 		},
 		{
 			q: 'Is my data used to train AI models?',
-			a: "Cambium does not use your photos to train a model or sell your personal information. Submitted photos are processed by OpenAI under its API data policies, as explained in our Privacy Policy."
+			a: 'Cambium does not use your photos to train a model or sell your personal information. Submitted photos are processed by Anthropic or OpenAI under their API data terms, as explained in our Privacy Policy.'
 		},
 		{
 			q: 'Does Cambium use ads or trackers?',
@@ -28,23 +28,23 @@
 		},
 		{
 			q: 'How do I cancel my subscription?',
-			a: "On iPhone, use Settings → Manage subscription or your App Store account. On Android, use Settings → Manage purchase or Google Play → Payments & subscriptions → Subscriptions. Cancel through the store account used to buy it. Deleting a Cambium account does not cancel billing."
+			a: "On iPhone, use Settings → Manage subscription or your App Store account. On Android, use Settings → Manage purchase or Google Play → Payments & subscriptions → Subscriptions. Cancel through the store account used to buy it. Deleting the app or your data does not cancel billing."
 		},
 		{
 			q: 'How do I restore a purchase on a new device?',
-			a: "Use Settings → Restore purchases with the store account used to buy it. For access on another platform, sign in with the same Cambium account associated with the purchase. If access is missing, contact support before buying again."
+			a: 'Use Settings → Restore purchases with the same Apple Account or Google account you used to buy it. Purchases stay with the store they were bought from, so an iPhone purchase does not unlock Android. If access is missing, contact support before buying again.'
 		},
 		{
 			q: 'How do I export my data?',
 			a: "Use Settings → Export my data on iPhone or Settings → Export Garden on Android. Review the generated file before sharing it."
 		},
 		{
-			q: 'How does Garden sync work?',
-			a: "Sign in to the same Cambium account on each device. Account Garden sync starts automatically. Guest plants stay separate until you choose Add guest Garden to account. You can turn sync off in Settings; removing a Garden from one device keeps its cloud copy, while Delete Garden everywhere removes the synchronized Garden."
+			q: 'What happened to Garden sync?',
+			a: "iPhone version 1.3.7 removed sign-in and sync. Plants already on your iPhone move into its Garden when you update. The current Android app still offers sync. If plants you synced are missing, email us from the address you signed in with."
 		},
 		{
 			q: 'How do I delete my data?',
-			a: "Use Settings → Account → Delete Cambium account and confirm your identity. Garden controls let you remove an account Garden from one device or delete its synchronized copy. Guest Garden data can be deleted locally. Deletion does not cancel App Store or Google Play billing."
+			a: 'On iPhone, use Settings → Delete Garden from this iPhone. If you ever signed in, email us from that address and we will delete the account and its synced Garden. On Android, Settings → Account has the same controls. Deletion does not cancel App Store or Google Play billing.'
 		},
 		{
 			q: "The camera won't open, or the photo picker isn't working.",
@@ -60,7 +60,7 @@
 		},
 		{
 			q: "I hit a monthly limit but I'm subscribed to Cambium Plus.",
-			a: "Allowance plans include 30 identifications and 8 shared health analyses each UTC month. Diagnoses and recovery re-checks share the health allowance. Earlier unlimited purchases remain unlimited. Check your plan in Settings and try Restore purchases if it is not recognized. Contact support if the allowance does not match the product you bought."
+			a: 'Plus has no monthly limit on iPhone version 1.3.7 and later; only a high daily limit, which resets at midnight UTC. Update the app, then try Settings → Restore purchases. If it still happens, contact support.'
 		}
 	];
 
@@ -77,7 +77,7 @@
 
 <Seo
 	title="Support | Cambium"
-	description="Get help with Cambium subscriptions, scans, diagnoses, notifications, and Garden sync."
+	description="Get help with Cambium subscriptions, scans, diagnoses, notifications, and your Garden."
 	path="/support"
 	{jsonLd}
 />

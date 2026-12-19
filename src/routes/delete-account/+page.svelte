@@ -4,7 +4,7 @@
 
 <Seo
 	title="Delete your Cambium data"
-	description="Delete your Cambium account, local Garden data, and monthly usage identity."
+	description="Delete your Cambium account, local Garden data, and synced Garden data."
 	path="/delete-account"
 />
 
@@ -13,33 +13,37 @@
 		<p class="eyebrow">Data controls</p>
 		<h1>Delete your Cambium data</h1>
 		<p class="lede">
-			On iOS and Android, signing in turns on sync for your account Garden across supported devices;
-			guest plants stay local until you add them.
+			On iPhone, version 1.3.7 and later have no accounts and keep your Garden on your device. If you
+			signed in to an earlier iPhone version or to the Android app, you can also delete that account
+			and its synced Garden.
 		</p>
 
 		<section>
 			<h2>Delete your Cambium account</h2>
 			<p>
-				On either platform, open Cambium → Settings → Account → Delete Cambium account. Confirm your identity with a
-				linked sign-in method, review the subscription warning, and confirm deletion. Cambium removes
-				the Firebase authentication account, its RevenueCat customer record, synchronized Garden
-				records and photos, and cached entitlement status. If the in-app control is unavailable,
-				contact support below.
+				<strong>On iPhone version 1.3.7 or later:</strong> email us from the address you signed in with,
+				using the button below, and we will delete the account for you.
 			</p>
-			<a class="request" href="mailto:hello@launchdoor.studio?subject=Cambium%20account%20deletion%20help">
-				Get account deletion help
+			<p>
+				<strong>On Android or an earlier iPhone version:</strong> open Cambium → Settings → Account →
+				Delete Cambium account, confirm your identity, review the subscription warning, and confirm.
+				If that control is unavailable, email us instead.
+			</p>
+			<p>
+				Either way, we remove the Firebase authentication account, its RevenueCat customer record and
+				cached entitlement status, and synchronized Garden records and photos.
+			</p>
+			<a class="request" href="mailto:hello@launchdoor.studio?subject=Delete%20my%20Cambium%20account">
+				Email us to delete your account
 			</a>
 		</section>
 
 		<section>
 			<h2>Remove or delete a Garden</h2>
 			<p>
-				When sync is enabled, “Remove from this device” disables sync and clears that account’s
-				local cache without deleting its cloud Garden. “Delete Garden everywhere” deletes the
-				synchronized Garden and its local copy while keeping the account. On either platform, local-only
-				users can delete local Garden data and reset the random identity used for monthly limits
-				where that control is available.
-				Deletion cannot be undone.
+				On iPhone version 1.3.7 or later, use Settings → Delete Garden from this iPhone. In apps with
+				sign-in, “Remove from this device” turns sync off and clears the local copy without deleting
+				the synced Garden, while “Delete Garden everywhere” deletes both. Deletion cannot be undone.
 			</p>
 			<a class="request" href="mailto:hello@launchdoor.studio?subject=Cambium%20data%20deletion%20help">
 				Get deletion help

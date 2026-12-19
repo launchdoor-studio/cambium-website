@@ -1,6 +1,6 @@
 <script lang="ts">
 	// The current App Store and Google Play screenshots, so visitors see the real app before
-	// they reach a store. Sources: cambium/appstore-screenshots/v3/6.9 and
+	// they reach a store. Sources: cambium/appstore-screenshots/v4/6.9 and
 	// cambium/playstore-assets/v3/en-US, resized to 560 px WebP.
 	type Shot = { src: string; alt: string };
 	type Platform = 'ios' | 'android';
@@ -15,7 +15,7 @@
 				{ src: '02-spot-problems-early', alt: 'A visible-health result for a tomato leaf: 62 out of 100, needs attention, possible early blight.' },
 				{ src: '03-see-your-plant-recover', alt: 'A Recovery Loop comparing before and after photos of a tomato plant.' },
 				{ src: '04-know-what-to-do', alt: 'A step-by-step treatment plan: remove affected leaves, keep foliage dry, re-check new growth.' },
-				{ src: '05-your-garden-synced', alt: 'The Garden with saved plants and their health scores, synced across devices.' }
+				{ src: '05-your-plants-in-one-place', alt: 'The Garden with saved plants and their health scores.' }
 			]
 		},
 		android: {

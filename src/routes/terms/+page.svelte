@@ -1,6 +1,6 @@
 <script lang="ts">
 	import Seo from '$lib/components/Seo.svelte';
-	const updated = 'December 7, 2026';
+	const updated = 'December 19, 2026';
 </script>
 
 <Seo
@@ -40,24 +40,26 @@
 		<section>
 			<h2>Saved data</h2>
 			<p>
-				A Cambium account is optional for free use on iOS and Android; new purchases require sign-in. Existing App Store purchases can still be restored without an account.
-				Signing in turns on sync for the account Garden and stores a synchronized copy
-				under your Firebase account for use on supported iOS and Android devices. Guest Garden data
-				remains on the device until you choose to add it. You can turn sync off, export, remove the
-				account Garden from one device, or delete it everywhere
-				from Settings. Guest Garden data stays local until you choose to add it to the account.
-				Removing the app can also remove local data,
-				subject to your device backup settings.
+				On iPhone, Cambium version 1.3.7 and later have no accounts: your Garden is stored on your
+				device. Earlier iPhone versions and the current Android app offer optional sign-in, which
+				stores a synchronized copy of your account Garden under your Firebase account. You can export
+				or delete your Garden from Settings. Removing the app can also remove local data, subject to
+				your device backup settings.
 			</p>
 		</section>
 
 		<section>
 			<h2>Purchases</h2>
 			<p>
-				Purchases are processed by Apple on iOS and Google Play on Android under the applicable store terms. An annual subscription renews automatically unless canceled through your store
-				account before renewal. A Founder's Lifetime purchase is a one-time, non-consumable
-				purchase that unlocks the Cambium Plus functionality offered with that product; it does
-				not promise every future product or service. Plus includes unlimited Garden storage, history and Recovery Loops. Allowance plans include 30 identifications and 8 shared health analyses per UTC month; diagnoses and recovery re-checks share that allowance. Earlier unlimited plans retain unlimited AI access. The app shows the benefits of the product before purchase. Prices and any trial terms are shown by the
+				Purchases are processed by Apple on iOS and Google Play on Android under the applicable store terms. Yearly and monthly
+				subscriptions renew automatically unless canceled through your store account before renewal.
+				A purchase belongs to the store account used to buy it. Founder's Lifetime was a one-time
+				purchase that is being withdrawn from sale; existing purchases keep the Cambium Plus
+				functionality offered with them, which does not promise every future product or service.
+				The app shows what a plan includes before you buy it. Where a plan is described as unlimited,
+				fair use applies: after 30 identifications or 8 health checks in a UTC month Cambium may use a
+				simpler AI model, which can be less accurate, and daily limits of 100 identifications and 30
+				health checks prevent abuse. Prices and any trial terms are shown by the
 				store before confirmation. Refunds are handled under the applicable store policy.
 				Deleting a Cambium account does not cancel, refund, or erase an App Store or Google Play purchase. Store
 				billing must be managed separately through the applicable store account.

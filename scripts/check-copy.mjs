@@ -23,12 +23,14 @@ function rejectText(file, snippets) {
 
 requireText("src/routes/+page.svelte", [
   "Re-check",
-  "Guest Garden stays local; account Garden syncs",
-  "photos saved to a signed-in Garden are stored securely for sync",
+  "your Garden stays on your device",
+  "$34.99",
+  "$4.99",
 ]);
 requireText("src/routes/privacy/+page.svelte", [
-  "Garden is stored locally",
-  "sync turns on for your account Garden",
+  "your Garden is stored",
+  "Anthropic",
+  "OpenAI",
 ]);
 
 rejectText("src/routes/+page.svelte", [
@@ -45,7 +47,7 @@ for (const file of [
   "src/routes/support/+page.svelte",
   "src/routes/privacy/+page.svelte",
 ]) {
-  rejectText(file, ["Supabase", "Optional private sync", "id6790491406"]);
+  rejectText(file, ["Founder", "$24.99", "$49.99", "Supabase", "Optional private sync", "id6790491406"]);
 }
 
 if (failures.length) {
