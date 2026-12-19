@@ -27,8 +27,9 @@ requireText("src/routes/+page.svelte", [
   "photos saved to a signed-in Garden are stored securely for sync",
 ]);
 requireText("src/routes/privacy/+page.svelte", [
-  "Garden is stored locally",
-  "sync turns on for your account Garden",
+  "your Garden is stored",
+  "Anthropic",
+  "OpenAI",
 ]);
 
 rejectText("src/routes/+page.svelte", [

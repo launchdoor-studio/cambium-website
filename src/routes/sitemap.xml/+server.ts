@@ -9,8 +9,8 @@ const staticRoutes = [
 	{ path: '/download', lastmod: '2026-11-09' },
 	{ path: '/plant-health', lastmod: '2026-12-15' },
 	{ path: '/support', lastmod: '2026-09-25' },
-	{ path: '/privacy', lastmod: '2026-09-25' },
-	{ path: '/terms', lastmod: '2026-09-25' },
+	{ path: '/privacy', lastmod: '2026-12-19' },
+	{ path: '/terms', lastmod: '2026-12-19' },
 	{ path: '/delete-account', lastmod: '2026-09-25' }
 ];
 
