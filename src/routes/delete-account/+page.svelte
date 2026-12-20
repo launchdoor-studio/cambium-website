@@ -13,19 +13,19 @@
 		<p class="eyebrow">Data controls</p>
 		<h1>Delete your Cambium data</h1>
 		<p class="lede">
-			On iPhone, version 1.3.7 and later have no accounts and keep your Garden on your device. If you
-			signed in to an earlier iPhone version or to the Android app, you can also delete that account
+			Cambium has no accounts since iPhone version 1.3.7 and Android version 1.0.6, and keeps your Garden
+			on your device. If you signed in to an earlier version, you can also delete that account
 			and its synced Garden.
 		</p>
 
 		<section>
 			<h2>Delete your Cambium account</h2>
 			<p>
-				<strong>On iPhone version 1.3.7 or later:</strong> email us from the address you signed in with,
+				<strong>In the current apps (iPhone 1.3.7, Android 1.0.6, or later):</strong> email us from the address you signed in with,
 				using the button below, and we will delete the account for you.
 			</p>
 			<p>
-				<strong>On Android or an earlier iPhone version:</strong> open Cambium → Settings → Account →
+				<strong>In an earlier version:</strong> open Cambium → Settings → Account →
 				Delete Cambium account, confirm your identity, review the subscription warning, and confirm.
 				If that control is unavailable, email us instead.
 			</p>
@@ -41,7 +41,8 @@
 		<section>
 			<h2>Remove or delete a Garden</h2>
 			<p>
-				On iPhone version 1.3.7 or later, use Settings → Delete Garden from this iPhone. In apps with
+				In the current apps, use Settings → Delete Garden from this iPhone, or Delete Garden from this
+				phone on Android. In apps with
 				sign-in, “Remove from this device” turns sync off and clears the local copy without deleting
 				the synced Garden, while “Delete Garden everywhere” deletes both. Deletion cannot be undone.
 			</p>

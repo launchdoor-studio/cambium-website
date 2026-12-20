@@ -88,7 +88,7 @@
 	</div>
 	<div class="detail-list">
 		<div><h3>Can I try it for free?</h3><p>Yes. You can start identifying plants without a purchase or an account. See <a href="/#pricing">plans and allowances</a>; the store shows your final local terms.</p></div>
-		<div><h3>Do I need to sign in?</h3><p>No. On iPhone there is no sign-in, and your Garden stays on your device. The current Android app offers optional sign-in.</p></div>
+		<div><h3>Do I need to sign in?</h3><p>No. There are no accounts, and your Garden stays on your device.</p></div>
 		<div><h3>Can a scan diagnose every problem?</h3><p>No. A photo can help you examine visible clues, but it cannot test roots or soil. For hands-on checks, explore our <a href="/plant-health">plant health guides</a>.</p></div>
 		<div><h3>Need help?</h3><p>Visit <a href="/support">support</a> for app questions and <a href="/privacy">privacy</a> for how plant photos and Garden data are handled.</p></div>
 	</div>

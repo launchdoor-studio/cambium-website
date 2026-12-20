@@ -4,7 +4,7 @@
 	const faqs = [
 		{
 			q: 'Do I need an account to use Cambium?',
-			a: 'No. On iPhone, version 1.3.7 and later have no accounts or sign-in. The current Android app still offers optional sign-in, and you need it there to buy Plus.'
+			a: 'No. Cambium has no accounts or sign-in since iPhone version 1.3.7 and Android version 1.0.6. Plus is tied to the App Store or Google Play account you buy it with.'
 		},
 		{
 			q: "What's included in the free plan?",
@@ -12,7 +12,7 @@
 		},
 		{
 			q: 'What does Cambium Plus unlock?',
-			a: 'On iPhone, unlimited scans, health checks, recovery re-checks, saved plants and Recovery Loops. After 30 scans or 8 health checks in a month, Cambium may use a simpler AI model, which can be less accurate, and daily limits of 100 scans and 10 health checks prevent abuse. In the U.S. it is $34.99 a year, with a seven-day trial for eligible new subscribers, or $4.99 a month. Android plans can differ for now; Google Play shows what each one costs and the app shows what it includes before you buy.'
+			a: 'Unlimited scans, health checks, recovery re-checks, saved plants and Recovery Loops. After 30 scans or 8 health checks in a month, Cambium may use a simpler AI model, which can be less accurate, and daily limits of 100 scans and 10 health checks prevent abuse. In the U.S. it is $34.99 a year, with a seven-day trial for eligible new subscribers, or $4.99 a month. The App Store or Google Play shows your local price before you buy.'
 		},
 		{
 			q: 'How does plant identification actually work?',
@@ -28,7 +28,7 @@
 		},
 		{
 			q: 'How do I cancel my subscription?',
-			a: "On iPhone, use Settings → Manage subscription or your App Store account. On Android, use Settings → Manage purchase or Google Play → Payments & subscriptions → Subscriptions. Cancel through the store account used to buy it. Deleting the app or your data does not cancel billing."
+			a: "On iPhone, use Settings → Manage subscription or your App Store account. On Android, use Settings → Manage subscription or Google Play → Payments & subscriptions → Subscriptions. Cancel through the store account used to buy it. Deleting the app or your data does not cancel billing."
 		},
 		{
 			q: 'How do I restore a purchase on a new device?',
@@ -40,11 +40,11 @@
 		},
 		{
 			q: 'What happened to Garden sync?',
-			a: "iPhone version 1.3.7 removed sign-in and sync. Plants already on your iPhone move into its Garden when you update. The current Android app still offers sync. If plants you synced are missing, email us from the address you signed in with."
+			a: "iPhone version 1.3.7 and Android version 1.0.6 removed sign-in and sync. Plants already on your phone move into its Garden when you update. If plants you synced are missing, email us from the address you signed in with."
 		},
 		{
 			q: 'How do I delete my data?',
-			a: 'On iPhone, use Settings → Delete Garden from this iPhone. If you ever signed in, email us from that address and we will delete the account and its synced Garden. On Android, Settings → Account has the same controls. Deletion does not cancel App Store or Google Play billing.'
+			a: 'Use Settings → Delete Garden from this iPhone, or Delete Garden from this phone on Android. If you ever signed in, email us from that address and we will delete the account and its synced Garden. Deletion does not cancel App Store or Google Play billing.'
 		},
 		{
 			q: "The camera won't open, or the photo picker isn't working.",
@@ -60,7 +60,7 @@
 		},
 		{
 			q: "I hit a monthly limit but I'm subscribed to Cambium Plus.",
-			a: 'Plus has no monthly limit on iPhone version 1.3.7 and later; only a high daily limit, which resets at midnight UTC. Update the app, then try Settings → Restore purchases. If it still happens, contact support.'
+			a: 'Plus has no monthly limit since iPhone version 1.3.7 and Android version 1.0.6, only daily limits, which reset at midnight UTC. Update the app, then try Settings → Restore purchases. If it still happens, contact support.'
 		}
 	];
 

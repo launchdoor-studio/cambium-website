@@ -1,6 +1,6 @@
 <script lang="ts">
 	import Seo from '$lib/components/Seo.svelte';
-	const updated = 'December 19, 2026';
+	const updated = 'December 20, 2026';
 </script>
 
 <Seo
@@ -18,10 +18,9 @@
 		<section>
 			<h2>Overview</h2>
 			<p>
-				Cambium is a plant-identification and care application provided by Launchdoor Studio. On
-				iPhone, version 1.3.7 and later have no accounts and no sign-in, and your Garden is stored
-				locally on your device. Earlier iPhone versions and the current Android app still offer
-				optional sign-in with Garden sync; parts of this policy marked “apps with sign-in” apply
+				Cambium is a plant-identification and care application provided by Launchdoor Studio. Since iPhone version 1.3.7
+				and Android version 1.0.6, the apps have no accounts and no sign-in, and your Garden is stored
+				locally on your device. Earlier versions offered optional sign-in with Garden sync; parts of this policy marked “apps with sign-in” apply
 				only to them. Plant photos are sent for analysis only when you choose to identify a plant
 				or check its visible health.
 			</p>
@@ -35,7 +34,7 @@
 					Firebase Authentication processes your email address, provider account identifier, Firebase
 					user identifier, and any name you choose to share through Apple or Google. Cambium uses the
 					Firebase identifier to connect purchase access to your account and to keep each synchronized
-					Garden under the correct account. iPhone version 1.3.7 and later do not collect this.
+					Garden under the correct account. The current iPhone and Android apps do not collect this.
 				</li>
 				<li>
 					<strong>Plant photos and scan results:</strong> every photo submitted for identification
@@ -164,8 +163,8 @@
 				to optional product usage identities.
 			</p>
 			<p>
-				If you have a Cambium account, you can delete it in Settings in apps with sign-in. On iPhone
-				version 1.3.7 or later, where there is no sign-in, email us from the address you signed in
+				If you have a Cambium account, you can delete it in Settings in apps with sign-in. In the
+				current apps, where there is no sign-in, email us from the address you signed in
 				with and we will delete it. This removes the Firebase authentication account, Cambium's
 				RevenueCat customer record and cached entitlement status, synchronized Garden records, and
 				synchronized Garden photos. Account deletion does not cancel or erase a purchase record held
@@ -181,11 +180,11 @@
 				<li>In apps with sign-in, turn Garden sync off, remove an account Garden from one device, or delete its synchronized copy everywhere.</li>
 				<li>Delete a Cambium account in apps with sign-in, or by emailing us.</li>
 				<li>Export your Garden from Settings (Export my data on iPhone or Export Garden on Android).</li>
-				<li>Delete local Garden data or reset the usage identity from Settings.</li>
+				<li>Delete local Garden data from Settings or, in iPhone version 1.3.7, reset the usage identity there.</li>
 				<li>Choose whether to share product usage in Settings; turning it off requests deletion of linked usage history.</li>
 				<li>Disable notification permission in your device settings.</li>
 				<li
-				>Manage or cancel a subscription through Settings → Manage subscription on iPhone or Manage purchase on Android, or directly
+				>Manage or cancel a subscription through Settings → Manage subscription, or directly
 				in the App Store or Google Play account used to buy it.</li
 				>
 			</ul>

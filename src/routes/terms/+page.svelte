@@ -40,9 +40,8 @@
 		<section>
 			<h2>Saved data</h2>
 			<p>
-				On iPhone, Cambium version 1.3.7 and later have no accounts: your Garden is stored on your
-				device. Earlier iPhone versions and the current Android app offer optional sign-in, which
-				stores a synchronized copy of your account Garden under your Firebase account. You can export
+				Since iPhone version 1.3.7 and Android version 1.0.6, Cambium has no accounts: your Garden is
+				stored on your device. Earlier versions offered optional sign-in, which stores a synchronized copy of your account Garden under your Firebase account. You can export
 				or delete your Garden from Settings. Removing the app can also remove local data, subject to
 				your device backup settings.
 			</p>
@@ -54,7 +53,7 @@
 				Purchases are processed by Apple on iOS and Google Play on Android under the applicable store terms. Yearly and monthly
 				subscriptions renew automatically unless canceled through your store account before renewal.
 				A purchase belongs to the store account used to buy it. Founder's Lifetime was a one-time
-				purchase that is being withdrawn from sale; existing purchases keep the Cambium Plus
+				purchase that is no longer sold; existing purchases keep the Cambium Plus
 				functionality offered with them, which does not promise every future product or service.
 				The app shows what a plan includes before you buy it. Where a plan is described as unlimited,
 				fair use applies: after 30 identifications or 8 health checks in a UTC month Cambium may use a
