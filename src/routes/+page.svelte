@@ -386,7 +386,7 @@
 			</article>
 		</div>
 
-		<p class="pricing-footnote">Plus prices shown are U.S. prices on iPhone; the App Store shows your local price and trial eligibility before purchase. Plans and prices on Android can differ for now, and Google Play shows them before you buy. Unlimited means fair use: after 30 scans or 8 health checks in a month, Cambium may use a simpler AI model, which can be less accurate, and daily limits of 100 scans and 30 health checks prevent abuse.</p>
+		<p class="pricing-footnote">Plus prices shown are U.S. prices on iPhone; the App Store shows your local price and trial eligibility before purchase. Plans and prices on Android can differ for now, and Google Play shows them before you buy. Unlimited means fair use: after 30 scans or 8 health checks in a month, Cambium may use a simpler AI model, which can be less accurate, and daily limits of 100 scans and 10 health checks prevent abuse.</p>
 	</div>
 </section>
 

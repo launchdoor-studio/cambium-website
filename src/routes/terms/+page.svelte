@@ -1,6 +1,6 @@
 <script lang="ts">
 	import Seo from '$lib/components/Seo.svelte';
-	const updated = 'December 19, 2026';
+	const updated = 'December 20, 2026';
 </script>
 
 <Seo
@@ -58,7 +58,7 @@
 				functionality offered with them, which does not promise every future product or service.
 				The app shows what a plan includes before you buy it. Where a plan is described as unlimited,
 				fair use applies: after 30 identifications or 8 health checks in a UTC month Cambium may use a
-				simpler AI model, which can be less accurate, and daily limits of 100 identifications and 30
+				simpler AI model, which can be less accurate, and daily limits of 100 identifications and 10
 				health checks prevent abuse. Prices and any trial terms are shown by the
 				store before confirmation. Refunds are handled under the applicable store policy.
 				Deleting a Cambium account does not cancel, refund, or erase an App Store or Google Play purchase. Store

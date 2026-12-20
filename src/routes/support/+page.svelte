@@ -12,7 +12,7 @@
 		},
 		{
 			q: 'What does Cambium Plus unlock?',
-			a: 'On iPhone, unlimited scans, health checks, recovery re-checks, saved plants and Recovery Loops. After 30 scans or 8 health checks in a month, Cambium may use a simpler AI model, which can be less accurate, and daily limits of 100 scans and 30 health checks prevent abuse. In the U.S. it is $34.99 a year, with a seven-day trial for eligible new subscribers, or $4.99 a month. Android plans can differ for now; Google Play shows what each one costs and the app shows what it includes before you buy.'
+			a: 'On iPhone, unlimited scans, health checks, recovery re-checks, saved plants and Recovery Loops. After 30 scans or 8 health checks in a month, Cambium may use a simpler AI model, which can be less accurate, and daily limits of 100 scans and 10 health checks prevent abuse. In the U.S. it is $34.99 a year, with a seven-day trial for eligible new subscribers, or $4.99 a month. Android plans can differ for now; Google Play shows what each one costs and the app shows what it includes before you buy.'
 		},
 		{
 			q: 'How does plant identification actually work?',
